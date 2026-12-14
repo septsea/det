@@ -177,7 +177,10 @@
 % \newcommand{\dstirlingII}[2]{\genstirlingII{0}{#1}{#2}}
 % \newcommand{\tstirlingII}[2]{\genstirlingII{1}{#1}{#2}}
 
+% For some reason this does not work in LuaTeX.
+% See https://github.com/latex3/latex2e/issues/432 for more information.
 \newcommand{\submat}[2]{\genfrac{\{}{\}}{0pt}{0}{#1}{#2}}
+% \newcommand{\submat}[2]{{\displaystyle {#1 \atopwithdelims\lbrace\rbrace #2}}}
 
 % I specify the mathematical font(s) used by the document.
 \IfFontExistsTF{XITSMath-Regular.otf}{%

@@ -5478,17 +5478,17 @@ pfaffian 的完全展开有如下变体:
     另外,
     \begin{align*}
         s(\dots, u_p, v_p, \dots)
-        = (-1)\, s(\dots, u_q, v_p, \dots),
+        = (-1)\, s(\dots, v_p, u_p, \dots),
     \end{align*}
     且
     \begin{align*}
-        (\dots [A]_{u_q,v_q} \dots)
-        = (-1)\, (\dots [A]_{v_q,u_q} \dots),
+        (\dots [A]_{u_p,v_p} \dots)
+        = (-1)\, (\dots [A]_{v_p,u_p} \dots),
     \end{align*}
     故
     \begin{align*}
-        s(\dots, u_p, v_p, \dots)\, (\dots [A]_{u_q,v_q} \dots)
-        = s(\dots, v_p, u_p, \dots)\, (\dots [A]_{v_q,u_q} \dots).
+        s(\dots, u_p, v_p, \dots)\, (\dots [A]_{u_p,v_p} \dots)
+        = s(\dots, v_p, u_p, \dots)\, (\dots [A]_{v_p,u_p} \dots).
     \end{align*}
 
     对 \(1\), \(2\), \(\dots\), \(2m\) 的任何排列
@@ -6510,7 +6510,7 @@ pfaffian 的完全展开有如下变体:
 
     若 \(j_2 > 2\),
     则 \(P_1\) 的列~\(2\) 一定是 \(0\):
-    若 \(j_1 > 2\),
+    若 \(j_1 \neq 2\),
     则 \(A_1\), \(P_1\) 的列~\(2\) 都是 \(0\);
     若 \(j_1 = 2\),
     则在列的交换后,
@@ -6545,10 +6545,10 @@ pfaffian 的完全展开有如下变体:
     ……
 
     最后, 我们知道, 我们可作若干次倍加,
-    变 \(A\) 为 \(A_1\).
+    变 \(A\) 为 \(A_2\).
 
-    注意, \(A_1\) 的前 \(m\) 列作成 \(K\),
-    且 \(A_1\) 的后 \(n - m\) 列都是 \(0\).
+    注意, \(A_2\) 的前 \(m\) 列作成 \(K\),
+    且 \(A_2\) 的后 \(n - m\) 列都是 \(0\).
     因为 \(\det {(K)} \neq 0\),
     由上个定理,
     我们可用列的倍加,
@@ -6562,7 +6562,7 @@ pfaffian 的完全展开有如下变体:
         \end{cases}
     \end{align*}
     那么, 我们也可用列的倍加,
-    变 \(A_1\) 为 \(m \times n\)~阵
+    变 \(A_2\) 为 \(m \times n\)~阵
     \begin{align*}
         M =
         \begin{bmatrix}
@@ -8376,7 +8376,7 @@ A (E_1 E_2 \dots E_w)\)
     得阵 \(C_{k+1}\)
     (\(0 \leq k < q' - p'\)).
     注意, 作 \(q' - p'\) 次相邻的列的交换后,
-    我们得 \(C_{q'-p'-1} = A(j|q)\).
+    我们得 \(C_{q'-p'} = A(j|q)\).
     则 \(\det {(C(j|p))} = (-1)^{q' - p'} \det {(A(j|q))}\).
 
     若 \(p' > q'\), 则我们记 \(C'_0 = C(j|p)\).
@@ -8385,7 +8385,7 @@ A (E_1 E_2 \dots E_w)\)
     得阵 \(C'_{k+1}\)
     (\(0 \leq k < p' - q'\)).
     注意, 作 \(p' - q'\) 次相邻的列的交换后,
-    我们得 \(C'_{p'-q'+1} = A(j|q)\).
+    我们得 \(C'_{p'-q'} = A(j|q)\).
     则 \(\det {(C(j|p))}
         = (-1)^{p' - q'} \det {(A(j|q))}
     = (-1)^{q' - p'} \det {(A(j|q))}\).
