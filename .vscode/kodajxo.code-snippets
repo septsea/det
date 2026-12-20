@@ -28,7 +28,7 @@
     "Enable tex-fmt": {
         "scope": "latex",
         "prefix": [
-            "tex-fmt: on",
+            "tex-fmt: on"
         ],
         "body": "% tex-fmt: on$0",
         "description": "Reenable the formatter `tex-fmt`"
@@ -36,7 +36,7 @@
     "Disable tex-fmt": {
         "scope": "latex",
         "prefix": [
-            "tex-fmt: off",
+            "tex-fmt: off"
         ],
         "body": "% tex-fmt: off$0",
         "description": "Disable the formatter tex-fmt for a block"
@@ -44,7 +44,7 @@
     "Skip tex-fmt": {
         "scope": "latex",
         "prefix": [
-            "tex-fmt: skip",
+            "tex-fmt: skip"
         ],
         "body": "% tex-fmt: skip$0",
         "description": "Disable the formatter tex-fmt for the current line"

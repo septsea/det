@@ -74,7 +74,7 @@
 故 \(|ab| = ab = |a|\, |b|\);
 若 \(a \geq 0\), 且 \(b < 0\),
 则 \(ab \leq 0\),
-故 \(|ab| = -ab = a(-b) =|a|\, |b|\);
+故 \(|ab| = -ab = a(-b) = |a|\, |b|\);
 若 \(a < 0\), 且 \(b \geq 0\),
 则 \(ab \leq 0\),
 故 \(|ab| = -ab = (-a)b = |a|\, |b|\);
@@ -301,7 +301,7 @@
 本节, 我们讨论行列式为 \(0\) 的阵的几个性质.
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵.
+    设 \(A\) 是一个 \(n\) 级阵.
     设 \(\det {(A)} = 0\).
     则存在不超过 \(n\) 的正整数 \(i\), 使
     \begin{equation}
@@ -314,10 +314,10 @@
 
 \begin{proof}
     因为 \(\det {(A)} = 0\),
-    故有非零的 \(n \times 1\)~阵 \(X\),
+    故有非零的 \(n \times 1\) 阵 \(X\),
     使 \(A X = 0\)
-    (见第~1~章, 节~\malneprasekcio{23}, % tex-fmt: skip
-    或第~1~章, 节~\malneprasekcio{25},
+    (见第 1 章, 节~\malneprasekcio{23}, % tex-fmt: skip
+    或第 1 章, 节~\malneprasekcio{25},
     或 ``REF 阵、线性方程组、秩''). % tex-fmt: skip
 
     考虑不全为 \(0\) 的非负实数
@@ -389,7 +389,7 @@
             0  & 1 \\
             -1 & 0 \\
     \end{bmatrix}\)
-    是一个 \(2\)~级阵.
+    是一个 \(2\) 级阵.
     取 \(i = 1\) 或 \(i = 2\), 得
     \begin{align*}
         |[A]_{i,i}|
@@ -401,7 +401,7 @@
 \end{example}
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵 (\(n \geq 2\)).
+    设 \(A\) 是一个 \(n\) 级阵 (\(n \geq 2\)).
     设 \(\det {(A)} = 0\).
     则存在不超过 \(n\), 且不等的正整数 \(j\), \(k\), 使
     \begin{equation}
@@ -420,10 +420,10 @@
 
 \begin{proof}
     因为 \(\det {(A)} = 0\),
-    故有非零的 \(n \times 1\)~阵 \(X\),
+    故有非零的 \(n \times 1\) 阵 \(X\),
     使 \(A X = 0\)
-    (见第~1~章, 节~\malneprasekcio{23}, % tex-fmt: skip
-    或第~1~章, 节~\malneprasekcio{25},
+    (见第 1 章, 节~\malneprasekcio{23}, % tex-fmt: skip
+    或第 1 章, 节~\malneprasekcio{25},
     或 ``REF 阵、线性方程组、秩''). % tex-fmt: skip
 
     考虑不全为 \(0\) 的非负实数
@@ -478,7 +478,7 @@
         \\
         = {} &
         \sum_{\substack{1 \leq v \leq n \\ v \neq u}}
-        {|{[A]_{u,v}|\, |[X]_{v,1}}|}.
+        {|[A]_{u,v}|\, |[X]_{v,1}|}.
     \end{align*}
     则
     (取 \(u = j\), % tex-fmt: skip
@@ -488,16 +488,16 @@
         |[A]_{j,j}|\, |[X]_{j,1}|
         \leq {} &
         \sum_{\substack{1 \leq p \leq n \\ p \neq j}}
-        {|{[A]_{j,p}|\, |[X]_{p,1}}|}
+        {|[A]_{j,p}|\, |[X]_{p,1}|}
         \\
         \leq {} &
         \sum_{\substack{1 \leq p \leq n \\ p \neq j}}
-        {|{[A]_{j,p}|\, |[X]_{k,1}}|}
+        {|[A]_{j,p}|\, |[X]_{k,1}|}
         \\
         = {} &
         \Bigg(
             \sum_{\substack{1 \leq p \leq n \\ p \neq j}}
-            {|{[A]_{j,p}|}}
+            {|[A]_{j,p}|}
         \Bigg)
         |[X]_{k,1}|.
     \end{align*}
@@ -507,7 +507,7 @@
         \leq
         \Bigg(
             \sum_{\substack{1 \leq p \leq n \\ p \neq j}}
-            {|{[A]_{j,p}|}}
+            {|[A]_{j,p}|}
         \Bigg)
         |[X]_{k,1}|\, |[X]_{j,1}|^{-1}.
     \end{align*}
@@ -519,16 +519,16 @@
         |[A]_{k,k}|\, |[X]_{k,1}|
         \leq {} &
         \sum_{\substack{1 \leq q \leq n \\ q \neq k}}
-        {|{[A]_{k,q}|\, |[X]_{q,1}}|}
+        {|[A]_{k,q}|\, |[X]_{q,1}|}
         \\
         \leq {} &
         \sum_{\substack{1 \leq q \leq n \\ q \neq k}}
-        {|{[A]_{k,q}|\, |[X]_{j,1}}|}
+        {|[A]_{k,q}|\, |[X]_{j,1}|}
         \\
         = {} &
         \Bigg(
             \sum_{\substack{1 \leq q \leq n \\ q \neq k}}
-            {|{[A]_{k,q}|}}
+            {|[A]_{k,q}|}
         \Bigg)
         |[X]_{j,1}|.
     \end{align*}
@@ -542,11 +542,11 @@
         \leq
         \Bigg(
             \sum_{\substack{1 \leq p \leq n \\ p \neq j}}
-            {|{[A]_{j,p}|}}
+            {|[A]_{j,p}|}
         \Bigg)
         \Bigg(
             \sum_{\substack{1 \leq q \leq n \\ q \neq k}}
-            {|{[A]_{k,q}|}}
+            {|[A]_{k,q}|}
         \Bigg)
         |[X]_{k,1}|.
     \end{align*}
@@ -560,7 +560,7 @@
         |[A]_{j,j}| \leq
         \Bigg(
             \sum_{\substack{1 \leq p \leq n \\ p \neq j}}
-            {|{[A]_{j,p}|}}
+            {|[A]_{j,p}|}
         \Bigg)\,
         0\, |[X]_{j,1}|^{-1} = 0.
     \end{align*}
@@ -608,7 +608,7 @@
 
 或许, 您会想:
 \begin{quotation}
-    设 \(A\) 是一个 \(n\)~级阵 (\(n \geq 3\)).
+    设 \(A\) 是一个 \(n\) 级阵 (\(n \geq 3\)).
     设 \(\det {(A)} = 0\).
     则存在不超过 \(n\),
     且互不相同的正整数 \(j\), \(k\), \(\ell\), 使
@@ -640,7 +640,7 @@
             1 & 1 & 1 \\
             1 & 1 & 9 \\
     \end{bmatrix}\)
-    是一个 \(3\)~级阵.
+    是一个 \(3\) 级阵.
     不难算出, \(\det {(A)} = 0\).
     可是,
     对任何不超过 \(3\),
@@ -692,10 +692,10 @@
 最后, 注意, 一个方阵与它的转置的行列式相等:
 若 \(\det {(A)} = 0\),
 则 \(\det {(A^{\mathrm{T}})} = \det {(A)} = 0\).
-应用前 \(2\)~个定理于 \(A^{\mathrm{T}}\), 立得
+应用前 \(2\) 个定理于 \(A^{\mathrm{T}}\), 立得
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵.
+    设 \(A\) 是一个 \(n\) 级阵.
     设 \(\det {(A)} = 0\).
     则存在不超过 \(n\) 的正整数 \(i\), 使
     \begin{align*}
@@ -706,7 +706,7 @@
 \end{theorem}
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵 (\(n \geq 2\)).
+    设 \(A\) 是一个 \(n\) 级阵 (\(n \geq 2\)).
     设 \(\det {(A)} = 0\).
     则存在不超过 \(n\), 且不等的正整数 \(j\), \(k\), 使
     \begin{align*}
@@ -730,7 +730,7 @@
 利用反证法, 我们立得判断阵的行列式不是 \(0\) 的方法:
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵.
+    设 \(A\) 是一个 \(n\) 级阵.
     设对任何不超过 \(n\) 的正整数 \(i\),
     \begin{align*}
         |[A]_{i,i}| >
@@ -741,7 +741,7 @@
 \end{theorem}
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵 (\(n \geq 2\)).
+    设 \(A\) 是一个 \(n\) 级阵 (\(n \geq 2\)).
     设对任何不超过 \(n\), 且不等的正整数 \(j\), \(k\),
     \begin{align*}
         |[A]_{j,j}|\,|[A]_{k,k}| >
@@ -760,7 +760,7 @@
 当然, 如下命题也是对的 (利用转置):
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵.
+    设 \(A\) 是一个 \(n\) 级阵.
     设对任何不超过 \(n\) 的正整数 \(i\),
     \begin{align*}
         |[A]_{i,i}| >
@@ -771,7 +771,7 @@
 \end{theorem}
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵 (\(n \geq 2\)).
+    设 \(A\) 是一个 \(n\) 级阵 (\(n \geq 2\)).
     设对任何不超过 \(n\), 且不等的正整数 \(j\), \(k\),
     \begin{align*}
         |[A]_{j,j}|\,|[A]_{k,k}| >
@@ -800,17 +800,17 @@
             3 & 8 & 4 \\
             5 & 1 & 7 \\
     \end{bmatrix}\)
-    是一个 \(3\)~级阵.
+    是一个 \(3\) 级阵.
     不难算出, \(|9| > |6| + |2|\),
     \(|8| > |3| + |4|\),
     且 \(|7| > |5| + |1|\).
     于是, \(\det {(A)} \neq 0\).
-    (其实, 不难算出, \(\det {(A)} = 388.\))
+    (其实, 不难算出, \(\det {(A)} = 388\).)
 \end{example}
 
 有时, 一个方阵 \(A\) 可能不适合定理的条件, 故我们无法直接地用定理.
 不过, 既然我们研究是否 \(\det {(A)} \neq 0\),
-我们可找 \(2\)~个跟 \(A\) 同尺寸的阵 \(B\), \(C\),
+我们可找 \(2\) 个跟 \(A\) 同尺寸的阵 \(B\), \(C\),
 使 \(BAC\) 适合定理的条件.
 则 \(\det {(BAC)} \neq 0\).
 因为 \(0 \neq \det {(BAC)} = \det {(B)} \det {(A)} \det {(C)}\),
@@ -823,8 +823,8 @@
             4  & 15 & 1 \\
             13 & 15 & 3 \\
     \end{bmatrix}\)
-    是一个 \(3\)~级阵.
-    不难验算, 我们无法直接地用前 4~个定理的任何一个%
+    是一个 \(3\) 级阵.
+    不难验算, 我们无法直接地用前 4 个定理的任何一个%
     判断 \(\det {(A)}\) 是否非零.
 
     取
@@ -881,12 +881,12 @@
     (\(j > k\)).) % tex-fmt: skip
     故 \(\det {(BAC)} \neq 0\).
     则 \(\det {(A)} \neq 0\).
-    (其实, 不难算出, \(\det {(A)} = 476.\))
+    (其实, 不难算出, \(\det {(A)} = 476\).)
 \end{example}
 
 \begin{example}\label{emp:NonzeroDet3}
     设 \(n \geq 2\).
-    设 \(n\)~级阵 \(A\) 适合
+    设 \(n\) 级阵 \(A\) 适合
     \begin{align*}
         [A]_{i,j} =
         \begin{cases}
@@ -923,13 +923,13 @@
         = \sum_{\substack{1 \leq u \leq n \\ u \neq i}}
         {|[A]_{i,u}|}.
     \end{align*}
-    于是, 对 \(n = 2\), 我们可用第~1~个定理,
+    于是, 对 \(n = 2\), 我们可用第 1 个定理,
     得 \(\det {(A)} \neq 0\);
-    对 \(n = 3\), 我们可用第~2~个定理,
+    对 \(n = 3\), 我们可用第 2 个定理,
     得 \(\det {(A)} \neq 0\);
-    对 \(n \geq 4\), 这 4~个定理无法直接地被使用.
+    对 \(n \geq 4\), 这 4 个定理无法直接地被使用.
 
-    我们试找一个 \(n\)~级阵 \(C\),
+    我们试找一个 \(n\) 级阵 \(C\),
     使 \(AC\) 适合某个定理的条件,
     从而得 \(\det {(A)} \neq 0\).
     无妨设
@@ -1025,7 +1025,7 @@
         & = (c_i - c_{i-1}) - (c_{i+1} - c_i)
         = \frac{1}{i(i+1)} - \frac{1}{(i+1)(i+2)} > 0.
     \end{align*}
-    故 \(AC\) 适合第~1~个定理的条件.
+    故 \(AC\) 适合第 1 个定理的条件.
     则 \(\det {(AC)} \neq 0\).
     故 \(\det {(A)} \neq 0\).
 \end{example}
@@ -1035,7 +1035,7 @@
 
 本节, 我介绍判断实阵的行列式大于 \(0\) 的方法.
 
-% 第~2~个证明的计算较少.
+% 第 2 个证明的计算较少.
 % 不过, 我们要注意一件事.
 我们先注意一件有用的事.
 
@@ -1057,7 +1057,7 @@
 \end{proof}
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级实阵.
+    设 \(A\) 是一个 \(n\) 级实阵.
     设对任何不超过 \(n\) 的正整数 \(i\),
     \begin{align*}
         [A]_{i,i} >
@@ -1071,10 +1071,10 @@
     % \begin{proof}[证~2]
     作命题 \(P(n)\):
     \begin{quotation}
-        对任何适合如下条件的 \(n\)~级实阵 \(A\),
+        对任何适合如下条件的 \(n\) 级实阵 \(A\),
         \(\det {(A)} > 0\):
         \begin{quotation}
-            对任何不超过 \(n\)~的正整数 \(i\),
+            对任何不超过 \(n\) 的正整数 \(i\),
             \begin{align*}
                 [A]_{i,i} >
                 \sum_{\substack{1 \leq u \leq n \\
@@ -1091,7 +1091,7 @@
     设 \(P(n-1)\) 是对的.
     我们要由此证 \(P(n)\) 是对的.
 
-    设 \(A\) 是一个 \(n\)~级实阵,
+    设 \(A\) 是一个 \(n\) 级实阵,
     且对任何不超过 \(n\) 的正整数 \(i\),
     \begin{align*}
         [A]_{i,i} >
@@ -1101,7 +1101,7 @@
     因为 \([A]_{i,i}\) 大于一个非负数,
     故 \(0 < [A]_{i,i} = |[A]_{i,i}|\).
 
-    作 \(n \times n\)~实阵 \(A_t\) 如下:
+    作 \(n \times n\) 实阵 \(A_t\) 如下:
     \begin{align*}
         [A_t]_{i,j} =
         \begin{cases}
@@ -1110,8 +1110,8 @@
             t\, [A]_{1,j}, & \text{别的情形}.
         \end{cases}
     \end{align*}
-    我们考虑 \(A_t\)~的行列式.
-    按行~\(1\) 展开, 得
+    我们考虑 \(A_t\) 的行列式.
+    按行 \(1\) 展开, 得
     \begin{align*}
         \det {(A_t)}
         = {} &
@@ -1153,7 +1153,7 @@
     则 \(m\), \(b\) 是实数, 且
     \(\det {(A_t)} = mt + b\).
 
-    作 \(n-1\)~级实阵 \(C = A(1 | 1)\).
+    作 \(n-1\) 级实阵 \(C = A(1 | 1)\).
     则 \([C]_{w,y} = [A]_{w+1,y+1}\),
     且对 \(w < n\),
     \begin{align*}
@@ -1180,7 +1180,7 @@
     所以, 由假定, \(\det {(A(1|1))} = \det {(C)} > 0\).
     因为 \([A]_{1,1} > 0\), \(b > 0\).
 
-    设 \(t\) 是不超过 \(1\)~的正数.
+    设 \(t\) 是不超过 \(1\) 的正数.
     则 \(0 \leq |t| = t \leq 1\).
     任取不超过 \(n\) 的正整数 \(i\).
     若 \(i \neq 1\), 则
@@ -1248,9 +1248,9 @@
 
 % \begin{proof}
 %     既然 \([A]_{i,i}\) 大于一个非负数,
-%     则 \(0 < [A]_{i,i} = |[A]|_{i,i}|\).
+%     则 \(0 < [A]_{i,i} = |[A]_{i,i}|\).
 
-%     作 \(n \times n\)~实阵 \(A_t\) 如下:
+%     作 \(n \times n\) 实阵 \(A_t\) 如下:
 %     \begin{align*}
 %         [A_t]_{i,j} =
 %         \begin{cases}
@@ -1280,15 +1280,15 @@
 %         \\
 %         \geq {} &
 %         t \sum_{\substack{1 \leq u \leq n \\
-%             u \neq i}} {|[A]_{i,u}|}.
+%             u \neq i}} {|[A]_{i,u}|}
 %         \\
 %         = {} &
 %         \sum_{\substack{1 \leq u \leq n \\
-%             u \neq i}} {t |[A]_{i,u}|}.
+%             u \neq i}} {t |[A]_{i,u}|}
 %         \\
 %         = {} &
 %         \sum_{\substack{1 \leq u \leq n \\
-%             u \neq i}} {|t|\, |[A]_{i,u}|}.
+%             u \neq i}} {|t|\, |[A]_{i,u}|}
 %         \\
 %         = {} &
 %         \sum_{\substack{1 \leq u \leq n \\
@@ -1305,7 +1305,7 @@
 %     我们用反证法说明, \(f(1) > 0\).
 %     反设 \(f(1) \leq 0\).
 %     若 \(f(1) = 0\), 这是矛盾.
-%     若 \(f(1) < 0\), 则因 \(f(1) > 0\),
+%     若 \(f(1) < 0\), 则因 \(f(0) > 0\),
 %     有某 \(0 < s < 1\) 使 \(f(s) = 0\);
 %     这是矛盾.
 
@@ -1314,16 +1314,16 @@
 
 % 不过, 若我们不用微积分, 此事是复杂的.
 
-% 我想给 \(2\)~个证明.
-% 第~1~个证明的计算较多, 但它较直接.
+% 我想给 \(2\) 个证明.
+% 第 1 个证明的计算较多, 但它较直接.
 
 % \begin{proof}[证~1]
 %     作命题 \(P(n)\):
 %     \begin{quotation}
-%         对任何适合如下条件的 \(n\)~级实阵 \(A\),
+%         对任何适合如下条件的 \(n\) 级实阵 \(A\),
 %         \(\det {(A)} > 0\):
 %         \begin{quotation}
-%             对任何不超过 \(n\)~的正整数 \(i\),
+%             对任何不超过 \(n\) 的正整数 \(i\),
 %             \begin{align*}
 %                 [A]_{i,i} >
 %                 \sum_{\substack{1 \leq u \leq n \\
@@ -1338,7 +1338,7 @@
 %     \(P(1)\) 是对的; 这是显然的.
 
 %     \(P(2)\) 是对的.
-%     任取 \(2\)~级实阵
+%     任取 \(2\) 级实阵
 %     \begin{align*}
 %         A = \begin{bmatrix}
 %                 a & b \\
@@ -1355,7 +1355,7 @@
 %     设 \(P(n-1)\) 是对的.
 %     我们要由此证 \(P(n)\) 是对的.
 
-%     设 \(A\) 是一个 \(n\)~级实阵,
+%     设 \(A\) 是一个 \(n\) 级实阵,
 %     且对任何不超过 \(n\) 的正整数 \(i\),
 %     \begin{align*}
 %         [A]_{i,i} >
@@ -1364,12 +1364,12 @@
 %     \end{align*}
 %     因为 \([A]_{i,i}\) 大于一个非负数,
 %     故 \(0 < [A]_{i,i} = |[A]_{i,i}|\).
-%     作 \(n\)~级实阵 \(B_1 = A\).
+%     作 \(n\) 级实阵 \(B_1 = A\).
 %     则 \([B_1]_{i,j} = [A]_{i,j}\),
 %     且 \(\det {(B_1)} = \det {(A)}\).
 
-%     加 \(B_1\) 的行~\(1\) 的 \(-[A]_{2,1} / [A]_{1,1}\)~倍%
-%     于 \(B_1\) 的行~\(2\), 得 \(n\)~级实阵 \(B_2\).
+%     加 \(B_1\) 的行 \(1\) 的 \(-[A]_{2,1} / [A]_{1,1}\) 倍%
+%     于 \(B_1\) 的行 \(2\), 得 \(n\) 级实阵 \(B_2\).
 %     则
 %     \begin{align*}
 %         [B_2]_{i,j}  & = [B_1]_{i,j},
@@ -1381,8 +1381,8 @@
 %         \det {(B_1)} = \det {(A)}.
 %     \end{align*}
 
-%     加 \(B_2\) 的行~\(1\) 的 \(-[A]_{3,1} / [A]_{1,1}\)~倍%
-%     于 \(B_2\) 的行~\(3\), 得 \(n\)~级实阵 \(B_3\).
+%     加 \(B_2\) 的行 \(1\) 的 \(-[A]_{3,1} / [A]_{1,1}\) 倍%
+%     于 \(B_2\) 的行 \(3\), 得 \(n\) 级实阵 \(B_3\).
 %     则
 %     \begin{align*}
 %         [B_3]_{i,j}  & = [B_2]_{i,j},
@@ -1396,8 +1396,8 @@
 
 %     ……
 
-%     加 \(B_{n-1}\) 的行~\(1\) 的 \(-[A]_{n,1} / [A]_{1,1}\)~倍%
-%     于 \(B_{n-1}\) 的行~\(n\), 得 \(n\)~级实阵 \(B_n\).
+%     加 \(B_{n-1}\) 的行 \(1\) 的 \(-[A]_{n,1} / [A]_{1,1}\) 倍%
+%     于 \(B_{n-1}\) 的行 \(n\), 得 \(n\) 级实阵 \(B_n\).
 %     则
 %     \begin{align*}
 %         [B_n]_{i,j}  & = [B_{n-1}]_{i,j},
@@ -1409,7 +1409,7 @@
 %         \det {(B_{n-1})} = \det {(A)}.
 %     \end{align*}
 
-%     综上, 我们作出了一个 \(n\)~级实阵 \(B_n\) 适合如下条件:
+%     综上, 我们作出了一个 \(n\) 级实阵 \(B_n\) 适合如下条件:
 %     \begin{align*}
 %         [B_n]_{1,j}  & = [A]_{1,j};                 \\
 %         [B_n]_{i,1}  & = 0,          & \quad i > 1; \\
@@ -1418,7 +1418,7 @@
 %                      & \quad i > 1;                 \\
 %         \det {(B_n)} & = \det {(A)}.
 %     \end{align*}
-%     作 \(n-1\)~级实阵 \(C = B_n (1|1)\).
+%     作 \(n-1\) 级实阵 \(C = B_n (1|1)\).
 %     则
 %     \begin{align*}
 %         [C]_{i,j}  & = [B_n]_{i+1,j+1}
@@ -1615,7 +1615,7 @@
 当然, 如下命题也是对的 (利用转置):
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级实阵.
+    设 \(A\) 是一个 \(n\) 级实阵.
     设对任何不超过 \(n\) 的正整数 \(i\),
     \begin{align*}
         [A]_{i,i} >
@@ -1638,17 +1638,17 @@
             3 & 8 & 4 \\
             5 & 1 & 7 \\
     \end{bmatrix}\)
-    是一个 \(3\)~级实阵.
+    是一个 \(3\) 级实阵.
     不难算出, \(9 > |6| + |2|\),
     \(8 > |3| + |4|\),
     且 \(7 > |5| + |1|\).
     于是, \(\det {(A)} > 0\).
-    (其实, 不难算出, \(\det {(A)} = 388.\))
+    (其实, 不难算出, \(\det {(A)} = 388\).)
 \end{example}
 
 有时, 一个实方阵 \(A\) 可能不适合定理的条件, 故我们无法直接地用定理.
 不过, 既然我们研究是否 \(\det {(A)} > 0\),
-我们可找 \(2\)~个跟 \(A\) 同尺寸的实阵 \(B\), \(C\),
+我们可找 \(2\) 个跟 \(A\) 同尺寸的实阵 \(B\), \(C\),
 使 \(\det {(B)} \det {(C)} > 0\),
 且 \(BAC\) 适合定理的条件.
 则 \(\det {(BAC)} > 0\).
@@ -1658,7 +1658,7 @@
 
 \begin{example}[continues=emp:NonzeroDet3]
     设 \(n \geq 2\).
-    设 \(n\)~级实阵 \(A\) 适合
+    设 \(n\) 级实阵 \(A\) 适合
     \begin{align*}
         [A]_{i,j} =
         \begin{cases}
@@ -1672,11 +1672,11 @@
             & \text{别的情形}.
         \end{cases}
     \end{align*}
-    我们无法直接地用定理说明 \(\det {(A)} > 0\).
+    一般地, 我们无法直接地用定理说明 \(\det {(A)} > 0\).
 
     记 \(c_k = 1 - 1/(k+1) = k/(k+1) > 0\),
     \(k = 1\), \(2\), \(\dots\), \(n\).
-    作 \(n\)~级实阵
+    作 \(n\) 级实阵
     \begin{align*}
         C =
         \begin{bmatrix}
@@ -1738,7 +1738,7 @@
 我们还有如下定理.
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级实阵 (\(n \geq 2\)).
+    设 \(A\) 是一个 \(n\) 级实阵 (\(n \geq 2\)).
     设对任何不超过 \(n\) 的正整数 \(i\),
     \([A]_{i,i} > 0\).
     设对任何不超过 \(n\), 且不等的正整数 \(j\), \(k\),
@@ -1759,11 +1759,11 @@
 \begin{proof}
     作命题 \(P(n)\):
     \begin{quotation}
-        对任何适合如下条件的 \(n\)~级实阵 \(A\),
+        对任何适合如下条件的 \(n\) 级实阵 \(A\),
         \(\det {(A)} > 0\):
         \begin{quotation}
             (1)
-            对任何不超过 \(n\)~的正整数 \(i\),
+            对任何不超过 \(n\) 的正整数 \(i\),
             \([A]_{i,i} > 0\);
 
             (2)
@@ -1782,11 +1782,11 @@
         \end{quotation}
     \end{quotation}
     我们用数学归纳法证明,
-    对任何高于 \(1\)~的正整数 \(n\),
+    对任何高于 \(1\) 的正整数 \(n\),
     \(P(n)\) 是对的.
 
     \(P(2)\) 是对的.
-    任取 \(2\)~级实阵
+    任取 \(2\) 级实阵
     \begin{align*}
         A =
         \begin{bmatrix}
@@ -1805,7 +1805,7 @@
     设 \(P(n-1)\) 是对的.
     我们要由此证 \(P(n)\) 是对的.
 
-    设 \(A\) 是一个 \(n\)~级实阵.
+    设 \(A\) 是一个 \(n\) 级实阵.
     设对任何不超过 \(n\) 的正整数 \(i\),
     \([A]_{i,i} > 0\).
     设对任何不超过 \(n\), 且不等的正整数 \(j\), \(k\),
@@ -1821,7 +1821,7 @@
         \Bigg).
     \end{align*}
 
-    作 \(n \times n\)~实阵 \(A_t\) 如下:
+    作 \(n \times n\) 实阵 \(A_t\) 如下:
     \begin{align*}
         [A_t]_{i,j} =
         \begin{cases}
@@ -1830,8 +1830,8 @@
             t\, [A]_{1,j}, & \text{别的情形}.
         \end{cases}
     \end{align*}
-    我们考虑 \(A_t\)~的行列式.
-    按行~\(1\) 展开, 得
+    我们考虑 \(A_t\) 的行列式.
+    按行 \(1\) 展开, 得
     \begin{align*}
         \det {(A_t)}
         = {} &
@@ -1873,7 +1873,7 @@
     则 \(m\), \(b\) 是实数, 且
     \(\det {(A_t)} = mt + b\).
 
-    作 \(n-1\)~级实阵 \(C = A(1 | 1)\).
+    作 \(n-1\) 级实阵 \(C = A(1 | 1)\).
     则 \([C]_{w,y} = [A]_{w+1,y+1}\),
     且 \([C]_{w,w} = [A]_{w+1,w+1} > 0\).
     对 \(v\), \(w < n\),
@@ -1926,7 +1926,7 @@
     所以, 由假定, \(\det {(A(1|1))} = \det {(C)} > 0\).
     因为 \([A]_{1,1} > 0\), \(b > 0\).
 
-    设 \(t\) 是不超过 \(1\)~的正数.
+    设 \(t\) 是不超过 \(1\) 的正数.
     则 \(0 \leq |t| = t \leq 1\).
     任取不超过 \(n\) 的正整数 \(j\), \(k\),
     且 \(j \neq k\).
@@ -2049,7 +2049,7 @@
 
 % the old proof, which works but is not so good
 % \begin{proof}
-%     设 \(A\) 是一个 \(n\)~级实阵 (\(n \geq 2\)).
+%     设 \(A\) 是一个 \(n\) 级实阵 (\(n \geq 2\)).
 %     设对任何不超过 \(n\) 的正整数 \(i\),
 %     \([A]_{i,i} > 0\).
 %     设对任何不超过 \(n\), 且不等的正整数 \(j\), \(k\),
@@ -2065,7 +2065,7 @@
 %         \Bigg).
 %     \end{align*}
 %     我们知道, 有
-%     \(n-1\)~个互不相同的, 且不超过 \(n\) 的正整数
+%     \(n-1\) 个互不相同的, 且不超过 \(n\) 的正整数
 %     \(i_1\), \(i_2\), \(\dots\), \(i_{n-1}\),
 %     使对任何不超过 \(n-1\) 的正整数 \(w\),
 %     \begin{align*}
@@ -2082,7 +2082,7 @@
 %     去除 \(i_1\), \(\dots\), \(i_{n-1}\) 后,
 %     还剩一个数.
 %     我们叫它 \(i_n\).
-%     作 \(n \times n\)~实阵 \(A_t\) 如下:
+%     作 \(n \times n\) 实阵 \(A_t\) 如下:
 %     \begin{align*}
 %         [A_t]_{i,j} =
 %         \begin{cases}
@@ -2091,8 +2091,8 @@
 %             t\, [A]_{i_n,j}, & \text{别的情形}.
 %         \end{cases}
 %     \end{align*}
-%     我们考虑 \(A_t\)~的行列式.
-%     按行~\(i_n\) 展开, 得
+%     我们考虑 \(A_t\) 的行列式.
+%     按行 \(i_n\) 展开, 得
 %     \begin{align*}
 %         \det {(A_t)}
 %         = {} &
@@ -2134,7 +2134,7 @@
 %     则 \(m\), \(b\) 是实数, 且
 %     \(\det {(A_t)} = mt + b\).
 
-%     作 \(n-1\)~级实阵 \(C = A(i_n | i_n)\).
+%     作 \(n-1\) 级实阵 \(C = A(i_n | i_n)\).
 %     则 \([C]_{w,y} = [A]_{i_w,i_y}\)
 %     (因为已设 \(i_1 < i_2 < \dots < i_{n-1}\)),
 %     且对 \(w < n\),
@@ -2160,10 +2160,10 @@
 %         {|[C]_{w,y}|}.
 %     \end{align*}
 %     故 \(\det {(A(i_n | i_n))} = \det {(C)} > 0\),
-%     由本节的第~1~个定理.
+%     由本节的第 1 个定理.
 %     则 \(b > 0\).
 
-%     设 \(t\) 是不超过 \(1\)~的正数.
+%     设 \(t\) 是不超过 \(1\) 的正数.
 %     则 \(0 \leq |t| = t \leq 1\).
 %     任取不超过 \(n\), 且不等的正整数 \(j\), \(k\).
 %     若 \(j\), \(k\) 都不是 \(i_n\), 则
@@ -2279,7 +2279,7 @@
 当然, 如下命题也是对的 (利用转置):
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级实阵 (\(n \geq 2\)).
+    设 \(A\) 是一个 \(n\) 级实阵 (\(n \geq 2\)).
     设对任何不超过 \(n\) 的正整数 \(i\),
     \([A]_{i,i} > 0\).
     设对任何不超过 \(n\), 且不等的正整数 \(j\), \(k\),
@@ -2304,7 +2304,7 @@
             4  & 15 & 1 \\
             13 & 15 & 3 \\
     \end{bmatrix}\)
-    是一个 \(3\)~级实阵.
+    是一个 \(3\) 级实阵.
 
     取实阵
     \begin{align*}
@@ -2368,7 +2368,7 @@
     既然 \(0 < \det {(BAC)} = \det {(B)} \det {(A)} \det {(C)}\),
     \(\det {(B)} > 0\), 且 \(\det {(C)} > 0\),
     故 \(\det {(A)} > 0\).
-    (其实, 不难算出, \(\det {(A)} = 476.\))
+    (其实, 不难算出, \(\det {(A)} = 476\).)
 \end{example}
 
 \endgroup
@@ -2381,9 +2381,9 @@ or be greater than zero (for a real square matrix A).
 The theorem that
 A X = 0 has a nonzero solution if det (A) = 0
 is used,
-but it is proved at least two times
+but it is proved at least twice
 (in sections 23 and 25 of chapter 1).
-It is fine that one takes this theorem for granted.
+It is fine to take this theorem for granted.
 
 With this theorem, one gets two (or four, if variants are included)
 necessary conditions that det (A) be zero
@@ -2400,12 +2400,12 @@ if f: [u, v] \to R is continuous,
 and f(t) is nonzero for every t in [u, v],
 and f(x) > 0 for some x in [u, v],
 then f(t) > 0 for every t in [u, v].
-As is "commented",
+As noted in a comment,
 I know how to prove the two sufficient conditions
 in a short and elegant way that uses the above fact.
 However, considering that not everyone knows calculus well,
 I give (and only use) the following special case:
-if f(t) = mt + b for (every) t in [0, 1]
+if f(t) = mt + b for every t in [0, 1]
 (for some real numbers m and b),
 and f(t) is nonzero for every t in [0, 1],
 and b = f(0) > 0,
@@ -2415,8 +2415,8 @@ the proofs of the two sufficient conditions
 have to be longer.
 
 Note that these theorems are closely related to
-the theorem of Gerschgorin (Гершгорин) discs
-and the theorem of Brauer's ovals of Cassini,
+the Gerschgorin (Гершгорин) disc theorem
+and the theorem on Brauer's ovals of Cassini,
 which can be used to bound the set of eigenvalues
 of a (complex) square matrix.
 However, I do not even mention in my book

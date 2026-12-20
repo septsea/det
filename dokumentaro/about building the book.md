@@ -14,10 +14,10 @@ I have put the source code of this book on the following sites:
 - [https://launchpad.net/det](https://launchpad.net/det)
 
 **获取方法甲:** (推荐)  
-**The first one of methods of getting the source code:** (Recommended)
+**The first method of getting the source code:** (Recommended)
 
 打开命令行. 执行下列几句话的任何一句. 假如您失败了, 您可多试几次, 或换一句话.  
-Open the terminal. Execute any of the following commands. If one command is not executed successfully, you please try it again, or try another command.
+Open the terminal. Execute any of the following commands. If one command is not executed successfully, please try it again, or try another command.
 
 ```bash
 git clone git@gitee.com:septsea/det.git
@@ -95,7 +95,7 @@ git clone https://git.launchpad.net/det
 If you do not know what `git clone` does, please teach yourself about that. Information on the internet is better than my words.
 
 **获取方法乙:**  
-**The second one of methods of getting the source code:**
+**The second method of getting the source code:**
 
 您打开  
 Open any of the following sites:
@@ -134,7 +134,7 @@ tlmgr update --reinstall-forcibly-removed --all --self --repository https://mirr
 to update the packages. (See [https://tug.org/historic/](https://tug.org/historic/) for more information.)
 
 当我说 "执行" 时, 请您打开一个可执行命令的窗口, 并进入 [`libro.tex`](../libro.tex) 所在的目录.  
-When I say "execute", you please open a terminal window
+When I say "execute", please open a terminal window
 and go to the folder in which the file [`libro.tex`](../libro.tex) is.
 
 您可用下面的任何方法编本书:
@@ -154,7 +154,7 @@ Use any of the following methods to build the book.
 - Execute `make lua` .
 - Execute `latexmk -lualatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro` .
 - In Visual Studio Code, open the folder in which the file [`libro.tex`](../libro.tex) is. (You can press `F1` or `Ctrl+Shift+p` or `Command+Shift+p`, type `File: Open Folder`, and click on the item that contains "File: Open Folder...". Find and open the folder.) If you have installed the extension "LaTeX Workshop" by James Yu, you will be able to build the book easily (if not, why not install it?).
-- If you do not like any methods that I give here, it is fine that you use a method that you like as long as you can build the book. You **have to** use either XeLaTeX or LuaLaTeX. They both function perfectly well on my computer.
+- If you do not like any methods that I give here, you can use any method that you like as long as you can build the book. You **have to** use either XeLaTeX or LuaLaTeX. They both function perfectly well on my computer.
 
 ## 关于字体 (About fonts)
 
@@ -194,7 +194,7 @@ Downloading LXGW WenKai Mono is easy. Download `LXGWWenKaiMono-Light.ttf` [here]
 我教您如何安装字体. 我假定您用窗系统 (Windows). 选中您想安装的字体文件 (`.ttf` 文件 / `.otf` 文件). (注意, 您可以一次选多个.) 右击它 (们). **点一下 "为所有用户安装".** 不难吧? 若您用别的系统, 您就自行寻找方法吧 (我不熟悉别的系统).  
 I tell you how to install fonts. I suppose that you use Windows. Select the font(s) that you want to install (`.ttf` and/or `.otf` files). Right-click on it/them. **Click on "Install for all users".** It is not hard, is it? If you use another operating system, please find the method elsewhere (I am sorry that I am not familiar with operating systems other than Windows).
 
-我准备了一个小文件 [`tiparoj.tex`](../tiparoj.tex). 若您认为, 您的电脑里已有这 7 个字体, 且乳胶认识它们, 就可以试编 [`tiparoj.tex`](../tiparoj.tex), 验证此事:
+我准备了一个小文件 [`tiparoj.tex`](../tiparoj.tex). 若您认为, 您的电脑里已有这 6 个字体, 且乳胶认识它们, 就可以试编 [`tiparoj.tex`](../tiparoj.tex), 验证此事:
 <!-- - 可以执行 [`testfonts.cmd`](../testfonts.cmd); -->
 - 可以执行 `make fonts`;
 - 可以执行 `make tiparoj`;
@@ -204,7 +204,7 @@ I tell you how to install fonts. I suppose that you use Windows. Select the font
 
 当然, 若您不想用这些方法, 您就自己设法吧.
 
-I contained a small file [`tiparoj.tex`](../tiparoj.tex) in this repository. If you believe that there are the seven fonts on your computer, and that LaTeX knows them well, you can build [`tiparoj.tex`](../tiparoj.tex) to check whether that is the case.
+I have included a small file [`tiparoj.tex`](../tiparoj.tex) in this repository. If you believe that there are the six fonts on your computer, and that LaTeX knows them well, you can build [`tiparoj.tex`](../tiparoj.tex) to check whether that is the case.
 <!-- - You can execute [`testfonts.cmd`](../testfonts.cmd); -->
 - you can execute `make fonts`;
 - you can execute `make tiparoj`;
@@ -227,11 +227,11 @@ to contain the Korean script (諺文/韓㐎; 언문/한글; eonmun/han'geul).
 
 ## 关于 "美客" (`make`) (About `make`)
 
-您当然可在窗上用美客. [去这儿下载](https://sourceforge.net/projects/ezwinports/files/). 一般地, 下载 `make-x.y-without-guile-w32-bin.zip` 即可 (其中, `x.y` 是版本号). 您置 `make.exe` 所在的文件夹于环境变量里, 就能用 `make` 了. 若您用包管理器 `winupg`, 您可执行 `winget install ezwinports.make` 以安装美客.  
-You can certainly use `make` on Windows. Download it [here](https://sourceforge.net/projects/ezwinports/files/). Just download the file `make-x.y-without-guile-w32-bin.zip` (in which `x.y` is the version number). Put `make.exe` into the folder which is in the environmental variables, and you will be able to use `make`. If you use `winupg` the package manager, you can execute `winget install ezwinports.make` to install `make`.
+您当然可在窗上用美客. [去这儿下载](https://sourceforge.net/projects/ezwinports/files/). 一般地, 下载 `make-x.y-without-guile-w32-bin.zip` 即可 (其中, `x.y` 是版本号). 您置 `make.exe` 所在的文件夹于环境变量里, 就能用 `make` 了. 若您用包管理器 `winget`, 您可执行 `winget install ezwinports.make` 以安装美客.  
+You can certainly use `make` on Windows. Download it [here](https://sourceforge.net/projects/ezwinports/files/). Just download the file `make-x.y-without-guile-w32-bin.zip` (in which `x.y` is the version number). Put `make.exe` into a folder that is in the environment variables, and you will be able to use `make`. If you use the package manager `winget`, you can execute `winget install ezwinports.make` to install `make`.
 
 **美客只是可选项.**  
-**`make` is just optional.**
+**`make` is optional.**
 
 ## About MiKTeX
 
@@ -258,9 +258,9 @@ The following packages are needed if LuaLaTeX is used:
 > lua-uni-algos, subfiles, import, ctex, luatexja, infwarerr, luatexbase, ctablestack, ltxcmds, everyhook, svn-prov, lua-ul, adobemapping, chinese-jfm, zhnumber, xits, fira, mathtools, unicode-math, lualatex-math, amscls, thmtools, kvsetkeys, titlesec, fancyhdr, xurl, kvdefinekeys, pdfescape, hycolor, refcount, gettitlestring, kvoptions, stringenc, intcalc, bitset, bigintcalc, rerunfilecheck, uniquecounter, logreq, biblatex-gb7714-2015, xstring, hologo, bookmark
 
 <!-- You might be curious about why `latexmk` is not used here. Two reasons:  
-- `latexmk` is not (yet) part of a default installation of MiKTeX, but can be installed manually if needed. However, because MiKTeX does not contain Perl, on which `latexmk` depends, one has to install Perl manually in order to use `latexmk` (if there is no Perl executable file). (If one is willing to install Perl, one is highly recommended using `latexmk`.)
+- `latexmk` is not (yet) part of a default installation of MiKTeX, but can be installed manually if needed. However, because MiKTeX does not contain Perl, on which `latexmk` depends, one has to install Perl manually in order to use `latexmk` (if there is no Perl executable file). (If one is willing to install Perl, one is highly advised to use `latexmk`.)
 - MiKTeX does include `texify`, which is an alternative to `latexmk` and does not depend on Perl as `latexmk` does, as part of a default installation of MiKTeX. However, `texify` does not get along well with `biber`. (The issue existed many years ago and has not been fixed yet.)
 
-Given the above considerations, I decide that I keep using TeX Live for this project.
+Given the above considerations, I decide to keep using TeX Live for this project.
 
 Postscript: The package `fandol` (a set of a few Chinese fonts) can be installed, if needed. -->

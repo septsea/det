@@ -8,7 +8,7 @@
 \section{杂例}
 
 \begin{example}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     设 \(k\) 是数.
     证明, \(\det {(kA)} = k^n \det {(A)}\).
 \end{example}
@@ -22,7 +22,7 @@
 % determinanto - determinantoj.tex
 \ifSubfilesClassLoaded{%
     \begin{restatable}[行列式]{definition}{DefinitionDeterminants}
-        设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+        设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
         定义 \(A\) 的\emph{行列式}
         \begin{align*}
             \det {(A)} =
@@ -39,7 +39,7 @@
     取数 \(k\).
     具体地, 设 \(P(n)\) 为命题
     \begin{quotation}
-        对任何 \(n\)~级阵 \(A\),
+        对任何 \(n\) 级阵 \(A\),
         \begin{align*}
             \det {(kA)} = k^n \det {(A)}.
         \end{align*}
@@ -48,7 +48,7 @@
     对任何正整数 \(n\), \(P(n)\) 是对的.
 
     \(P(1)\) 是对的.
-    任取 \(1\)~级阵 \(A = [a]\).
+    任取 \(1\) 级阵 \(A = [a]\).
     那么, \(kA = [ka]\).
     所以,
     \begin{align*}
@@ -57,8 +57,8 @@
 
     现在, 我们假定 \(P(m-1)\) 是对的.
     我们要证 \(P(m)\) 也是对的.
-    任取 \(m\)~级阵 \(A\).
-    按 \(kA\)~的列~\(1\) 展开, 得
+    任取 \(m\) 级阵 \(A\).
+    按 \(kA\) 的列 \(1\) 展开, 得
     \begin{align*}
         \det {(kA)}
         = {} & \sum_{i = 1}^{m}
@@ -67,7 +67,7 @@
         = {} & \sum_{i = 1}^{m}
         {(-1)^{i+1} k [A]_{i,1} \det {((kA) (i|1))}}.
     \end{align*}
-    注意, 每个 \((kA)(i|1)\) 都是 \(m-1\)~级阵.
+    注意, 每个 \((kA)(i|1)\) 都是 \(m-1\) 级阵.
     并且, 不难验证, \((kA)(i|1) = k(A(i|1))\).
     从而, 根据假定,
     \begin{align*}
@@ -101,7 +101,7 @@
 \begin{definition}
     设 \(A\), \(B\), \(C\), \(D\)
     分别是 \(m \times s\), \(n \times s\),
-    \(m \times t\), \(n \times t\)~阵.
+    \(m \times t\), \(n \times t\) 阵.
     我们约定, 记号
     \begin{align*}
         \begin{bmatrix}
@@ -109,9 +109,9 @@
             B & D \\
         \end{bmatrix}
     \end{align*}
-    表示一个 \((m + n) \times (s + t)\)-阵 \(M\),
-    且对任何不超过 \(m + n\)~的正整数 \(i\)
-    与不超过 \(s + t\)~的正整数 \(j\),
+    表示一个 \((m + n) \times (s + t)\) 阵 \(M\),
+    且对任何不超过 \(m + n\) 的正整数 \(i\)
+    与不超过 \(s + t\) 的正整数 \(j\),
     \begin{align*}
         [M]_{i,j} =
         \begin{cases}
@@ -180,7 +180,7 @@
 
 设 \(A\), \(B\), \(C\), \(D\)
 分别是 \(m \times s\), \(n \times s\),
-\(m \times t\), \(n \times t\)~阵.
+\(m \times t\), \(n \times t\) 阵.
 再设
 \begin{align*}
     M =
@@ -199,14 +199,14 @@
         B(|j)  & D     \\
     \end{bmatrix},
 \end{align*}
-其中, \(B(|j)\) 表示去除 \(B\)~的列~\(j\) 后得到的阵
+其中, \(B(|j)\) 表示去除 \(B\) 的列 \(j\) 后得到的阵
 (不去除它的行),
-且 \(C(i|)\) 表示去除 \(C\)~的行~\(i\) 后得到的阵
+且 \(C(i|)\) 表示去除 \(C\) 的行 \(i\) 后得到的阵
 (不去除它的列).
 
 \begin{example}
-    设 \(A\), \(D\) 分别是 \(n\), \(t\)~级阵.
-    设 \(C\) 是 \(n \times t\)~阵.
+    设 \(A\), \(D\) 分别是 \(n\), \(t\) 级阵.
+    设 \(C\) 是 \(n \times t\) 阵.
     证明,
     \begin{align*}
         \det {
@@ -217,7 +217,7 @@
         }
         = \det {(A)} \det {(D)},
     \end{align*}
-    其中, 左下角的 \(0\) 指 \(t \times n\)~零阵.
+    其中, 左下角的 \(0\) 指 \(t \times n\) 零阵.
 \end{example}
 
 % 若您学过 ``按多列 (行) 展开行列式'',
@@ -233,10 +233,10 @@
 
 \begin{proof}
     我们用数学归纳法证明此事.
-    取 \(t\)~级阵 \(D\).
+    取 \(t\) 级阵 \(D\).
     具体地, 设 \(P(n)\) 为命题
     \begin{quotation}
-        对任何 \(n\)~级阵 \(A\), 任何 \(n \times t\)~阵 \(C\),
+        对任何 \(n\) 级阵 \(A\), 任何 \(n \times t\) 阵 \(C\),
         \begin{align*}
             \det {
                 \begin{bmatrix}
@@ -246,7 +246,7 @@
             }
             = \det {(A)} \det {(D)},
         \end{align*}
-        其中, 左下角的 \(0\) 指 \(t \times n\)~零阵.
+        其中, 左下角的 \(0\) 指 \(t \times n\) 零阵.
     \end{quotation}
     则, 我们的目标是,
     对任何正整数 \(n\), \(P(n)\) 是对的.
@@ -261,7 +261,7 @@
             0 & D \\
         \end{bmatrix},
     \end{align*}
-    其中, 左下角的 \(0\) 指 \(t \times 1\)~零阵.
+    其中, 左下角的 \(0\) 指 \(t \times 1\) 零阵.
     则
     \begin{align*}
         & \det {(J)}
@@ -284,7 +284,7 @@
 
     现在, 我们假定 \(P(m-1)\) 是对的.
     我们要证 \(P(m)\) 也是对的.
-    任取 \(m\)~级阵 \(A\).
+    任取 \(m\) 级阵 \(A\).
     记
     \begin{align*}
         M =
@@ -293,7 +293,7 @@
             0 & D \\
         \end{bmatrix},
     \end{align*}
-    其中, 左下角的 \(0\) 指 \(t \times m\)~零阵.
+    其中, 左下角的 \(0\) 指 \(t \times m\) 零阵.
     则
     \begin{align*}
         & \det {(M)}
@@ -322,7 +322,7 @@
             0      & D     \\
         \end{bmatrix},
     \end{align*}
-    其中, 左下角的 \(0\) 指 \(t \times (m-1)\)~零阵.
+    其中, 左下角的 \(0\) 指 \(t \times (m-1)\) 零阵.
     根据假定,
     \begin{align*}
         \det {(M(i|1))} = \det {(A(i|1))} \det {(D)}.
@@ -346,6 +346,6 @@
 
 \end{document}
 
-This material contains two exercises about determinant.
+This material contains two exercises about determinants.
 They are easy, and can be solved
 only with the definition.

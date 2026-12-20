@@ -18,7 +18,7 @@
 我们知道:
 
 (1)
-存在数 \(0\), 使对任何数 \(a\),  \(0 + a = a = a + 0\);
+存在数 \(0\), 使对任何数 \(a\), \(0 + a = a = a + 0\);
 
 (2)
 对任何数 \(a\), 存在数 \(-a\), 使 \((-a) + a = 0 = a + (-a)\).
@@ -44,19 +44,19 @@
 类似地:
 
 (3)
-存在 \(m \times n\)~阵 \(0\),
-使对任何 \(m \times n\)~阵 \(X\),
+存在 \(m \times n\) 阵 \(0\),
+使对任何 \(m \times n\) 阵 \(X\),
 \(0 + X = X = X + 0\);
 
 (4)
-对任何 \(m \times n\)~阵 \(X\),
-存在 \(m \times n\)~阵 \(-X\),
+对任何 \(m \times n\) 阵 \(X\),
+存在 \(m \times n\) 阵 \(-X\),
 使 \((-X) + X = 0 = X + (-X)\).
 
 于是, 我们得
 
 \begin{theorem}
-    设 \(A\), \(B\), \(C\) 都是 \(m \times n\)~阵.
+    设 \(A\), \(B\), \(C\) 都是 \(m \times n\) 阵.
     若 \(A + B = A + C\), 或 \(B + A = C + A\),
     则 \(B = C\).
 \end{theorem}
@@ -98,7 +98,7 @@
 先看一个简单的事实.
 
 \begin{theorem}
-    设 \(A\), \(B\) 是 \(m \times n\)~阵.
+    设 \(A\), \(B\) 是 \(m \times n\) 阵.
     设 \(x \neq 0\) 是一个数.
     若 \(xA = xB\), 则 \(A = B\).
 \end{theorem}
@@ -116,20 +116,20 @@
 以下是本节的主要结论.
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵, 且 \(\det {(A)} \neq 0\).
+    设 \(A\) 是一个 \(n\) 级阵, 且 \(\det {(A)} \neq 0\).
 
-    设 \(n \times m\)~阵 \(B\), \(C\) 适合 \(AB = AC\).
+    设 \(n \times m\) 阵 \(B\), \(C\) 适合 \(AB = AC\).
     则 \(B = C\).
 
-    设 \(m \times n\)~阵 \(F\), \(G\) 适合 \(FA = GA\).
+    设 \(m \times n\) 阵 \(F\), \(G\) 适合 \(FA = GA\).
     则 \(F = G\).
 \end{theorem}
 
 \begin{proof}
-    我证第~1~个; 我留第~2~个为您的习题.
+    我证第 1 个; 我留第 2 个为您的习题.
 
-    设 \(A\) 是一个 \(n\)~级阵, 且 \(\det {(A)} \neq 0\).
-    设 \(n \times m\)~阵 \(B\), \(C\) 适合 \(AB = AC\).
+    设 \(A\) 是一个 \(n\) 级阵, 且 \(\det {(A)} \neq 0\).
+    设 \(n \times m\) 阵 \(B\), \(C\) 适合 \(AB = AC\).
     则
     \begin{align*}
         \operatorname{adj} {(A)}\, (AB)
@@ -160,27 +160,27 @@
 % 不过, 还是以上结论更常用, 更常见.
 
 \begin{theorem}
-    设 \(A\) 是一个 \(s \times n\)~阵.
-    设 \(A\) 有一个行列式非零的 \(n\)~级子阵
+    设 \(A\) 是一个 \(s \times n\) 阵.
+    设 \(A\) 有一个行列式非零的 \(n\) 级子阵
     \begin{align*}
         L = A\submat{i_1,i_2,\dots,i_n}{1,2,\dots,n},
     \end{align*}
     其中, \(1 \leq i_1 < \dots < i_n \leq s\).
-    设 \(n \times m\)~阵 \(B\), \(C\) 适合 \(AB = AC\).
+    设 \(n \times m\) 阵 \(B\), \(C\) 适合 \(AB = AC\).
     则 \(B = C\).
 
-    设 \(H\) 是一个 \(n \times t\)~阵.
-    设 \(H\) 有一个行列式非零的 \(n\)~级子阵
+    设 \(H\) 是一个 \(n \times t\) 阵.
+    设 \(H\) 有一个行列式非零的 \(n\) 级子阵
     \begin{align*}
         K = H\submat{1,2,\dots,n}{j_1,j_2,\dots,j_n},
     \end{align*}
     其中, \(1 \leq j_1 < \dots < j_n \leq t\).
-    设 \(m \times n\)~阵 \(F\), \(G\) 适合 \(FH = GH\).
+    设 \(m \times n\) 阵 \(F\), \(G\) 适合 \(FH = GH\).
     则 \(F = G\).
 \end{theorem}
 
 \begin{proof}[证~1]
-    我证第~1~个; 我留第~2~个为您的习题.
+    我证第 1 个; 我留第 2 个为您的习题.
 
     注意, \([L]_{p,v} = [A]_{i_p,v}\).
     注意,
@@ -196,24 +196,24 @@
     类似地, \([L C]_{u,j} = [A C]_{i_u,j}\).
     因为 \(A B = A C\),
     我们得 \([L B]_{u,j} = [L C]_{u,j}\).
-    注意, \(L B\) 与 \(L C\) 都是 \(n \times m\)~阵.
+    注意, \(L B\) 与 \(L C\) 都是 \(n \times m\) 阵.
     则 \(L B = L C\).
     因为 \(\det {(L)} \neq 0\),
     由上个定理, \(B = C\).
 \end{proof}
 
 \begin{proof}[证~2]
-    我证第~1~个; 我留第~2~个为您的习题.
+    我证第 1 个; 我留第 2 个为您的习题.
 
     注意, \([L]_{p,v} = [A]_{i_p,v}\).
 
     从 \(1\), \(2\), \(\dots\), \(s\)
     去除 \(i_1\), \(i_2\), \(\dots\), \(i_n\)
-    后, 还剩 \(s - n\)~个数.
-    我们从小到大地叫这 \(s - n\)~个数为
+    后, 还剩 \(s - n\) 个数.
+    我们从小到大地叫这 \(s - n\) 个数为
     \(i_{n+1}\), \(\dots\), \(i_s\).
 
-    作 \(n \times s\)~阵 \(X\) 如下:
+    作 \(n \times s\) 阵 \(X\) 如下:
     \begin{align*}
         [X]_{u,i_p} =
         \begin{cases}
@@ -274,10 +274,10 @@
 
 \section{古伴的性质 (1)}
 
-本节, 我们学习古伴的 \(3\)~个性质.
+本节, 我们学习古伴的 \(3\) 个性质.
 
-一个 \(n\)~级阵 \(A\) 的古伴 \(\operatorname{adj} {(A)}\)
-是一个 \(n\)~级阵,
+一个 \(n\) 级阵 \(A\) 的古伴 \(\operatorname{adj} {(A)}\)
+是一个 \(n\) 级阵,
 其的 \((i, j)\)-元
 \begin{align*}
     [\operatorname{adj} {(A)}]_{i,j} = (-1)^{j+i} \det {(A(j|i))}.
@@ -290,7 +290,7 @@
 \end{align*}
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     则 \(\operatorname{adj} {(A^{\mathrm{T}})}
     = (\operatorname{adj} {(A)})^{\mathrm{T}}\).
 \end{theorem}
@@ -319,11 +319,11 @@
     \end{align*}
 \end{proof}
 
-不难看出, 若 \(B\) 是 \(n\)~级阵, 且 \(c\) 是数, 则
+不难看出, 若 \(B\) 是 \(n\) 级阵, 且 \(c\) 是数, 则
 \(\det {(cB)} = c^n \det {(B)}\).
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     设 \(c\) 是数.
     则 \(\operatorname{adj} {(cA)}
     = c^{n-1} \operatorname{adj} {(A)}\).
@@ -332,7 +332,7 @@
 \begin{proof}
     注意,
     \((cA) (j|i) = c (A (j|i))\),
-    且 \(A (j|i)\) 是 \(n-1\)~级阵,
+    且 \(A (j|i)\) 是 \(n-1\) 级阵,
     故
     \begin{align*}
         [\operatorname{adj} {(cA)}]_{i,j}
@@ -357,11 +357,11 @@
     \end{align*}
 \end{proof}
 
-% restatable that one has manually to repeat
+% restatable that one has to repeat manually
 % in at least one other file:
 % postrakonto - pfaffoj.tex
 \begin{restatable}{theorem}{TheoremDetOfAdjugate}
-    设 \(A\) 是 \(n\)~级阵 (\(n \geq 2\)).
+    设 \(A\) 是 \(n\) 级阵 (\(n \geq 2\)).
     则
     \(\det {(\operatorname{adj} {(A)})} = (\det {(A)})^{n-1}\).
 \end{restatable}
@@ -386,7 +386,7 @@
         \det {(A)}\, (\det {(A)})^{n-1}.
     \end{align*}
     若 \(\det {(A)} \neq 0\),
-    我们可在等式的 \(2\)~边消去它,
+    我们可在等式的 \(2\) 边消去它,
     得到结论.
 
     若 \(A = 0\), 则 \(\operatorname{adj} {(A)} = 0\),
@@ -419,7 +419,7 @@
 % \(A\) 的古伴的子阵与 \(A\) 的子阵的关系.
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     设 \(k\) 是不超过 \(n\) 的正整数.
     设正整数 \(i_1\), \(i_2\), \(\dots\), \(i_k\)
     不超过 \(n\), 且是从小到大的.
@@ -461,7 +461,7 @@
 还剩 \(n - k\) 个数.
 我们从小到大地叫这 \(n - k\) 个数为
 \(j_{k+1}\), \(\dots\), \(j_n\).
-作 \(n\)~级阵 \(B\) 如下:
+作 \(n\) 级阵 \(B\) 如下:
 \begin{align*}
     [B]_{i,j_q} =
     \begin{cases}
@@ -471,13 +471,13 @@
         & q > k.
     \end{cases}
 \end{align*}
-通俗地, \(B\) 的列~\(j_1\), \(\dots\), \(j_k\)
-分别与\(\operatorname{adj} {(A)}\)
-的列~\(j_1\), \(\dots\), \(j_k\)
+通俗地, \(B\) 的列 \(j_1\), \(\dots\), \(j_k\)
+分别与 \(\operatorname{adj} {(A)}\)
+的列 \(j_1\), \(\dots\), \(j_k\)
 相等,
-但 \(B\) 的列~\(j_{k+1}\), \(\dots\), \(j_n\)
-分别是 \(n\)~级单位阵 \(I_n\)
-的列~\(i_{k+1}\), \(\dots\), \(i_n\).
+但 \(B\) 的列 \(j_{k+1}\), \(\dots\), \(j_n\)
+分别是 \(n\) 级单位阵 \(I_n\)
+的列 \(i_{k+1}\), \(\dots\), \(i_n\).
 由此可见,
 \begin{align*}
     B\submat{i_1,\dots,i_k}{j_1,\dots,j_k}
@@ -491,16 +491,16 @@
     = B\submat{i_{k+1},\dots,i_n}{j_{k+1},\dots,j_n}
     = I_{n-k}.
 \end{align*}
-% 其中, \(I_{n-k}\) 指 \(n-k\)~级单位阵.
+% 其中, \(I_{n-k}\) 指 \(n-k\) 级单位阵.
 
-按列~\(j_{k+1}\) 展开 \(\det {(B)}\), 得
+按列 \(j_{k+1}\) 展开 \(\det {(B)}\), 得
 \begin{align*}
     \det {(B)} = (-1)^{i_{k+1}+j_{k+1}} \, 1
-    \det {(B(i_{k+1}|j_{j+1}))}.
+    \det {(B(i_{k+1}|j_{k+1}))}.
 \end{align*}
-注意, \(B\) 的列~\(j_{k+2}\) 即为
-\(B(i_{k+1}|j_{k+1})\) 的列~\(j_{k+2}-1\).
-按列~\(j_{k+2}-1\) 展开 \(\det {(B(i_{k+1}|j_{k+1}))}\),
+注意, \(B\) 的列 \(j_{k+2}\) 即为
+\(B(i_{k+1}|j_{k+1})\) 的列 \(j_{k+2}-1\).
+按列 \(j_{k+2}-1\) 展开 \(\det {(B(i_{k+1}|j_{k+1}))}\),
 得
 \begin{align*}
     \det {(B(i_{k+1}|j_{k+1}))} = (-1)^{i_{k+2}-1+j_{k+2}-1} \, 1
@@ -562,11 +562,11 @@
     = {} &
     [A]_{i,i_q}.
 \end{align*}
-通俗地, \(AB\) 的列~\(j_1\), \(\dots\), \(j_k\)
-分别与 \(\det {(A)}\,I_n\) 的列~\(j_1\), \(\dots\), \(j_k\)
+通俗地, \(AB\) 的列 \(j_1\), \(\dots\), \(j_k\)
+分别与 \(\det {(A)}\,I_n\) 的列 \(j_1\), \(\dots\), \(j_k\)
 相等,
-但 \(AB\) 的列~\(j_{k+1}\), \(\dots\), \(j_n\)
-分别是 \(A\) 的列~\(i_{k+1}\), \(\dots\), \(i_n\).
+但 \(AB\) 的列 \(j_{k+1}\), \(\dots\), \(j_n\)
+分别是 \(A\) 的列 \(i_{k+1}\), \(\dots\), \(i_n\).
 由此可见,
 \begin{align*}
     (AB)\submat{j_1,\dots,j_k}{j_1,\dots,j_k}
@@ -580,14 +580,14 @@
     = A({j_1,\dots,j_k}|{i_1,\dots,i_k}).
 \end{align*}
 
-按列~\(j_1\) 展开 \(\det {(AB)}\), 得
+按列 \(j_1\) 展开 \(\det {(AB)}\), 得
 \begin{align*}
     \det {(AB)} = (-1)^{j_1+j_1} \det {(A)}
     \det {((AB)(j_1|j_1))}.
 \end{align*}
-注意, \(AB\) 的列~\(j_2\) 即为
-\((AB)(j_1|j_1)\) 的列~\(j_2-1\).
-按列~\(j_2-1\) 展开 \(\det {((AB)(j_1|j_1))}\),
+注意, \(AB\) 的列 \(j_2\) 即为
+\((AB)(j_1|j_1)\) 的列 \(j_2-1\).
+按列 \(j_2-1\) 展开 \(\det {((AB)(j_1|j_1))}\),
 得
 \begin{align*}
     \det {((AB)(j_1|j_1))}
@@ -607,7 +607,7 @@
     \det {((AB)({j_1,\dots,j_k}|{j_1,\dots,j_k}))}.
 \end{align*}
 
-比较 \(2\)~次计算的结果, 我们得
+比较 \(2\) 次计算的结果, 我们得
 \begin{align*}
     &
     (-1)^{i_{k+1}+\dots+i_n+j_{k+1}+\dots+j_n}
@@ -649,12 +649,12 @@
 \end{align*}
 
 若 \(\det {(A)} \neq 0\),
-我们可在等式的 \(2\)~边消去它, 得式~\eqref{eq:C2401}.
+我们可在等式的 \(2\) 边消去它, 得式~\eqref{eq:C2401}.
 不过, 若 \(\det {(A)} = 0\),
 我们应如何作?
 
 \begin{theorem}
-    设 \(A\) 是一个 \(n\)~级阵.
+    设 \(A\) 是一个 \(n\) 级阵.
     设 \(\det {(A)} = 0\).
     则存在不超过 \(n\) 的正整数 \(s\),
     使对任何不超过 \(n\) 的正整数 \(j\),
@@ -665,7 +665,7 @@
     通俗地,
     存在不超过 \(n\) 的正整数 \(s\),
     使 \(\operatorname{adj} {(A)}\) 的任何一列%
-    都是 \(\operatorname{adj} {(A)}\) 的列~\(s\) 的数乘.
+    都是 \(\operatorname{adj} {(A)}\) 的列 \(s\) 的数乘.
 \end{theorem}
 
 由此, 不难看出, 若 \(\det {(A)} = 0\),
@@ -685,13 +685,13 @@
     则 \(\operatorname{adj} {(A)}\) 的每列都是 \(0\).
     从而 \(\operatorname{adj} {(A)}\)
     的每列都是
-    \(\operatorname{adj} {(A)}\) 的列~\(1\) 的数乘.
+    \(\operatorname{adj} {(A)}\) 的列 \(1\) 的数乘.
 
     下设 \(\operatorname{adj} {(A)} \neq 0\).
     则有不超过 \(n\) 的正整数 \(s\), \(t\),
     使 \([\operatorname{adj} {(A)}]_{t,s} \neq 0\).
     则 \((-1)^{s+t} \det {(A(s|t))} \neq 0\).
-    作 \(n-1\)~级阵 \(C = A(s|t)\).
+    作 \(n-1\) 级阵 \(C = A(s|t)\).
     则 \(\det {(C)} \neq 0\).
 
     从 \(1\), \(2\), \(\dots\), \(n\)
@@ -706,14 +706,14 @@
     再记 \(i_n = t\), 且 \(\ell_n = s\).
 
     设 \(j\) 是不超过 \(n\) 的正整数.
-    作 \((n-1) \times 1\)~阵 \(y_j\) 如下:
+    作 \((n-1) \times 1\) 阵 \(y_j\) 如下:
     \begin{align*}
         [y_j]_{u,1} = [\operatorname{adj} {(A)}]_{i_u,j};
     \end{align*}
     通俗地, 若 \(D_j\) 是
-    \(\operatorname{adj} {(A)}\) 的列~\(j\),
-    则 \(y_j\) 是去除 \(D_j\) 的行~\(t\) 后的那个
-    \((n-1) \times 1\)~阵.
+    \(\operatorname{adj} {(A)}\) 的列 \(j\),
+    则 \(y_j\) 是去除 \(D_j\) 的行 \(t\) 后的那个
+    \((n-1) \times 1\) 阵.
     则对 \(p < n\),
     \begin{align*}
         [C y_j]_{p,1}
@@ -746,13 +746,13 @@
         {-} [\operatorname{adj} {(A)}]_{t,j} [A]_{\ell_p,t}.
     \end{align*}
 
-    作 \((n-1) \times 1\)~阵 \(z\) 如下:
+    作 \((n-1) \times 1\) 阵 \(z\) 如下:
     \begin{align*}
         [z]_{u,1} = [A]_{\ell_u,t};
     \end{align*}
-    通俗地, 若 \(w\) 是 \(A\) 的列~\(t\),
-    则 \(z\) 是去除 \(w\) 的行~\(s\) 后的那个
-    \((n-1) \times 1\)~阵.
+    通俗地, 若 \(w\) 是 \(A\) 的列 \(t\),
+    则 \(z\) 是去除 \(w\) 的行 \(s\) 后的那个
+    \((n-1) \times 1\) 阵.
 
     由前面的计算,
     \(C y_j = -[\operatorname{adj} {(A)}]_{t,j} z\),
@@ -784,12 +784,15 @@
     对 \(u < n\).
     则 \(m_j [\operatorname{adj} {(A)}]_{i,s}
     = [\operatorname{adj} {(A)}]_{i,j}\),
-    对 \(i \leq n\).
+    对 \(i \leq n\), 且 \(i \neq t\).
+    当 \(i = t\) 时, 由 \(m_j\) 的定义,
+    \(m_j [\operatorname{adj} {(A)}]_{t,s}
+    = [\operatorname{adj} {(A)}]_{t,j}\).
 \end{proof}
 
 % 最后, 为方便, 我写下式~\eqref{eq:C2401} 的一个特别的情形.
 
-% 设 \(A\) 是 \(n\)~级阵 (\(n \geq 3\)).
+% 设 \(A\) 是 \(n\) 级阵 (\(n \geq 3\)).
 
 % 设 \(1 \leq u < v \leq n\).
 % 取 \(k = 2\),
@@ -829,7 +832,7 @@
 % 总结这些结果, 我们得
 
 % \begin{theorem}
-%     设 \(A\) 是 \(n\)~级阵 (\(n \geq 3\)).
+%     设 \(A\) 是 \(n\) 级阵 (\(n \geq 3\)).
 %     设 \(u\), \(v\) 是不超过 \(n\) 的正整数, 且互不相同.
 %     则
 %     \begin{align*}
@@ -846,13 +849,13 @@
 
 \section{古伴的性质 (3)}
 
-本节, 我们学习古伴的 \(2\)~个性质.
+本节, 我们学习古伴的 \(2\) 个性质.
 
-% restatable that one has manually to repeat
+% restatable that one has to repeat manually
 % in at least one other file:
 % postrakonto - pfaffoj.tex
 \begin{restatable}{theorem}{TheoremAdjOfAdjugate}
-    设 \(A\) 是 \(n\)~级阵 (\(n \geq 2\)).
+    设 \(A\) 是 \(n\) 级阵 (\(n \geq 2\)).
     则
     \(\operatorname{adj} {(\operatorname{adj} {(A)})}
     = (\det {(A)})^{n-2}\,A\).
@@ -860,7 +863,7 @@
 
 \begin{proof}
     设 \(n = 2\).
-    不难算出, \(2\)~级阵
+    不难算出, \(2\) 级阵
     \(A =
         \begin{bmatrix}
             a & b \\
@@ -926,21 +929,21 @@
     则 \(\det {(\operatorname{adj} {(A)})}
     = (\det {(A)})^{n-1} \neq 0\).
     由消去律,
-    我们可在等式的 \(2\)~边消去 \(\operatorname{adj} {(A)}\),
+    我们可在等式的 \(2\) 边消去 \(\operatorname{adj} {(A)}\),
     得到结论.
 
     若 \(\det {(A)} = 0\),
-    由上节的结论, \(\operatorname{adj} {(A)}\)~的%
-    每个 \(n-1\)~级子阵的行列式都是 \(0\).
+    由上节的结论, \(\operatorname{adj} {(A)}\) 的%
+    每个 \(n-1\) 级子阵的行列式都是 \(0\).
     故 \(\operatorname{adj} {(\operatorname{adj} {(A)})}
     = 0 = 0A = (\det {(A)})^{n-2}\,A\).
 \end{proof}
 
-% restatable that one has manually to repeat
+% restatable that one has to repeat manually
 % in at least one other file:
 % postrakonto - pfaffoj.tex
 \begin{restatable}{theorem}{TheoremAdjOfProduct}
-    设 \(A\), \(B\) 是 \(n\)~级阵.
+    设 \(A\), \(B\) 是 \(n\) 级阵.
     则
     \begin{align*}
         \operatorname{adj} {(BA)}
@@ -1028,9 +1031,9 @@
 
 \section{阵的积, 分块地写}
 
-我们知道, 若 \(B\) 是 \(s \times m\)~阵,
+我们知道, 若 \(B\) 是 \(s \times m\) 阵,
 且 \(a_1\), \(a_2\), \(\dots\), \(a_n\)
-是 \(m \times 1\)~阵,
+是 \(m \times 1\) 阵,
 则
 \begin{align*}
     B\,[a_1, a_2, \dots, a_n] = [Ba_1, Ba_2, \dots, Ba_n].
@@ -1055,7 +1058,7 @@
     设 \(B_{2,1}\), \(B_{2,2}\) 都有 \(u_2\) 行;
     设 \(B_{1,1}\), \(B_{2,1}\) 都有 \(c_1\) 列;
     设 \(B_{1,2}\), \(B_{2,2}\) 都有 \(c_2\) 列.
-    作 \((r_1 + r_2) \times (u_1 + u_2)\)~阵
+    作 \((r_1 + r_2) \times (u_1 + u_2)\) 阵
     \begin{align*}
         A =
         \begin{bmatrix}
@@ -1077,7 +1080,7 @@
             & \text{\(i > r_1\), 且 \(j > u_1\)}.
         \end{cases}
     \end{align*}
-    作 \((u_1 + u_2) \times (c_1 + c_2)\)~阵
+    作 \((u_1 + u_2) \times (c_1 + c_2)\) 阵
     \begin{align*}
         B =
         \begin{bmatrix}
@@ -1104,8 +1107,8 @@
 
     记 \(C_{i,j} = A_{i,1} B_{1,j} + A_{i,2} B_{2,j}\),
     \(i\), \(j = 1\), \(2\).
-    不难看出, \(C_{i,j}\) 是 \(r_i \times c_j\)~阵.
-    作 \((r_1+r_2) \times (c_1+c_2)\)~阵
+    不难看出, \(C_{i,j}\) 是 \(r_i \times c_j\) 阵.
+    作 \((r_1+r_2) \times (c_1+c_2)\) 阵
     \begin{align*}
         C =
         \begin{bmatrix}
@@ -1357,5 +1360,5 @@ Postscript on 2024-10-03:
 Well, I forgot that I discussed
 the multiplication of two block matrices,
 each of which is partitioned into four blocks.
-This section does not seem to be really used elsewhere anyway,
-but I decide still to keep it.
+This section does not really seem to be used elsewhere anyway,
+but I have still decided to keep it.

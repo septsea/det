@@ -2,7 +2,7 @@
 
 Well, I used some Esperanto expressions in this book, even though this book is (currently) only in the Chinese language, for some reason that I have forgotten. I am not an evil person (am I?), so I will explain the meaning of those Esperanto expressions, for persons who do not necessarily know Esperanto, in the order of appearance (chronologically).
 
-Esperanto (literally "one who hopes"), created by Zamenhof, Ludwik Łazarz in 1887, is probably the most widely spoken constructed international auxiliary language of the world.
+Esperanto (literally "one who hopes"), created by Ludwik Łazarz Zamenhof in 1887, is probably the most widely spoken constructed international auxiliary language in the world.
 
 ---
 
@@ -82,7 +82,7 @@ Until the re-seeing (or idiomatically, See you)
 
 > mirinda
 
-worth marvelling at (mirinda = miri (to marvell at) + -inda (worth, worthy of, or meriting)) (or idiomatically, wonderful)
+worth marvelling at (mirinda = miri (to marvel at) + -inda (worth, worthy of, or meriting)) (or idiomatically, wonderful)
 
 ---
 

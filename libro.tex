@@ -184,7 +184,7 @@ The regular expression for a Chinese character:
 Execute `git log -1` to print the last commit.
 
 The regular expression that matches two or more consecutive spaces that are not at the beginning of a line and are not at the end of a line:
-(?<!^|\s)\s{2,}(?!$)
+(?<!^|\s)\s{2,}(?!\s|$)
 One can also replace "\s" by " ".
 $ % Well, let me insert an enclosing $ here
 % to match the $ in the regular expression

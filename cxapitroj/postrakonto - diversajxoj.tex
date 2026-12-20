@@ -8,8 +8,8 @@
 \section{杂例}
 
 \begin{example}
-    设 \(A\) 是 \(n\)~级阵.
-    设 \(n\)~级阵 \(D\) 适合
+    设 \(A\) 是 \(n\) 级阵.
+    设 \(n\) 级阵 \(D\) 适合
     \begin{align*}
         [D]_{i,j} =
         \begin{cases}
@@ -41,11 +41,11 @@
     %     + \det {(A)}.
     % \end{align*}
 
-    设 \(A\) 的列~\(1\), \(2\), \(\dots\), \(n\)
+    设 \(A\) 的列 \(1\), \(2\), \(\dots\), \(n\)
     分别是 \(b_1^{(1)}\), \(b_2^{(1)}\), \(\dots\), \(b_n^{(1)}\).
-    设 \(D\) 的列~\(1\), \(2\), \(\dots\), \(n\)
+    设 \(D\) 的列 \(1\), \(2\), \(\dots\), \(n\)
     分别是 \(b_1^{(0)}\), \(b_2^{(0)}\), \(\dots\), \(b_n^{(0)}\).
-    则 \(A + D\) 的列~\(j\) 是
+    则 \(A + D\) 的列 \(j\) 是
     \begin{align*}
         b_j^{(1)} + b_j^{(0)}
         = b_j^{(0)} + b_j^{(1)}
@@ -109,14 +109,14 @@
     再求这些组的组和的和.
     因为 \(0 \leq c_j \leq 1\),
     故 \(0 \leq c_1 + c_2 + \dots + c_n \leq n\).
-    于是, 我们可分这些数为 \(n+1\)~组:
+    于是, 我们可分这些数为 \(n+1\) 组:
     适合 \(c_1 + c_2 + \dots + c_n = 0\) 的项在一组;
     适合 \(c_1 + c_2 + \dots + c_n = 1\) 的项在一组;
     ……
     适合 \(c_1 + c_2 + \dots + c_n = n\) 的项在一组.
     不难看出,
     每项在某一组里,
-    且每项不能在 \(2\)~个不同的组里.
+    且每项不能在 \(2\) 个不同的组里.
     则
     \begin{align*}
         % &
@@ -156,7 +156,8 @@
     \(c_1 = c_2 = \dots = c_n = 0\).
     则
     \begin{align*}
-        \sum_{0 \leq c_1, c_2, \dots, c_n \leq 1}
+        \sum_{\substack{0 \leq c_1, c_2, \dots, c_n \leq 1 \\
+        c_1 + c_2 + \dots + c_n = 0}}
         \det {[b_1^{(c_1)}, b_2^{(c_2)}, \dots, b_n^{(c_n)}]}
         =
         \det {[b_1^{(0)}, b_2^{(0)}, \dots, b_n^{(0)}]}
@@ -168,7 +169,8 @@
     \(c_1 = c_2 = \dots = c_n = 1\).
     则
     \begin{align*}
-        \sum_{0 \leq c_1, c_2, \dots, c_n \leq 1}
+        \sum_{\substack{0 \leq c_1, c_2, \dots, c_n \leq 1 \\
+        c_1 + c_2 + \dots + c_n = n}}
         \det {[b_1^{(c_1)}, b_2^{(c_2)}, \dots, b_n^{(c_n)}]}
         =
         \det {[b_1^{(1)}, b_2^{(1)}, \dots, b_n^{(1)}]}
@@ -179,12 +181,12 @@
     设正整数 \(k < n\).
     由 \(c_1 + c_2 + \dots + c_n = k\),
     知在 \(c_1\), \(c_2\), \(\dots\), \(c_n\)
-    中, 有 \(k\)~个 \(1\) 与 \(n-k\)~个 \(0\).
+    中, 有 \(k\) 个 \(1\) 与 \(n-k\) 个 \(0\).
     设 \(c_{j_1} = c_{j_2} = \dots = c_{j_k} = 1\)
     (其中, \(1 \leq j_1 < j_2 < \dots < j_k \leq n\)),
     且 \(c_{j_{k+1}} = \dots = c_{j_n} = 0\)
     (其中, \(1 \leq j_{k+1} < \dots < j_n \leq n\)).
-    记 \(n\)~级阵
+    记 \(n\) 级阵
     \begin{align*}
         B_{c_1,\dots,c_n}
         = [b_1^{(c_1)}, b_2^{(c_2)}, \dots, b_n^{(c_n)}].
@@ -193,7 +195,7 @@
     且 \(i \neq j_\ell\) 时,
     \([B_{c_1,\dots,c_n}]_{i,j_\ell} = 0\),
     且 \([B_{c_1,\dots,c_n}]_{j_\ell,j_\ell} = d_{j_\ell}\),
-    按列~\(j_{k+1}\) 展开 \(\det {(B_{c_1,\dots,c_n})}\),
+    按列 \(j_{k+1}\) 展开 \(\det {(B_{c_1,\dots,c_n})}\),
     得
     \begin{align*}
         \det {(B_{c_1,\dots,c_n})}
@@ -204,7 +206,7 @@
         = {} &
         d_{j_{k+1}} \det {(B_{c_1,\dots,c_n}(j_{k+1}|j_{k+1}))}.
     \end{align*}
-    按列~\(j_{k+2}-1\) 展开
+    按列 \(j_{k+2}-1\) 展开
     \(\det {(B_{c_1,\dots,c_n}(j_{k+1}|j_{k+1}))}\),
     得
     \begin{align*}
@@ -311,7 +313,7 @@
 \end{example}
 
 \begin{example}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     设 \(x\) 是数.
     则
     \begin{align*}
@@ -414,7 +416,7 @@
 
 \begin{example}\label{emp:sum-of-principal-minors-of-AB-and-that-of-BA}
     设正整数 \(m\), \(n\) 适合 \(m \geq n\).
-    设 \(A\), \(B\) 分别是 \(m \times n\) 与 \(n \times m\)~阵.
+    设 \(A\), \(B\) 分别是 \(m \times n\) 与 \(n \times m\) 阵.
     设正整数 \(k \leq n\).
     由 Binet--Cauchy 公式的推广,
     \begin{align*}
@@ -465,7 +467,7 @@
 
 \begin{example}
     设正整数 \(m\), \(n\) 适合 \(m \geq n\).
-    设 \(A\), \(B\) 分别是 \(m \times n\) 与 \(n \times m\)~阵.
+    设 \(A\), \(B\) 分别是 \(m \times n\) 与 \(n \times m\) 阵.
     设 \(x\) 是数.
     则
     \begin{align*}
@@ -575,8 +577,8 @@
 
 \begin{example}
     设 \(a_1\), \(b_1\), \(a_2\), \(b_2\),
-    \(\dots\), \(a_m\), \(b_m\) 是 \(2m\)~个数.
-    作 \(m\)~级阵 \(C\) 如下:
+    \(\dots\), \(a_m\), \(b_m\) 是 \(2m\) 个数.
+    作 \(m\) 级阵 \(C\) 如下:
     \begin{align*}
         [C]_{i,j} =
         \begin{cases}
@@ -604,7 +606,7 @@
     \end{align*}
 
     我们当然也可用别的方法.
-    作 \(m+1\)~级阵 \(G\) 如下:
+    作 \(m+1\) 级阵 \(G\) 如下:
     \begin{align*}
         [G]_{i,j} =
         \begin{cases}
@@ -626,18 +628,18 @@
             0           & 0           & \cdots & 0                   & 0           & 1        \\
         \end{bmatrix}.
     \end{align*}
-    一方面, 按行~\(m+1\) 展开, 得
+    一方面, 按行 \(m+1\) 展开, 得
     \begin{align*}
         \det {(G)}
-        = (-1)^{m+1+m+1}\,1\,\det {(G(1|1))}
+        = (-1)^{m+1+m+1}\,1\,\det {(G({m+1}|{m+1}))}
         = \det {(C)}.
     \end{align*}
     另一方面, 我们%
-    加列~\(m+1\) 的 \(b_1\)~倍于列~\(1\),
-    加列~\(m+1\) 的 \(b_2\)~倍于列~\(2\),
+    加列 \(m+1\) 的 \(b_1\) 倍于列 \(1\),
+    加列 \(m+1\) 的 \(b_2\) 倍于列 \(2\),
     ……
-    加列~\(m+1\) 的 \(b_m\)~倍于列~\(m\),
-    得 \(m+1\)~级阵
+    加列 \(m+1\) 的 \(b_m\) 倍于列 \(m\),
+    得 \(m+1\) 级阵
     \begin{align*}
         H =
         \begin{bmatrix}
@@ -653,11 +655,11 @@
     故 \(\det {(C)} = \det {(H)}\).
 
     我们%
-    加列~\(1\) 的 \(a_1\)~倍于列~\(m+1\),
-    加列~\(1\) 的 \(a_2\)~倍于列~\(m+1\),
+    加列 \(1\) 的 \(a_1\) 倍于列 \(m+1\),
+    加列 \(2\) 的 \(a_2\) 倍于列 \(m+1\),
     ……
-    加列~\(1\) 的 \(a_m\)~倍于列~\(m+1\),
-    得 \(m+1\)~级阵
+    加列 \(m\) 的 \(a_m\) 倍于列 \(m+1\),
+    得 \(m+1\) 级阵
     \begin{align*}
         J =
         \begin{bmatrix}
@@ -680,13 +682,13 @@
 \end{example}
 
 % \begin{example}
-%     设 \(A\) 是 \(n\)~级阵.
+%     设 \(A\) 是 \(n\) 级阵.
 %     则 \(AA\) 是有意义的, 且也是方阵.
 %     我们写 \(A^2 = AA\).
 %     类似地, \(A^2 A\) 也是有意义的, 且也是方阵.
 %     我们写 \(A^3 = A^2 A\).
 %     一般地, 对任何非负整数 \(m\),
-%     我们如下定义方阵 \(A\) 的 \(m\)~次方:
+%     我们如下定义方阵 \(A\) 的 \(m\) 次方:
 %     \begin{align*}
 %         A^m =
 %         \begin{cases}
@@ -756,7 +758,7 @@
 % \begin{example}
 %     我们知道, 对任何数 \(x\), \(y\), 任何非负整数 \(m\),
 %     \((xy)^m = x^m y^m\).
-%     可是, 存在 \(2\)~个同级的方阵 \(A\), \(B\), 存在非负整数 \(m\),
+%     可是, 存在 \(2\) 个同级的方阵 \(A\), \(B\), 存在非负整数 \(m\),
 %     使 \((AB)^m \neq A^m B^m\):
 %     取 \(m = 2\),
 %     \begin{align*}
@@ -890,18 +892,18 @@
     (1)
     \((kA)^m = k^m A^m\).
     (用 \((k A) (\ell B) = (k \ell) (A B)\), % tex-fmt: skip
-    若 \(A\), \(B\) 都是 \(n\)~级阵,
+    若 \(A\), \(B\) 都是 \(n\) 级阵,
     且 \(k\), \(\ell\) 是数.) % tex-fmt: skip
 
     (2)
     \(\det {(A^m)} = (\det {(A)})^m\).
     (用 \(\det {(AB)} = \det {(A)} \det {(B)}\),
-    若 \(A\), \(B\) 都是 \(n\)~级阵.)
+    若 \(A\), \(B\) 都是 \(n\) 级阵.)
 
     (3)
     \((A^m)^{\mathrm{T}} = (A^{\mathrm{T}})^m\).
     (用 \((BA)^{\mathrm{T}} = A^{\mathrm{T}} B^{\mathrm{T}}\), % tex-fmt: skip
-    若 \(A\), \(B\) 都是 \(n\)~级阵;
+    若 \(A\), \(B\) 都是 \(n\) 级阵;
     见 ``转置的性质''.) % tex-fmt: skip
 
     (4)
@@ -909,13 +911,13 @@
     = (\operatorname{adj} {(A)})^m\).
     (用 \(\operatorname{adj} {(BA)} % tex-fmt: skip
     = \operatorname{adj} {(A)} \operatorname{adj} {(B)}\), % tex-fmt: skip
-    若 \(A\), \(B\) 都是 \(n\)~级阵;
+    若 \(A\), \(B\) 都是 \(n\) 级阵;
     见 ``古伴的性质 (3)''.) % tex-fmt: skip
 
     我在此证明 (3), 并留 (1) (2) (4) 为您的习题.
 
     作命题 \(P(m)\):
-    对任何 \(n\)~级阵 \(A\),
+    对任何 \(n\) 级阵 \(A\),
     \((A^m)^{\mathrm{T}} = (A^{\mathrm{T}})^m\).
 
     \(P(0)\) 是对的, 因为左边与右边都是 \(I\)
@@ -937,7 +939,7 @@
 \end{example}
 
 \begin{example}
-    设 \(A\), \(B\) 是 \(n\)~级阵.
+    设 \(A\), \(B\) 是 \(n\) 级阵.
     则存在跟 \(A\), \(B\) 的元有关的数
     \(d_0\), \(d_1\), \(\dots\), \(d_n\),
     使对任何数 \(x\),
@@ -955,7 +957,7 @@
     % 即 \(d_n = \det {(B)}\).
 
     作命题 \(P(m)\):
-    对任何 \(m\)~级阵 \(A\), \(B\),
+    对任何 \(m\) 级阵 \(A\), \(B\),
     存在跟 \(A\), \(B\) 的元有关的数
     \(d_0\), \(d_1\), \(\dots\), \(d_m\),
     使对任何数 \(x\),
@@ -967,7 +969,7 @@
     其中, \(d_0 = \det {(A)}\),
     且 \(d_m = \det {(B)}\).
     我们的目标是,
-    对任何非负整数 \(m\), \(P(m)\) 是对的.
+    对任何正整数 \(m\), \(P(m)\) 是对的.
 
     \(P(1)\) 是显然的:
     \begin{align*}
@@ -980,7 +982,7 @@
     假定 \(P(m-1)\) 是对的.
     我们由此证明, \(P(m)\) 也是对的.
 
-    设 \(A\), \(B\) 是 \(m\)~级阵.
+    设 \(A\), \(B\) 是 \(m\) 级阵.
     则
     \begin{align*}
         \det {(xA + B)}
@@ -993,7 +995,7 @@
         (-1)^{i+1} (x [A]_{i,1} + [B]_{i,1})
         \det {(x A(i|1) + B(i|1))}.
     \end{align*}
-    \(A(i|1)\), \(B(i|1)\) 是 \(m-1\)~级阵.
+    \(A(i|1)\), \(B(i|1)\) 是 \(m-1\) 级阵.
     由假定, 存在跟 \(A(i|1)\), \(B(i|1)\) 的元有关的数
     (从而也是跟 \(A\), \(B\) 的元有关的数)
     \(c_{i,0}\), \(c_{i,1}\), \(\dots\), \(c_{i,m-1}\),
@@ -1157,7 +1159,7 @@
 \end{example}
 
 \begin{example}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     则存在跟 \(A\) 的元有关的数
     \(c_0\), \(c_1\), \(\dots\), \(c_n\),
     使对任何数 \(x\),
@@ -1205,7 +1207,7 @@
         + b_{i,j,1} x^{n-2}
         + \dots + b_{i,j,n-1}.
     \end{align*}
-    作 \(n\)~级阵 \(B_k\),
+    作 \(n\) 级阵 \(B_k\),
     使 \([B_k]_{i,j} = b_{i,j,k}\)
     (\(k = 0\), \(1\), \(\dots\), \(n-1\)).
     则 \(B_0\), \(B_1\), \(\dots\), \(B_{n-1}\)
@@ -1376,7 +1378,7 @@
 % 综上,
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
 
     (1)
     存在跟 \(A\) 的元有关的数
@@ -1547,7 +1549,7 @@
 \end{example}
 
 % \begin{example}
-%     设 \(A\) 是 \(2m\)~级反称阵,
+%     设 \(A\) 是 \(2m\) 级反称阵,
 %     且 \(\det {(A)} = 0\).
 %     则 \(\operatorname{adj} {(A)} = 0\).
 
@@ -1567,7 +1569,7 @@
 %     既然 \(A\) 的级不低于 \(2\),
 %     且 \(\det {(A)} = 0\),
 %     则 \(\operatorname{adj} {(A)}\) 的%
-%     每个 \(2\)~级子阵的行列式是 \(0\)
+%     每个 \(2\) 级子阵的行列式是 \(0\)
 %     (见 ``古伴的性质 (2)'').
 %     那么, 对 \(1 \leq i < j \leq 2m\),
 %     \begin{align*}
@@ -1590,17 +1592,17 @@
 % \end{example}
 
 \begin{example}
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     设 \(i\) 是不超过 \(n\) 的正整数.
-    按行~\(i\) 展开, 得
+    按行 \(i\) 展开, 得
     \begin{align*}
         \det {(A)}
         = [A]_{i,i} \det {(A(i|i))}
         + \sum_{\substack{1 \leq \ell \leq n \\ \ell \neq i}}
         {(-1)^{i+\ell}\, [A]_{i,\ell} \det {(A(i|\ell))}}.
     \end{align*}
-    注意, \(A\) 的列~\(i\) 对应
-    \(A(i|\ell)\) 的列~\(i - \rho(i, \ell)\).
+    注意, \(A\) 的列 \(i\) 对应
+    \(A(i|\ell)\) 的列 \(i - \rho(i, \ell)\).
     则
     \begin{align*}
         \det {(A(i|\ell))}
@@ -1911,8 +1913,7 @@
             \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
         }.
     \end{align*}
-    注意, 若 \(k \neq u\), 或 \(k \neq v\),
-    或 \(\ell \neq u\), 或 \(\ell \neq v\),
+    注意, 若 \(k \neq u\), 或 \(\ell \neq v\),
     则 \([B]_{i,k} [B]_{i,\ell} = 0\).
     所以
     \begin{align*}
@@ -1994,13 +1995,13 @@
     %     \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
     %     }.
     % \end{align*}
-    % 这是关于 \(x\) 的 \({\leq} 2\)~次式的等式,
+    % 这是关于 \(x\) 的 \({\leq} 2\) 次式的等式,
     % 因为可能含 \(x\) 的 \([B]_{i,k} [B]_{i,\ell}\)
     % 的次不超过 \(2\).
-    % 左边的 \({\leq} 2\)~次式的 \(x^2\)~项的系数是
+    % 左边的 \({\leq} 2\) 次式的 \(x^2\) 项的系数是
     % \((-1)^{u+v+\rho(i,u)+\rho(i,v)}\,
     % \det {(A({i,u}|{i,v}))}\);
-    % 右边的 \({\leq} 2\)~次式的 \(x^2\)~项的系数是
+    % 右边的 \({\leq} 2\) 次式的 \(x^2\) 项的系数是
     % \((-1)^{u+v+\rho(i,u)+\rho(i,v)}\,
     % \operatorname{pf} {(A({i,u}|{i,u}))}
     % \operatorname{pf} {(A({i,v}|{i,v}))}\).
@@ -2086,7 +2087,7 @@
 综上, 我们得
 
 \begin{theorem}
-    设 \(A\) 是 \(2m\)~级反称阵.
+    设 \(A\) 是 \(2m\) 级反称阵.
     设 \(i\) 是不超过 \(2m\) 的正整数.
     设不超过 \(2m\) 的正整数 \(k\), \(\ell\) 不等于 \(i\).
     则
@@ -2122,8 +2123,8 @@
 \end{theorem}
 
 \begin{example}
-    设 \(A\) 是 \(2m-1\)~级反称阵.
-    作 \(2m\)~级反称阵 \(B\), 其中,
+    设 \(A\) 是 \(2m-1\) 级反称阵.
+    作 \(2m\) 级反称阵 \(B\), 其中,
     \begin{align*}
         [B]_{i,j} =
         \begin{cases}
@@ -2158,14 +2159,14 @@
         \cdot
         (-1)^j \operatorname{pf} {(A(j|j))}.
     \end{align*}
-    于是, 若 \((2m-1) \times 1\)~阵 \(X\) 适合
+    于是, 若 \((2m-1) \times 1\) 阵 \(X\) 适合
     \([X]_{i,1}
     = (-1)^i \operatorname{pf} {(A(i|i))}\),
     则 \(\operatorname{adj} {(A)} = X X^{\mathrm{T}}\).
 \end{example}
 
 \begin{example}
-    设 \(A\) 是 \(2m\)~级反称阵.
+    设 \(A\) 是 \(2m\) 级反称阵.
     它的古伴 \(\operatorname{adj} {(A)}\)
     也是反称阵,
     故 \(\operatorname{adj} {(A)}\) 的 pfaffian 是有意义的.
@@ -2240,7 +2241,7 @@
         = \sum_{\ell = 1}^{n} {s_\ell \mathrm{D} (x_\ell)}.
     \end{align*}
 
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     我们研究, \(\mathrm{D} (\det {(A)})\) 会是何.
 
     设 \(n = 1\).
@@ -2461,9 +2462,9 @@
 
     我们想, 我们或许知道 \(\mathrm{D} (\det {(A)})\) 了.
     为方便, 我们作这样的记号:
-    若 \(B\) 是 \(m \times n\)~阵,
+    若 \(B\) 是 \(m \times n\) 阵,
     且 \(\ell\) 是正整数,
-    则 \(\mathrm{D}_\ell (B)\) 也是 \(m \times n\)~阵,
+    则 \(\mathrm{D}_\ell (B)\) 也是 \(m \times n\) 阵,
     其中,
     \begin{align*}
         [\mathrm{D}_\ell (B)]_{i,j} =
@@ -2474,7 +2475,7 @@
     \end{align*}
 
     作命题 \(P(n)\):
-    对任何 \(n\)~级阵 \(A\),
+    对任何 \(n\) 级阵 \(A\),
     \begin{align*}
         \mathrm{D} (\det {(A)})
         = \sum_{\ell = 1}^{n} {\det {(\mathrm{D}_\ell (A))}}.
@@ -2513,7 +2514,7 @@
         [A]_{i,1} \mathrm{D} (\det {(A(i|1))})}.
     \end{align*}
     注意, 既然 \(A\) 与 \(\mathrm{D}_1 (A)\)
-    的列~\(j\) 相同 (若 \(j \neq 1\)),
+    的列 \(j\) 相同 (若 \(j \neq 1\)),
     则 \(A(i|1) = (\mathrm{D}_1 (A))(i|1)\).
     则
     \begin{align*}
@@ -2588,7 +2589,7 @@
     由数学归纳法, 待证的命题成立.
 
     注意, 既然 \(A\) 与 \(\mathrm{D}_\ell (A)\)
-    的列~\(j\) 相同 (若 \(j \neq \ell\)),
+    的列 \(j\) 相同 (若 \(j \neq \ell\)),
     则 \(A(i|\ell) = (\mathrm{D}_\ell (A))(i|\ell)\).
     并且,
     \([\mathrm{D}_\ell (A)]_{i,\ell} = \mathrm{D} ([A]_{i,\ell})\).
@@ -2632,8 +2633,8 @@
         }.
     \end{align*}
     为方便, 我们作这样的记号:
-    若 \(B\) 是 \(m \times n\)~阵,
-    则 \(\mathrm{D}_{\mathrm{c}} (B)\) 也是 \(m \times n\)~阵,
+    若 \(B\) 是 \(m \times n\) 阵,
+    则 \(\mathrm{D}_{\mathrm{c}} (B)\) 也是 \(m \times n\) 阵,
     其中,
     \([\mathrm{D}_{\mathrm{c}} (B)]_{i,j} = \mathrm{D} ([B]_{i,j})\).
     则
@@ -2645,7 +2646,7 @@
     \end{align*}
 
     最后, 我们再引入方阵的 trace:
-    若 \(A\) 是 \(n\)~级阵, 则 \(A\) 的 \emph{trace}
+    若 \(A\) 是 \(n\) 级阵, 则 \(A\) 的 \emph{trace}
     \begin{align*}
         \operatorname{tr} {(A)} = \sum_{k = 1}^{n} {[A]_{k,k}}.
     \end{align*}
@@ -2659,7 +2660,7 @@
 \end{example}
 
 \begin{example}
-    设 \(A\) 是 \(n\)~级反称阵.
+    设 \(A\) 是 \(n\) 级反称阵.
     我们求 \(\mathrm{D} (\operatorname{pf} {(A)})\).
 
     设 \(n = 1\).
@@ -2707,7 +2708,7 @@
     \end{align*}
 
     作命题 \(P(n)\):
-    对任何 \(n\)~级反称阵 \(A\),
+    对任何 \(n\) 级反称阵 \(A\),
     \begin{align*}
         \mathrm{D} (\operatorname{pf} {(A)})
         = \sum_{1 \leq i < j \leq n}
@@ -2779,8 +2780,8 @@
         }.
     \end{align*}
     注意, \([A]_{i,j}\) 在 \(A({1,\ell}|{1,\ell})\)
-    的位置是行~\(i - \rho(i, 1) - \rho(i, \ell)\),
-    列~\(j - \rho(j, 1) - \rho(j, \ell)\).
+    的位置是行 \(i - \rho(i, 1) - \rho(i, \ell)\),
+    列 \(j - \rho(j, 1) - \rho(j, \ell)\).
     (回想, % tex-fmt: skip
     若 \(i \geq j\), 则 \(\rho(i, j) = 1\),
     且若 \(i < j\), 则 \(\rho(i, j) = 0\).) % tex-fmt: skip
@@ -2912,17 +2913,17 @@
 \end{example}
 
 \begin{example}
-    回想, 若 \(A\) 是 \(n\)~级阵, 则 \(A\) 的 trace
+    回想, 若 \(A\) 是 \(n\) 级阵, 则 \(A\) 的 trace
     \begin{align*}
         \operatorname{tr} {(A)} = \sum_{k = 1}^{n} {[A]_{k,k}}.
     \end{align*}
     我们说, trace 也是方阵的一个属性,
     就像行列式是方阵的一个属性那样.
 
-    设 \(A\), \(B\) 是 \(n\)~级阵.
+    设 \(A\), \(B\) 是 \(n\) 级阵.
     设 \(s\) 是数.
-    设 \(C\) 是 \(n \times m\)~阵,
-    且 \(D\) 是 \(m \times n\)~阵.
+    设 \(C\) 是 \(n \times m\) 阵,
+    且 \(D\) 是 \(m \times n\) 阵.
     则:
 
     (1)
@@ -3009,7 +3010,7 @@
     \(\operatorname{tr} {(A B)}
     = \operatorname{tr} {(A)} \operatorname{tr} {(B)}\)
     一般不是对的.
-    为此, 设 \(A\), \(B\) 是这样的 \(n\)~级阵:
+    为此, 设 \(A\), \(B\) 是这样的 \(n\) 级阵:
     \begin{align*}
         [A]_{i,j} =
         \begin{cases}
@@ -3029,8 +3030,8 @@
 \end{example}
 
 \begin{example}
-    设 \(A\) 是 \(n\)~级阵.
-    则存在 \(n\)~级阵 \(B\),
+    设 \(A\) 是 \(n\) 级阵.
+    则存在 \(n\) 级阵 \(B\),
     使 \(AB = \det {(A)}\, I_n = BA\).
 
     我们知道, \(A \operatorname{adj} {(A)}
@@ -3044,7 +3045,7 @@
     (注意, 若 \(n = 1\), 则 \(A\) 的古伴总为 \(I_1\)),
     且 \(\det {(A)} = 0\).
 
-    若 \(A = 0\), 我们可取 \(B\) 为任何非零的 \(n\)~级阵
+    若 \(A = 0\), 我们可取 \(B\) 为任何非零的 \(n\) 级阵
     (如 \(I_n\)).
 
     以下, 我们设 \(\operatorname{adj} {(A)} = 0\),
@@ -3054,21 +3055,21 @@
     除非 \(A = 0\)).
 
     我们说, 存在小于 \(n-1\) 的正整数 \(r\),
-    使 \(A\) 有行列式非零的 \(r\)~级子阵,
-    且 \(A\) 没有行列式非零的 \(r+1\)~级子阵.
+    使 \(A\) 有行列式非零的 \(r\) 级子阵,
+    且 \(A\) 没有行列式非零的 \(r+1\) 级子阵.
     设
     \(C = A\submat{i_1,i_2,\dots,i_{r+1}}{j_1,j_2,\dots,j_{r+1}}\)
     (其中, \(i_1 < i_2 < \dots < i_{r+1}\), % tex-fmt: skip
     且 \(j_1 < j_2 < \dots < j_{r+1}\);
     则 \([C]_{s,t} = [A]_{i_s,j_t}\)) % tex-fmt: skip
-    是 \(A\) 的一个 \(r+1\)~级子阵,
-    且 \(C\) 有行列式非零的 \(r\)~级子阵
-    (此 \(r\)~级子阵当然是 \(A\) 的行列式非零的 \(r\)~级子阵).
+    是 \(A\) 的一个 \(r+1\) 级子阵,
+    且 \(C\) 有行列式非零的 \(r\) 级子阵
+    (此 \(r\) 级子阵当然是 \(A\) 的行列式非零的 \(r\) 级子阵).
     则 \(\operatorname{adj} {(C)} \neq 0\),
     且 \(C \operatorname{adj} {(C)} = 0
     = \operatorname{adj} {(C)}\, C\).
 
-    作 \(n\)~级阵 \(B\), 使
+    作 \(n\) 级阵 \(B\), 使
     \begin{align*}
         [B]_{i,j} =
         \begin{cases}
@@ -3150,7 +3151,7 @@
         \sum_{1 \leq t \leq r+1}
         {[A]_{i,j_t}\, (-1)^{s+t} \det {(C(s|t))}}.
     \end{align*}
-    作 \(r+1\)~级阵 \(D\), 使
+    作 \(r+1\) 级阵 \(D\), 使
     \begin{align*}
         [D]_{u,v} =
         \begin{cases}
@@ -3167,21 +3168,21 @@
     设 \(i\) 在
     \(i_1\), \(\dots\), \(i_{s-1}\), \(i\), \(i_{s+1}\), \(\dots\), \(i_{r+1}\)
     中是第 \(z\) 小的数.
-    若 \(z = s\), 则 \(D\) 就是 \(A\) 的 \(r+1\)~级子阵
+    若 \(z = s\), 则 \(D\) 就是 \(A\) 的 \(r+1\) 级子阵
     \(F = A\submat{i_1,\dots,i_{s-1},i,i_{s+1},\dots,i_{r+1}}
     {j_1,j_2,\dots,j_{r+1}}\).
     注意, \(\det {(F)} = 0\).
     则 \(\det {(D)} = 0\).
     若 \(z > s\),
-    则我们分别地使 \(D\) 的行~\(s\)
-    与在行~\(s\) 的下面的 \(z - s\) 行,
-    行~\(i_{s+1}\), \(\dots\), 行~\(i_z\),
+    则我们分别地使 \(D\) 的行 \(s\)
+    与在行 \(s\) 的下面的 \(z - s\) 行,
+    行 \(i_{s+1}\), \(\dots\), 行 \(i_z\),
     交换位置, 变 \(D\) 为 \(F\).
     则 \(\det {(D)} = (-1)^{z - s} \det {(F)} = 0\).
     若 \(z < s\),
-    则我们分别地使 \(D\) 的行~\(s\)
-    与在行~\(s\) 的上面的 \(s - z\) 行,
-    行~\(i_{s-1}\), \(\dots\), 行~\(i_z\),
+    则我们分别地使 \(D\) 的行 \(s\)
+    与在行 \(s\) 的上面的 \(s - z\) 行,
+    行 \(i_{s-1}\), \(\dots\), 行 \(i_z\),
     交换位置, 变 \(D\) 为 \(F\).
     则 \(\det {(D)} = (-1)^{s - z} \det {(F)} = 0\).
     则 \([A B]_{i,i_s} = \det {(D)} = 0\).
@@ -3193,20 +3194,20 @@
 
     \(B A = 0\) 相当于
     \(A^{\mathrm{T}} B^{\mathrm{T}} = 0^{\mathrm{T}} = 0\).
-    注意, \(A^{\mathrm{T}}\) 也有行列式非零的 \(r\)~级子阵,
-    且 \(A^{\mathrm{T}}\) 也没有行列式非零的 \(r+1\)~级子阵.
+    注意, \(A^{\mathrm{T}}\) 也有行列式非零的 \(r\) 级子阵,
+    且 \(A^{\mathrm{T}}\) 也没有行列式非零的 \(r+1\) 级子阵.
     注意,
     \(C^{\mathrm{T}}
         = A^{\mathrm{T}}
     \submat{j_1,j_2,\dots,j_{r+1}}{i_1,i_2,\dots,i_{r+1}}\)
-    是 \(A^{\mathrm{T}}\) 的一个 \(r+1\)~级子阵,
-    且 \(C^{\mathrm{T}}\) 有行列式非零的 \(r\)~级子阵
-    (此 \(r\)~级子阵当然是 \(A^{\mathrm{T}}\) 的行列式非零的 \(r\)~级子阵).
+    是 \(A^{\mathrm{T}}\) 的一个 \(r+1\) 级子阵,
+    且 \(C^{\mathrm{T}}\) 有行列式非零的 \(r\) 级子阵
+    (此 \(r\) 级子阵当然是 \(A^{\mathrm{T}}\) 的行列式非零的 \(r\) 级子阵).
     则 \(\operatorname{adj} {(C^{\mathrm{T}})} \neq 0\),
     且 \(C^{\mathrm{T}} \operatorname{adj} {(C^{\mathrm{T}})} = 0
     = \operatorname{adj} {(C^{\mathrm{T}})}\, C^{\mathrm{T}}\).
 
-    我们类似地作 \(n\)~级阵 \(G\), 使
+    我们类似地作 \(n\) 级阵 \(G\), 使
     \begin{align*}
         [G]_{i,j} =
         \begin{cases}
@@ -3228,7 +3229,7 @@
 
 \begin{example}
     设 \(n \geq 2\).
-    设 \(n\)~级复阵 \(A\) 适合
+    设 \(n\) 级复阵 \(A\) 适合
     \begin{align*}
         [A]_{k,\ell} =
         \begin{cases}
@@ -3274,7 +3275,7 @@
     当 \(n > 3\) 时,
     具体地计算 \(\det {(A)}\) 是难的,
     但我们仍可判断 \(\det {(A)}\) 是否非零.
-    回想, 对 \(n\)~级阵 \(M\),
+    回想, 对 \(n\) 级阵 \(M\),
     若对任何不超过 \(n\) 的正整数 \(k\),
     \begin{align*}
         |[M]_{k,k}| >
@@ -3300,11 +3301,11 @@
             -1,                            & k > \ell + 1.
         \end{cases}
     \end{align*}
-    于是, 对 \(A\), 我们加列~\(2\) 的 \(-1\)~倍于列~\(1\),
-    加列~\(3\) 的 \(-1\)~倍于列~\(2\),
+    于是, 对 \(A\), 我们加列 \(2\) 的 \(-1\) 倍于列 \(1\),
+    加列 \(3\) 的 \(-1\) 倍于列 \(2\),
     ……
-    加列~\(n\) 的 \(-1\)~倍于列~\(n-1\),
-    得 \(n\)~级阵 \(B\),
+    加列 \(n\) 的 \(-1\) 倍于列 \(n-1\),
+    得 \(n\) 级阵 \(B\),
     其中,
     \begin{align*}
         [B]_{k,\ell}
@@ -3335,14 +3336,14 @@
             -1             & -1             & 3+\mathrm{i}4  & -4-\mathrm{i}5 & -\mathrm{i}    & 4+\mathrm{i}6 \\
             -1             & -1             & -1             & 4+\mathrm{i}5  & -5-\mathrm{i}6 & 5+\mathrm{i}6 \\
             -1             & -1             & -1             & -1             & 5+\mathrm{i}6  & 0             \\
-        \end{bmatrix}
+        \end{bmatrix}.
     \end{align*}
 
-    对 \(B\), 我们加行~\(2\) 的 \(-1\)~倍于行~\(1\),
-    加行~\(3\) 的 \(-1\)~倍于行~\(2\),
+    对 \(B\), 我们加行 \(2\) 的 \(-1\) 倍于行 \(1\),
+    加行 \(3\) 的 \(-1\) 倍于行 \(2\),
     ……
-    加行~\(n\) 的 \(-1\)~倍于行~\(n-1\),
-    得 \(n\)~级阵 \(C\),
+    加行 \(n\) 的 \(-1\) 倍于行 \(n-1\),
+    得 \(n\) 级阵 \(C\),
     其中,
     \begin{align*}
         [C]_{k,\ell}
@@ -3356,7 +3357,7 @@
         \begin{cases}
             -2k - \mathrm{i} (2k+2), & 1 \leq k = \ell < n;                                \\
             \ell + \mathrm{i} \ell,  & 2 \leq k + 1 = \ell < n;                            \\
-            k + \mathrm{i} k,        & 2 \leq \ell = k + 1 < n;                            \\
+            k + \mathrm{i} k,        & 2 \leq k = \ell + 1 < n;                            \\
             -1,                      & 1 \leq k < \ell - 1 = n - 1;                        \\
             -1,                      & 1 \leq \ell < k - 1 = n - 1;                        \\
             (n-1) + \mathrm{i} n,    & \text{\((k, \ell) = (n - 1, n)\) 或 \((n, n - 1)\)}; \\
@@ -3448,8 +3449,8 @@
         \end{cases}
     \end{align*}
     为此, 对 \(C\),
-    我们以 \(1 - \mathrm{i}\) 乘列~\(n\),
-    且以 \(1 - \mathrm{i}\) 乘行~\(n\),
+    我们以 \(1 - \mathrm{i}\) 乘列 \(n\),
+    且以 \(1 - \mathrm{i}\) 乘行 \(n\),
     得阵 \(D\),
     其中,
     \begin{align*}
@@ -3522,10 +3523,10 @@
         \end{cases}
     \end{align*}
     于是, 对 \(D\),
-    我们加列~\(1\) 于列~\(n\),
-    加列~\(2\) 于列~\(n\),
+    我们加列 \(1\) 于列 \(n\),
+    加列 \(2\) 于列 \(n\),
     ……
-    加列~\(n-1\) 于列~\(n\),
+    加列 \(n-1\) 于列 \(n\),
     得阵 \(F\),
     其中, 若 \(\ell < n\), 则 \([F]_{k,\ell} = [D]_{k,\ell}\),
     且
@@ -3565,10 +3566,10 @@
     \end{align*}
 
     对 \(F\),
-    我们加行~\(1\) 于行~\(n\),
-    加行~\(2\) 于行~\(n\),
+    我们加行 \(1\) 于行 \(n\),
+    加行 \(2\) 于行 \(n\),
     ……
-    加行~\(n-1\) 于行~\(n\),
+    加行 \(n-1\) 于行 \(n\),
     得阵 \(G\),
     其中, 若 \(k < n\), 则 \([G]_{k,\ell} = [F]_{k,\ell}\),
     且
@@ -3611,7 +3612,7 @@
         \begin{cases}
             -2k - \mathrm{i} (2k+2), & 1 \leq k = \ell < n;                            \\
             \ell + \mathrm{i} \ell,  & 2 \leq k + 1 = \ell < n;                        \\
-            k + \mathrm{i} k,        & 2 \leq \ell = k + 1 < n;                        \\
+            k + \mathrm{i} k,        & 2 \leq k = \ell + 1 < n;                        \\
             -1 - \mathrm{i},         & \text{\((k, \ell) = (1, n)\) 或 \((n, 1)\)};     \\
             n - \mathrm{i} n,        & \text{\((k, \ell) = (n-1, n)\) 或 \((n, n-1)\)}; \\
             2n - \mathrm{i} 2,       & (k, \ell) = (n, n);                             \\
@@ -3637,9 +3638,9 @@
     注意, \([G]_{n-1,n} = n - \mathrm{i} n\),
     但当 \(2 \leq \ell < n\) 时, \([G]_{\ell-1,\ell} = \ell + \mathrm{i} \ell\).
     注意, \(\mathrm{i} (n - \mathrm{i} n) = n + \mathrm{i} n\).
-    于是, 对 \(G\), 我们以 \(\mathrm{i}\) 乘列~\(n\),
-    且以 \(\mathrm{i}\) 乘行~\(n\),
-    得阵~\(H\),
+    于是, 对 \(G\), 我们以 \(\mathrm{i}\) 乘列 \(n\),
+    且以 \(\mathrm{i}\) 乘行 \(n\),
+    得阵 \(H\),
     其中,
     \begin{align*}
         [H]_{k,\ell}
@@ -3654,7 +3655,7 @@
         \begin{cases}
             -2k - \mathrm{i} (2k+2), & 1 \leq k = \ell < n;                        \\
             \ell + \mathrm{i} \ell,  & 2 \leq k + 1 = \ell \leq n;                 \\
-            k + \mathrm{i} k,        & 2 \leq \ell = k + 1 \leq n;                 \\
+            k + \mathrm{i} k,        & 2 \leq k = \ell + 1 \leq n;                 \\
             1 - \mathrm{i},          & \text{\((k, \ell) = (1, n)\) 或 \((n, 1)\)}; \\
             -2n + \mathrm{i} 2,      & (k, \ell) = (n, n);                         \\
             0,                       & \text{别的情形}.
@@ -3683,7 +3684,7 @@
         \begin{cases}
             \sqrt{8k^2 + 8k + 4}, & 1 \leq k = \ell < n;                        \\
             \ell \sqrt{2},        & 2 \leq k + 1 = \ell \leq n;                 \\
-            k \sqrt{2},           & 2 \leq \ell = k + 1 \leq n;                 \\
+            k \sqrt{2},           & 2 \leq k = \ell + 1 \leq n;                 \\
             \sqrt{2},             & \text{\((k, \ell) = (1, n)\) 或 \((n, 1)\)}; \\
             \sqrt{4n^2 + 4},      & (k, \ell) = (n, n);                         \\
             0,                    & \text{别的情形}.
@@ -3834,17 +3835,18 @@
             0  & 0  & 0  & 0  & -1 & 1          \\
         \end{bmatrix}.
     \end{align*}
-    值得提, 不难直接地按行~\(1\) 展开算出
+    值得提, 不难直接地按行 \(1\) 展开算出
     (注意, 若 \(1 < \ell < n\), % tex-fmt: skip
     则 \([Q]_{1,\ell} = 0\),
     且若 \(i < j\),
-    则 \(Q(1|1)\) 与 \(Q(1|n)\) 的
-    \((i, j)\)-元为 \(0\)) % tex-fmt: skip
+    则 \(Q(1|1)\) 的 \((i, j)\)-元为 \(0\),
+    且若 \(i > j\),
+    则 \(Q(1|n)\) 的 \((i, j)\)-元为 \(0\)) % tex-fmt: skip
     \begin{align*}
         \det {(Q)}
         = {} &
         (-1)^{1+1} [Q]_{1,1} \det {(Q(1|1))}
-        + (-1)^{1+n} [Q]_{1,n} \det {(Q(1|1))}
+        + (-1)^{1+n} [Q]_{1,n} \det {(Q(1|n))}
         \\
         = {} &
         1 \cdot 1^{n-1} + (-1)^{n+1}\, \mathrm{i}\, (-1)^{n-1}
@@ -3861,7 +3863,7 @@
     (\(n \geq 1\), 且 \(a_0 \neq 0\)),
     则 \(f(x)\) 的判别式是
     \((-1)^{n(n-1)/2} \det {(T(f; n))}\),
-    其中, \(2n-1\)~级阵 \(T(f; n)\) 的元
+    其中, \(2n-1\) 级阵 \(T(f; n)\) 的元
     \begin{align*}
         [T(f; n)]_{i,j} =
         \begin{cases}
@@ -3945,10 +3947,10 @@
             & \text{\(i \geq 3\), \(j \geq n\)}.
         \end{cases}
     \end{align*}
-    (注意, \(T(f; n)\) 的行~\(2\) 是 % tex-fmt: skip
-    \(U\)~的行~\(2\) 的 \(a_1\)~倍,
+    (注意, \(T(f; n)\) 的行 \(2\) 是 % tex-fmt: skip
+    \(U\) 的行 \(2\) 的 \(a_1\) 倍,
     且它们的别的行相同.) % tex-fmt: skip
-    对 \(U\), 加行~\(2\) 的 \(-1\) 倍于行~\(1\),
+    对 \(U\), 加行 \(2\) 的 \(-1\) 倍于行 \(1\),
     得阵 \(V\).
     则 \(\det {(U)} = \det {(V)}\),
     且
@@ -3980,9 +3982,9 @@
     注意, \([V(1|n)]_{1,1} = 1\),
     且若 \(j \neq 1\),
     则 \([V(1|n)]_{1,j} = 0\).
-    注意, \((V(1|n))(1|1) = S(h, h'; n-1, n-2)\).
-    回想, \(S(h, h'; n-1, n-2)\) 的行~\(1\)
-    是 \(T(h; n-1)\) 的行~\(1\) 的 \(a_1\)~倍,
+    注意, \((V(1|n))(1|1) = S(h, \mathrm{D} h; n-1, n-2)\).
+    回想, \(S(h, \mathrm{D} h; n-1, n-2)\) 的行 \(1\)
+    是 \(T(h; n-1)\) 的行 \(1\) 的 \(a_1\) 倍,
     且它们的别的行相同.
     则
     \begin{align*}
@@ -4069,7 +4071,7 @@
         \det {(S(f, g_1; n, \ell))}
         & = a_0^{\ell} g_1 (x_1) g_1 (x_2) \dots g_1 (x_n),
         \\
-        \det {(S(f, g_2; n, \ell))}
+        \det {(S(f, g_2; n, m))}
         & = a_0^m g_2 (x_1) g_2 (x_2) \dots g_2 (x_n),
         \\
         \det {(S(f, g; n, \ell + m))}
@@ -4082,7 +4084,7 @@
         = \det {(S(f, g_1; n, \ell))} \det {(S(f, g_2; n, m))}.
         \label{eq:resultant-of-product}
     \end{equation}
-    于是, 若 \(f\) 是 \(n\)~次整式, 且 \(n \geq 1\),
+    于是, 若 \(f\) 是 \(n\) 次整式, 且 \(n \geq 1\),
     则式~\eqref{eq:resultant-of-product} 是对的.
 
     设 \(f(x) = c\), 且 \(n = 0\),
@@ -4095,7 +4097,7 @@
     \end{align*}
     则式~\eqref{eq:resultant-of-product} 仍是对的.
 
-    设 \(f\) 是 \(k\)~次整式, 且 \(1 \leq k \leq n\).
+    设 \(f\) 是 \(k\) 次整式, 且 \(0 \leq k \leq n\).
     仍设 \(\ell\), \(m\) 是非负整数.
     回想 (见 ``Sylvester 阵与结式''),
     \begin{align*}
@@ -4331,7 +4333,7 @@
     \begin{align*}
         L_i (x) =
         \prod_{\substack{1 \leq j \leq n \\ j \neq i}}
-        {(x - x_i)}.
+        {(x - x_j)}.
     \end{align*}
     注意, \(f(x) = a_0 (x - x_i) L_i (x)\).
     回想,
@@ -4401,7 +4403,7 @@
         + r(x),
     \end{align*}
     其中, \(r(x)\) 的次低于 \(n\).
-    我们比较式~\eqref{eq:newton} 的 \(2\)~边的 \(x^n\) 项系数.
+    我们比较式~\eqref{eq:newton} 的 \(2\) 边的 \(x^n\) 项系数.
     若 \(\ell + 1 \leq n\) (即 \(\ell \leq n - 1\)),
     则式~\eqref{eq:newton} 的左边的 \(x^n\) 项系数是
     \(1 \cdot (n - \ell) a_\ell = (n - \ell) a_\ell\),
@@ -4538,8 +4540,8 @@
         \sum_{1 \leq k < m} {s_{m-k}\, (-1)^{k-1} c_k}
         + m\, (-1)^{m-1} c_m.
     \end{align*}
-    作 \(\ell\)~级阵 \(A\), \(\ell \times 1\)~阵 \(S\),
-    与 \(\ell \times 1\)~阵 \(X\),
+    作 \(\ell\) 级阵 \(A\), \(\ell \times 1\) 阵 \(S\),
+    与 \(\ell \times 1\) 阵 \(X\),
     使 \([S]_{i,1} = s_i\),
     \([X]_{i,1} = (-1)^{i-1} c_i\),
     且
@@ -4563,10 +4565,10 @@
         = \frac{\det {(A\{\ell, S\})}}{\det {(A)}},
     \end{align*}
     其中, \(A\{\ell, S\}\)
-    是以 \(S\) 代阵~\(A\) 的列~\(\ell\) 后得到的阵.
+    是以 \(S\) 代阵 \(A\) 的列 \(\ell\) 后得到的阵.
     对 \(A\{\ell, S\}\),
     作 \(\ell-1\) 次相邻的列的交换,
-    使它的列~\(\ell\), \(S\), 在列~\(1\) 的位置,
+    使它的列 \(\ell\), \(S\), 在列 \(1\) 的位置,
     我们得阵 \(A'\),
     其中,
     \begin{align*}
@@ -4625,8 +4627,8 @@
         = {} &
         \sum_{1 \leq u \leq \ell} {c_{m-u}\, (-1)^{u-1} s_u}.
     \end{align*}
-    作 \(\ell\)~级阵 \(B\), \(\ell \times 1\)~阵 \(D\),
-    与 \(\ell \times 1\)~阵 \(Y\),
+    作 \(\ell\) 级阵 \(B\), \(\ell \times 1\) 阵 \(D\),
+    与 \(\ell \times 1\) 阵 \(Y\),
     使 \([D]_{i,1} = i c_i\),
     \([Y]_{i,1} = (-1)^{i-1} s_i\),
     且 \([B]_{i,j} = c_{i-j}\).
@@ -4643,10 +4645,10 @@
         = \frac{\det {(B\{\ell, D\})}}{\det {(B)}},
     \end{align*}
     其中, \(B\{\ell, D\}\)
-    是以 \(D\) 代阵~\(B\) 的列~\(\ell\) 后得到的阵.
+    是以 \(D\) 代阵 \(B\) 的列 \(\ell\) 后得到的阵.
     对 \(B\{\ell, D\}\),
     作 \(\ell-1\) 次相邻的列的交换,
-    使它的列~\(\ell\), \(D\), 在列~\(1\) 的位置,
+    使它的列 \(\ell\), \(D\), 在列 \(1\) 的位置,
     我们得阵 \(B'\),
     其中,
     \begin{align*}
@@ -4675,7 +4677,7 @@
     \eqref{eq:sum-of-powers}
     定义 \(c_k\), \(s_k\).
     设 \(\ell\) 是正整数.
-    作 \(\ell\)~级阵 \(P_\ell\), \(Q_\ell\),
+    作 \(\ell\) 级阵 \(P_\ell\), \(Q_\ell\),
     使
     \begin{align*}
         &
@@ -4719,28 +4721,28 @@ This material consists of one very long section.
 This example was rewritten, and it was moved to another place:
 
 \begin{example}
-    设定义在全体 \(n\)~级阵上的函数 \(f\) 适合:
+    设定义在全体 \(n\) 级阵上的函数 \(f\) 适合:
 
     (1)
     \(f(A B) = f(A) f(B)\),
-    对任何 \(n\)~级阵 \(A\), \(B\);
+    对任何 \(n\) 级阵 \(A\), \(B\);
 
     (2)
-    若 \(n\)~级阵 \(D\) 适合
+    若 \(n\) 级阵 \(D\) 适合
     \([D]_{i,j} = 0\) (\(i \neq j\)),
     则 \(f(D) = \det {(D)}\).
     % (2)
-    % 若 \(n\)~级阵 \(D\) 适合 \([D]_{i,j} = 0\),
+    % 若 \(n\) 级阵 \(D\) 适合 \([D]_{i,j} = 0\),
     % 当 \(i \neq j\) 时,
     % 则 \(f(D) = [D]_{1,1} [D]_{2,2} \dots [D]_{n,n}\).
 
     我们说明, \(f(A) = \det {(A)}\),
-    对任何 \(n\)~级阵 \(A\).
+    对任何 \(n\) 级阵 \(A\).
 
-    设 \(A\) 是 \(n\)~级阵.
+    设 \(A\) 是 \(n\) 级阵.
     设 \(p\) 是不超过 \(n\) 的正整数.
     设 \(s\) 是数.
-    作 \(n\)~级阵 \(M(n; p; s)\) 如下:
+    作 \(n\) 级阵 \(M(n; p; s)\) 如下:
     \begin{align*}
         [M(n; p; s)]_{i,j} =
         \begin{cases}
@@ -4779,9 +4781,9 @@ This example was rewritten, and it was moved to another place:
         = {} &
         s [A]_{i,p}.
     \end{align*}
-    则 \(A M(n; p; s)\) 的列~\(j\) 等于 \(A\) 的列~\(j\)
+    则 \(A M(n; p; s)\) 的列 \(j\) 等于 \(A\) 的列 \(j\)
     (\(j \neq p\)),
-    且 \(A M(n; p; s)\) 的列~\(p\) 是 \(A\) 的列~\(p\)
+    且 \(A M(n; p; s)\) 的列 \(p\) 是 \(A\) 的列 \(p\)
     的 \(s\) 倍.
     注意, 若 \(i \neq j\), 则 \([M(n; p; s)]_{i,j} = 0\).
     则 \(f(M(n; p; s)) = \det {(M(n; p; s))} = s\).
@@ -4798,11 +4800,11 @@ This example was rewritten, and it was moved to another place:
 
     我们知道, 可用阵的积表示倍加.
     由 ``阵的积与倍加'' 的知识,
-    对 \(n\)~级阵 \(A\),
-    加 \(A\) 的列~\(p\) 的 \(s\)~倍于列~\(q\)
+    对 \(n\) 级阵 \(A\),
+    加 \(A\) 的列 \(p\) 的 \(s\) 倍于列 \(q\)
     (其中, \(p \neq q\)),
     且不改变别的列, 得 \(A E(n; p, q; s)\),
-    其中, \(n\)~级阵 \(E(n; p, q; s)\) 的元
+    其中, \(n\) 级阵 \(E(n; p, q; s)\) 的元
     \begin{align*}
         [E(n; p, q; s)]_{i,j} =
         \begin{cases}
@@ -4811,7 +4813,7 @@ This example was rewritten, and it was moved to another place:
         \end{cases}
     \end{align*}
     % (类似地,
-    % 加 \(A\) 的行~\(q\) 的 \(s\)~倍于行~\(p\),
+    % 加 \(A\) 的行 \(q\) 的 \(s\) 倍于行 \(p\),
     % 且不改变别的行, 得 \(E(n; p, q; s) A\).)
     则 \(f(A E(n; p, q; s)) = f(A) f(E(n; p, q; s))\).
     我们的目标是, \(f(E(n; p, q; s)) = 1\).
@@ -4820,7 +4822,7 @@ This example was rewritten, and it was moved to another place:
     % E(n; p, q; s) =
     % E(n; p, w; s) E(n; w, q; 1) E(n; p, w; -s) E(n; w, q; -1),
     % in which w ≠ p and w ≠ q and p ≠ q.
-    % Commutators are useful, are they not.
+    % Commutators are useful, are they not?
     %
     % Alternatively, I have shown that
     % for t with t ≠ 0 and t ≠ 1,
@@ -4906,13 +4908,13 @@ This example was rewritten, and it was moved to another place:
     % + s [M(n; p; t)]_{q,q} = s\),
     % 且 \([L]_{i,j} = [M(n; p; t)]_{i,j}\),
     % 当 \(i \neq p\) 或 \(j \neq q\).
-    % 我们用 \(2\)~个方式算 \(f(L)\).
+    % 我们用 \(2\) 个方式算 \(f(L)\).
 
     % 一方面,
     % \(f(L) = f(E(n; p, q; s)) f(M(n; p; t))
     % = f(E(n; p, q; s))\, t\).
 
-    % 另一方面, 我们可倍加 \(2\)~次,
+    % 另一方面, 我们可倍加 \(2\) 次,
     % 变 \(L\) 为某个阵 \(D\),
     % 使 \(f(L) = f(D)\),
     % 且 \(i \neq j\) 时, \([D]_{i,j} = 0\).
@@ -4945,7 +4947,7 @@ This example was rewritten, and it was moved to another place:
     % 故 \(UV = I_n\).
     % 则 \(t = f(VLU) = f(L(UV)) = f(L I_n) = f(L)\).
 
-    % 比较 \(2\)~次计算的结果, 我们得
+    % 比较 \(2\) 次计算的结果, 我们得
     % \(t = f(L) = f(E(n; p, q; s))\, t\).
     % 因为 \(t \neq 0\),
     % 由消去律, \(f(E(n; p, q; s)) = 1\).

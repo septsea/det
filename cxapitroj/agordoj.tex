@@ -295,14 +295,13 @@
 \makeatother
 
 % Commands for typesetting proper nouns: proper names and titles of books.
-% They are in effect if it is in XeLaTeX (with redefinitions later).
 \newcommand{\propername}[1]{#1}
 \newcommand{\booktitle}[1]{#1}
 
 % Some xeCJK settings.
 % However, they only work in XeLaTeX.
 % https://tex.stackexchange.com/questions/13172/detect-which-tex-engine-is-used
-% This packages allows one to check if XeLaTeX is used
+% This package allows one to check whether XeLaTeX is used
 % and to do something if it is the case.
 \usepackage{ifxetex}
 \ifxetex
@@ -342,7 +341,7 @@
 \renewcommand{\booktitle}[1]{\uwave{#1}}
 \fi
 
-% This packages allows one to check if LuaLaTeX is used.
+% This package allows one to check whether LuaLaTeX is used.
 \usepackage{ifluatex}
 
 % These are modifications that are
@@ -405,11 +404,11 @@
 \raggedbottom
 
 % One uses "\usepackage[pass]{geometry}"
-% to see the information of page margins
+% to see the information about page margins
 % in the log file
 % (One had better do it in a separate file,
 % because the current file is so big
-% that it will take unnecessarily longer time.)
+% that it will take an unnecessarily long time.)
 \setlength\oddsidemargin{31pt}
 \setlength\evensidemargin{31pt}
 \setlength\marginparwidth{38pt}
@@ -480,8 +479,8 @@
 
     % https://tex.stackexchange.com/questions/448296/
     % The following lines do not greatly compress
-    % of the PDF document,
-    % so complication is probably faster.
+    % the PDF document,
+    % so compilation is probably faster.
     \ifxetex
     \special{dvipdfmx:config z 0}
     \special{dvipdfmx:config C 0x40}
@@ -508,14 +507,14 @@
     {\def\EbleEstasAsterisko{\let\EbleEstasAsterisko\relax}}%
 }
 
-% The package allows URL breaks at any alphanumerical character.
+% This package allows URL breaks at any alphanumeric character.
 \usepackage{xurl}
 
 % In appendix A in the old versions,
-% a pair of vertical lines were used to denote a determinant.
+% a pair of vertical lines was used to denote a determinant.
 % On 2024-07-31, I decided completely to banish
 % the piece of notation.
-% In order better to indicate the changes in the source code,
+% In order to indicate the changes in the source code better,
 % I defined an empty command,
 % which technically does nothing.
 % Almost every (yeah, there are exceptions) occurrence of
@@ -533,7 +532,7 @@
     unicode
 ]{hyperref}
 
-% % This package includes xmp metadata in the PDF document.
+% % This package includes XMP metadata in the PDF document.
 % \usepackage{hyperxmp}
 
 \title{行列式入门}
@@ -560,11 +559,11 @@
     \settowidth{\namelen}{#1}
     \settowidth{\datelen}{#2}
     \ifdimgreater{\namelen}{\datelen}{\setlength{\maxlen}{\namelen}}{\setlength{\maxlen}{\datelen}}
-    % [l], [c], [r] stand for
+    % [l], [c], [r] (of \makebox) stand for
     % left, centre, right,
     % respectively.
     \hfill%
-    \begin{minipage}[r]{\maxlen}
+    \begin{minipage}[b]{\maxlen}
         \makebox[\maxlen][r]{#1} \\
         \makebox[\maxlen][r]{#2}
     \end{minipage}
@@ -574,18 +573,17 @@
 % so that less time is needed to build subfiles.
 
 \ifSubfilesClassLoaded{}{%
-    % This package inserts the table of bibliography.
+    % This package inserts the bibliography.
     \usepackage[%
         backend=biber,%
         style=gb7714-2015,%
         % gbalign=gb7714-2015,%
         defernumbers=true,%
     ]{biblatex}
-    % I use a null heading for each bibliography.
+    % I use a null heading for the bibliography.
     \defbibheading{bibliography}[]{}
 
     % Multiple .bib files can also be added.
-    % bibliographic entries
     % Note that "cxapitroj/bibliografiaj eroj.bib" is used
     % instead of "bibliografiaj eroj.bib"
     % because this file "agordoj.tex"

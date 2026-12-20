@@ -12,12 +12,12 @@
 对若干个阵作乘法的结果就是这些阵的积.
 
 \begin{definition}
-    设 \(A\) 是 \(m \times s\)~阵,
-    且 \(B\) 是 \(s \times n\)~阵
+    设 \(A\) 是 \(m \times s\) 阵,
+    且 \(B\) 是 \(s \times n\) 阵
     (也就是, \(A\) 有多少列, \(B\) 就有多少行).
-    我们定义 \(A\) 与 \(B\)~的\emph{积}
+    我们定义 \(A\) 与 \(B\) 的\emph{积}
     (注意 \(A\), \(B\) 的次序) 为%
-    一个 \(m \times n\)~阵 \(AB\),
+    一个 \(m \times n\) 阵 \(AB\),
     其中, 对任何不超过 \(m\) 的正整数 \(i\)
     与任何不超过 \(n\) 的正整数 \(j\),
     \begin{align*}
@@ -31,26 +31,26 @@
         = {} &
         \sum_{k = 1}^{s} {[A]_{i,k} [B]_{k,j}}.
     \end{align*}
-    (通俗地, \(AB\) 是 \(m \times n\)~阵, % tex-fmt: skip
+    (通俗地, \(AB\) 是 \(m \times n\) 阵, % tex-fmt: skip
     其的 \((i, j)\)-元是
-    \(A\)~的行~\(i\) 跟 \(B\)~的列~\(j\)~的%
+    \(A\) 的行 \(i\) 跟 \(B\) 的列 \(j\) 的%
     相应位置的元的积的和.) % tex-fmt: skip
 \end{definition}
 
 可以看到, 阵的乘法跟阵的加法比, 有大的区别.
-首先, 加法要求 \(2\)~个阵的尺寸相同, 而乘法要求%
-第~1~个阵的列数等于第~2~个阵的行数.
+首先, 加法要求 \(2\) 个阵的尺寸相同, 而乘法要求%
+第 1 个阵的列数等于第 2 个阵的行数.
 其次, 阵的加法的定义用到的只不过是数的加法,
 而阵的乘法的定义要同时用到数的加法与乘法.
 
 阵的乘法, 不像数的乘法, 可能是不可换的.
 具体地,
-设 \(A\), \(B\) 分别是 \(m \times s\) 与 \(s \times n\)~阵.
+设 \(A\), \(B\) 分别是 \(m \times s\) 与 \(s \times n\) 阵.
 根据定义, \(AB\) 是有意义的.
 不过, \(BA\) 无意义, 除非 \(n = m\).
 这还只是一方面.
 另一方面, 就算 \(n = m\),
-\(AB\) 跟 \(BA\)~的尺寸也不一样,
+\(AB\) 跟 \(BA\) 的尺寸也不一样,
 除非 \(m = s = n\).
 最后, 就算 \(m = s = n\),
 \(AB\) 也可以不等于 \(BA\).
@@ -96,13 +96,13 @@
             123 & 85 \\
         \end{bmatrix}.
     \end{align*}
-    所以, 即使 \(AB\), \(BA\) 都是 \(2\)~级阵,
+    所以, 即使 \(AB\), \(BA\) 都是 \(2\) 级阵,
     它们也不相等.
 \end{example}
 
-我们知道, 若 \(a\), \(b\) 是 \(2\)~个非零的数,
+我们知道, 若 \(a\), \(b\) 是 \(2\) 个非零的数,
 那么 \(ab \neq 0\).
-不过, 对 \(2\)~个阵 \(A\), \(B\),
+不过, 对 \(2\) 个阵 \(A\), \(B\),
 即使 \(A \neq 0\), 且 \(B \neq 0\),
 仍可能 \(AB = 0\)
 (其中, \(0\) 是零阵,
@@ -144,9 +144,9 @@
 
 \begin{theorem}
     设 \(A\), \(B\), \(C\) 分别是
-    \(m \times s\), \(s \times n\), \(n \times p\)~阵.
-    设 \(D\) 是 \(m \times s\)~阵.
-    设 \(G\) 是 \(s \times n\)~阵.
+    \(m \times s\), \(s \times n\), \(n \times p\) 阵.
+    设 \(D\) 是 \(m \times s\) 阵.
+    设 \(G\) 是 \(s \times n\) 阵.
     设 \(x\) 是数.
     则:
 
@@ -165,7 +165,7 @@
     (4)
     (单位阵的作用)
     \(I_m A = A = A I_s\),
-    其中, \(I_m\), \(I_s\) 分别是 \(m\), \(s\)~级单位阵;
+    其中, \(I_m\), \(I_s\) 分别是 \(m\), \(s\) 级单位阵;
 
     (5)
     (阵的数乘与乘法)
@@ -174,10 +174,10 @@
 
 \begin{proof}
     (1)
-    注意, \(AB\) 是 \(m \times n\)~阵,
-    故 \((AB)C\) 是 \(m \times p\)~阵;
-    注意, \(BC\) 是 \(s \times p\)~阵,
-    故 \(A(BC)\) 也是 \(m \times p\)~阵.
+    注意, \(AB\) 是 \(m \times n\) 阵,
+    故 \((AB)C\) 是 \(m \times p\) 阵;
+    注意, \(BC\) 是 \(s \times p\) 阵,
+    故 \(A(BC)\) 也是 \(m \times p\) 阵.
     根据阵的积的定义,
     \begin{align*}
         [(AB)C]_{i,j}
@@ -214,7 +214,7 @@
     \end{align*}
 
     (2)
-    您还是要先说明, 等式的 \(2\)~边的阵的尺寸都是 \(m \times n\)
+    您还是要先说明, 等式的 \(2\) 边的阵的尺寸都是 \(m \times n\)
     (我留它为您的习题).
     根据阵的和与积的定义,
     \begin{align*}
@@ -247,7 +247,7 @@
 
     (4)
     先证 \(I_m A = A\).
-    您还是要先说明, 等式的 \(2\)~边的阵的尺寸都是 \(m \times s\)
+    您还是要先说明, 等式的 \(2\) 边的阵的尺寸都是 \(m \times s\)
     (我留它为您的习题).
     回想, 单位阵 \(I\) 的 \((i, j)\)-元是
     \(\delta(i, j)\);
@@ -278,7 +278,7 @@
 
     (5)
     先证 \((xA)B = x(AB)\).
-    您还是要先说明, 等式的 \(2\)~边的阵的尺寸都是 \(m \times n\)
+    您还是要先说明, 等式的 \(2\) 边的阵的尺寸都是 \(m \times n\)
     (我留它为您的习题).
     根据阵的数乘与阵的积的定义,
     \begin{align*}
@@ -307,9 +307,9 @@
 (当然, \(x\) 是一个数).
 
 \begin{theorem}
-    设 \(B\) 是 \(s \times m\)~阵.
-    设 \(A\) 是 \(m \times n\)~阵.
-    设 \(A\) 的列~\(1\), \(2\), \(\dots\), \(n\)
+    设 \(B\) 是 \(s \times m\) 阵.
+    设 \(A\) 是 \(m \times n\) 阵.
+    设 \(A\) 的列 \(1\), \(2\), \(\dots\), \(n\)
     分别是 \(a_1\), \(a_2\), \(\dots\), \(a_n\)
     (于是, 我们可写 \(A = [a_1, a_2, \dots, a_n]\)).
     则
@@ -319,9 +319,9 @@
 \end{theorem}
 
 \begin{proof}
-    每个 \(Ba_j\) 都是 \(s \times 1\)~阵,
-    故 \([Ba_1, Ba_2, \dots, Ba_n]\) 是 \(s \times n\)~阵.
-    当然, \(BA\) 也是 \(s \times n\)~阵.
+    每个 \(Ba_j\) 都是 \(s \times 1\) 阵,
+    故 \([Ba_1, Ba_2, \dots, Ba_n]\) 是 \(s \times n\) 阵.
+    当然, \(BA\) 也是 \(s \times n\) 阵.
     根据阵的积的定义,
     \begin{align*}
         [BA]_{i,j}
@@ -337,11 +337,11 @@
 \end{proof}
 
 \begin{theorem}
-    设 \(A\) 是 \(m \times n\)~阵.
-    设 \(A\) 的列~\(1\), \(2\), \(\dots\), \(n\)
+    设 \(A\) 是 \(m \times n\) 阵.
+    设 \(A\) 的列 \(1\), \(2\), \(\dots\), \(n\)
     分别是 \(a_1\), \(a_2\), \(\dots\), \(a_n\)
     (于是, 我们可写 \(A = [a_1, a_2, \dots, a_n]\)).
-    设 \(X\) 是一个 \(n \times 1\)~阵.
+    设 \(X\) 是一个 \(n \times 1\) 阵.
     则
     \begin{align*}
         AX = [X]_{1,1} a_1 + [X]_{2,1} a_2 + \dots
@@ -350,8 +350,8 @@
 \end{theorem}
 
 \begin{proof}
-    \(AX\) 自然是一个 \(m \times 1\)~阵.
-    不难看出, 待证的等式的右边也是 \(m \times 1\)~阵.
+    \(AX\) 自然是一个 \(m \times 1\) 阵.
+    不难看出, 待证的等式的右边也是 \(m \times 1\) 阵.
     根据阵的积、和、数乘的定义,
     \begin{align*}
         [AX]_{i,1}
@@ -369,14 +369,14 @@
 
 \section{Binet--Cauchy 公式 (青春版)}
 
-设 \(A\), \(B\) 都是 \(n\)~级阵.
-那么, \(BA\) 当然也是 \(n\)~级阵.
-\(A\), \(B\), \(BA\) 都是 \(n\)~级阵,
+设 \(A\), \(B\) 都是 \(n\) 级阵.
+那么, \(BA\) 当然也是 \(n\) 级阵.
+\(A\), \(B\), \(BA\) 都是 \(n\) 级阵,
 故, 它们都有行列式.
 本节, 我们学习它们的行列式的关系.
 
 \begin{theorem}[Binet--Cauchy 公式, 青春版]
-    设 \(A\), \(B\) 都是 \(n\)~级阵.
+    设 \(A\), \(B\) 都是 \(n\) 级阵.
     则
     \begin{align*}
         \det {(BA)} = \det {(B)} \det {(A)}.
@@ -433,18 +433,18 @@
 \end{example}
 
 \begin{proof}
-    考虑定义在全体 \(n\)~级阵上的函数
+    考虑定义在全体 \(n\) 级阵上的函数
     \(f(C) = \det {(BC)}\),
-    其中, \(C = [c_1, c_2, \dots, c_n]\) 是 \(n\)~级阵.
+    其中, \(C = [c_1, c_2, \dots, c_n]\) 是 \(n\) 级阵.
 
     (1)
     \(f\) 是多线性的.
     对任何不超过 \(n\) 的正整数 \(j\),
-    任何 \(n-1\)~个 \(n \times 1\)~阵
+    任何 \(n-1\) 个 \(n \times 1\) 阵
     \(c_1\), \(\dots\), \(c_{j-1}\),
     \(c_{j+1}\), \(\dots\), \(c_n\),
-    任何 \(2\)~个 \(n \times 1\)~阵 \(x\), \(y\),
-    任何 \(2\)~个数 \(s\), \(t\),
+    任何 \(2\) 个 \(n \times 1\) 阵 \(x\), \(y\),
+    任何 \(2\) 个数 \(s\), \(t\),
     \begin{align*}
         &
         f([\dots, c_{j-1}, sx + ty, c_{j+1}, \dots])
@@ -467,12 +467,12 @@
 
     (2)
     \(f\) 是交错性的.
-    因为若 \(c_1\), \(c_2\), \(\dots\), \(c_n\) 中有 \(2\)~个相等,
-    则 \(Bc_1\), \(Bc_2\), \(\dots\), \(Bc_n\) 中也有 \(2\)~个相等.
+    因为若 \(c_1\), \(c_2\), \(\dots\), \(c_n\) 中有 \(2\) 个相等,
+    则 \(Bc_1\), \(Bc_2\), \(\dots\), \(Bc_n\) 中也有 \(2\) 个相等.
     再利用行列式的交错性,
     \(f(C) = \det {(BC)} = 0\).
 
-    所以, 对任何 \(n\)~级阵 \(A\),
+    所以, 对任何 \(n\) 级阵 \(A\),
     \(f(A) = f(I) \det {(A)}\).
     注意, \(BI = B\),
     故
@@ -486,8 +486,8 @@
 或许, (方) 阵的行列式与阵的积的定义是较复杂的,
 跟阵的转置、加、减、数乘比.
 不过, Binet--Cauchy 公式 (的青春版) 给出了一个关系:
-\(2\)~个同级的方阵的积的行列式%
-等于这 \(2\)~个阵的行列式的积.
+\(2\) 个同级的方阵的积的行列式%
+等于这 \(2\) 个阵的行列式的积.
 
 \section{按一列 (行) 展开行列式的公式的变体}
 
@@ -500,7 +500,7 @@
 % determinanto - determinantoj.tex
 \ifSubfilesClassLoaded{%
     \begin{restatable}{theorem}{TheoremExpansionAboutAnyColumn}
-        设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+        设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
         设 \(j\) 为整数, 且 \(1 \leq j \leq n\).
         则
         \begin{align*}
@@ -515,7 +515,7 @@
 % determinanto - ecoj de determinantoj.tex
 \ifSubfilesClassLoaded{%
     \begin{restatable}{theorem}{TheoremExpansionAboutAnyRow}
-        设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+        设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
         设 \(i\) 为整数, 且 \(1 \leq i \leq n\).
         则
         \begin{align*}
@@ -526,16 +526,16 @@
 }{\TheoremExpansionAboutAnyRow*}
 
 或许, 您还记得约定:
-当 \(A\) 是 \(1\)~级阵时,
-形如 \(A(1|1)\) 的记号表示 ``\(0\)~级阵'',
-且 ``\(0\)~级阵'' 的行列式为 \(1\).
+当 \(A\) 是 \(1\) 级阵时,
+形如 \(A(1|1)\) 的记号表示 ``\(0\) 级阵'',
+且 ``\(0\) 级阵'' 的行列式为 \(1\).
 此约定可使我们简单地写公式.
 
 若我们改变公式的几个文字,
 则可得到不一样的结果:
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+    设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
     设 \(k\), \(j\) 都是不超过 \(n\) 的正整数,
     且 \(k \neq j\).
     则
@@ -599,10 +599,10 @@
 \end{example}
 
 \begin{proof}
-    我证第~1~个; 我留第~2~个为您的习题.
+    我证第 1 个; 我留第 2 个为您的习题.
 
-    取 \(n\)~个数 \(z_1\), \(z_2\), \(\dots\), \(z_n\).
-    我们作 \(n\)~级阵 \(B\), 其中,
+    取 \(n\) 个数 \(z_1\), \(z_2\), \(\dots\), \(z_n\).
+    我们作 \(n\) 级阵 \(B\), 其中,
     \begin{align*}
         [B]_{\ell, v} =
         \begin{cases}
@@ -610,9 +610,9 @@
             z_\ell,        & v = k.
         \end{cases}
     \end{align*}
-    (通俗地, \(B\)~的列~\(v\) 等于 \(A\)~的列~\(v\) % tex-fmt: skip
+    (通俗地, \(B\) 的列 \(v\) 等于 \(A\) 的列 \(v\) % tex-fmt: skip
     (\(v \neq k\)),
-    而 \(B\)~的列~\(k\) 的元分别是
+    而 \(B\) 的列 \(k\) 的元分别是
     \(z_1\), \(z_2\), \(\dots\), \(z_n\).) % tex-fmt: skip
     由此可见, \(B(\ell|k) = A(\ell|k)\)
     (\(\ell = 1\), \(2\), \(\dots\), \(n\)).
@@ -629,8 +629,8 @@
     \(z_1\), \(z_2\), \(\dots\), \(z_n\)
     为
     \([A]_{1,j}\), \([A]_{2,j}\), \(\dots\), \([A]_{n,j}\).
-    此时, \(B\) 有相同的 \(2\)~列
-    (\(B\)~的列~\(j\) 即为 \(B\)~的列~\(k\),
+    此时, \(B\) 有相同的 \(2\) 列
+    (\(B\) 的列 \(j\) 即为 \(B\) 的列 \(k\),
     并注意, \(k \neq j\)).
     所以 \(\det {(B)} = 0\).
     故
@@ -645,7 +645,7 @@
 用 \(\delta\)-记号, 我们得
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+    设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
     若 \(k\), \(j\) 都是不超过 \(n\) 的正整数,
     则
     \begin{align*}
@@ -672,10 +672,10 @@
 \end{proof}
 
 \begin{definition}[古伴]
-    设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
-    定义 \(A\)~的\emph{古伴}
+    设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
+    定义 \(A\) 的\emph{古伴}
     (或者, 古典伴随阵)
-    为 \(n\)~级阵 \(\operatorname{adj} {(A)}\),
+    为 \(n\) 级阵 \(\operatorname{adj} {(A)}\),
     其中, 对任何不超过 \(n\) 的正整数 \(i\), \(j\),
     \begin{align*}
         [\operatorname{adj} {(A)}]_{i,j}
@@ -688,10 +688,10 @@
 
 值得提,
 根据约定,
-一个 \(1\)~级阵 \(A = [a]\) 的古伴
+一个 \(1\) 级阵 \(A = [a]\) 的古伴
 \(\operatorname{adj} {(A)} =
 [(-1)^{1+1} \allowbreak \cdot \det {(A(1|1))}] = [1]\),
-即 \(1\)~级单位阵.
+即 \(1\) 级单位阵.
 
 \begin{example}
     设
@@ -703,8 +703,8 @@
             3 & 9 & 7 \\
         \end{bmatrix}.
     \end{align*}
-    我们计算 \(A\)~的古伴 \(\operatorname{adj} {(A)}\).
-    根据定义, 我们要计算 \(9\)~个 \(2\)~级阵的行列式:
+    我们计算 \(A\) 的古伴 \(\operatorname{adj} {(A)}\).
+    根据定义, 我们要计算 \(9\) 个 \(2\) 级阵的行列式:
     \begin{align*}
         & \det {(A(1|1))} = 6 \cdot 7 - 9 \cdot 5 = -3;  \\
         & \det {(A(1|2))} = 2 \cdot 7 - 3 \cdot 5 = -1;  \\
@@ -757,7 +757,7 @@
 \end{example}
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+    设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
     设 \(\operatorname{adj} {(A)}\) 为它的古伴.
     则
     \begin{align*}
@@ -768,7 +768,7 @@
 \end{theorem}
 
 \begin{proof}
-    首先, \(2\)~个等式的左右 \(2\)~边都是 \(n\)~级阵.
+    首先, \(2\) 个等式的左右 \(2\) 边都是 \(n\) 级阵.
 
     由上个定理 (的前一部分),
     \begin{align*}
@@ -818,7 +818,7 @@
         \end{bmatrix}.
     \end{align*}
     我们知道, \(A\) 的行列式是 \(1\).
-    我们还知道, \(A\)~的古伴
+    我们还知道, \(A\) 的古伴
     \begin{align*}
         \operatorname{adj} {(A)} =
         \begin{bmatrix}
@@ -836,9 +836,9 @@
     \end{equation*}
 \end{example}
 
-设 \(A\) 是 \(n\)~级阵,
+设 \(A\) 是 \(n\) 级阵,
 且 \(\det {(A)} \neq 0\).
-作 \(n\)~级阵
+作 \(n\) 级阵
 \(B = (\det {(A)})^{-1} \operatorname{adj} {(A)}\).
 则
 \begin{align*}
@@ -859,9 +859,9 @@
 所以, 我们得
 
 \begin{theorem}
-    设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+    设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
     若 \(\det {(A)} \neq 0\),
-    则存在 \(n\)~级阵
+    则存在 \(n\) 级阵
     \(B = (\det {(A)})^{-1} \operatorname{adj} {(A)}\)
     使
     \begin{align*}
@@ -869,15 +869,15 @@
     \end{align*}
 \end{theorem}
 
-反过来, 设 \(A\) 是 \(n\)~级阵,
-且有 \(n\)~级阵 \(C\) (或 \(D\))
+反过来, 设 \(A\) 是 \(n\) 级阵,
+且有 \(n\) 级阵 \(C\) (或 \(D\))
 使 \(CA = I\) (或 \(AD = I\)).
-因为 \(2\)~个同级的方阵的积的行列式%
-等于这 \(2\)~个阵的行列式的积,
+因为 \(2\) 个同级的方阵的积的行列式%
+等于这 \(2\) 个阵的行列式的积,
 \(1 = \det {(I)} = \det {(CA)} = \det {(C)} \det {(A)}\)
 (或 \(1 = \det {(I)} = \det {(AD)} = \det {(A)} \det {(D)}\)).
 从而 \(\det {(A)} \neq 0\).
-则有 \(n\)~级阵
+则有 \(n\) 级阵
 \(B = (\det {(A)})^{-1} \operatorname{adj} {(A)}\)
 使 \(BA = I = AB\).
 则 \(C = CI = C(AB) = (CA)B = IB = B
@@ -904,10 +904,10 @@ the determinant of the product of two square matrices
 of the same size
 is equal to the product of determinants of these two matrices
 is proved,
-with the theorem of determining
+with the theorem that determines
 constant multiples of the determinant function.
 The adjugate of a square matrix is also defined,
 and one important result about adjugates
 is immediately given.
-Adjugates will be often used
+Adjugates will often be used
 in my treatment of systems of linear equations.

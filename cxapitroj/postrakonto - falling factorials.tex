@@ -9,24 +9,24 @@
 
 本节, 我们讨论阵的运算的律.
 
-回想, 对 \(2\)~个同尺寸的阵, 我们可作加法;
-对 \(1\)~个数与 \(1\)~个阵, 我们可作数乘;
-对 \(2\)~个阵, 若第~\(1\) 个阵的列数等于第~\(2\) 个阵的行数,
+回想, 对 \(2\) 个同尺寸的阵, 我们可作加法;
+对 \(1\) 个数与 \(1\) 个阵, 我们可作数乘;
+对 \(2\) 个阵, 若第 \(1\) 个阵的列数等于第 \(2\) 个阵的行数,
 则我们可作乘法.
-具体地, 若 \(A\), \(B\) 是 \(a \times b\)~阵,
-则 \(A\) 与 \(B\) 的和 \(A + B\) 是 \(a \times b\)~阵,
+具体地, 若 \(A\), \(B\) 是 \(a \times b\) 阵,
+则 \(A\) 与 \(B\) 的和 \(A + B\) 是 \(a \times b\) 阵,
 且
 \begin{align*}
     [A + B]_{i,j} = [A]_{i,j} + [B]_{i,j}.
 \end{align*}
 进一步地, 若 \(k\) 是数,
-则 \(k\) 与 \(A\) 的数乘 \(k A\) 是 \(a \times b\)~阵,
+则 \(k\) 与 \(A\) 的数乘 \(k A\) 是 \(a \times b\) 阵,
 且
 \begin{align*}
     [k A]_{i,j} = k [A]_{i,j}.
 \end{align*}
-进一步地, 若 \(D\) 是 \(b \times c\)~阵,
-则 \(A\) 与 \(D\) 的积 \(A D\) 是 \(a \times c\)~阵,
+进一步地, 若 \(D\) 是 \(b \times c\) 阵,
+则 \(A\) 与 \(D\) 的积 \(A D\) 是 \(a \times c\) 阵,
 且
 \begin{align*}
     [A D]_{i,j} = \sum_{u = 1}^{b} {[A]_{i,u} [D]_{u,j}}.
@@ -34,9 +34,9 @@
 并且, 加法、数乘、乘法还适合如下律:
 
 \begin{theorem}
-    设 \(A\), \(B\), \(C\) 是 \(a \times b\)~阵.
-    设 \(D\), \(E\) 是 \(b \times c\)~阵.
-    设 \(F\) 是 \(c \times d\)~阵.
+    设 \(A\), \(B\), \(C\) 是 \(a \times b\) 阵.
+    设 \(D\), \(E\) 是 \(b \times c\) 阵.
+    设 \(F\) 是 \(c \times d\) 阵.
     设 \(k\), \(\ell\) 是数.
     则:
 
@@ -47,12 +47,12 @@
     \((A + B) + C = A + (B + C)\).
 
     \textbullet\,
-    存在 \(a \times b\)~阵 \(0\),
+    存在 \(a \times b\) 阵 \(0\),
     其中, \([0]_{i,j} = 0\),
     使 \(0 + A = A = A + 0\).
 
     \textbullet\,
-    存在 \(a \times b\)~阵 \(-A\),
+    存在 \(a \times b\) 阵 \(-A\),
     其中, \([-A]_{i,j} = -[A]_{i,j}\),
     使 \((-A) + A = 0 = A + (-A)\).
 
@@ -81,7 +81,7 @@
     \((k A) D = k (A D) = A (k D)\).
 
     \textbullet\,
-    存在 \(a \times a\)~阵 (\(a\)~级阵) \(I_a\),
+    存在 \(a \times a\) 阵 (\(a\) 级阵) \(I_a\),
     其中,
     \begin{align*}
         [I_a]_{i,j} = \delta(i, j) =
@@ -93,35 +93,35 @@
     使 \(I_a A = A\).
 
     \textbullet\,
-    存在 \(b\)~级阵 \(I_b\),
+    存在 \(b\) 级阵 \(I_b\),
     其中, \([I_b]_{i,j} = \delta(i, j)\),
     使 \(A I_b = A\).
 \end{theorem}
 
 回想, 阵的加法有交换律, 但阵的乘法没有交换律.
-设 \(A\), \(D\) 分别是 \(a \times b\), \(b \times c\)~阵.
+设 \(A\), \(D\) 分别是 \(a \times b\), \(b \times c\) 阵.
 则 \(A D\) 有意义.
 不过, \(D A\) 没有意义, 除非 \(c = a\).
 进一步地, 即使 \(c = a\),
-\(A D\) 是 \(a\)~级阵, 而 \(D A\) 是 \(b\)~级阵.
+\(A D\) 是 \(a\) 级阵, 而 \(D A\) 是 \(b\) 级阵.
 于是, 若 \(a \neq b\), \(A D\) 与 \(D A\) 的尺寸不同.
 进一步地, 即使 \(a = b\), \(A D\) 不一定等于 \(D A\).
 
-注意, 阵的加法要求 \(2\)~个阵的尺寸相同,
-而阵的乘法要求第~\(1\)~个阵的列数等于第~\(2\)~个阵的行数.
-设 \(A\), \(B\) 分别是 \(a \times b\), \(c \times d\)~阵.
+注意, 阵的加法要求 \(2\) 个阵的尺寸相同,
+而阵的乘法要求第 \(1\) 个阵的列数等于第 \(2\) 个阵的行数.
+设 \(A\), \(B\) 分别是 \(a \times b\), \(c \times d\) 阵.
 若 \(A + B\) 有意义, 则 \(a = c\), 且 \(b = d\).
 若 \(A B\) 有意义, 则 \(b = c\).
 故若 \(A + B\) 与 \(A B\) 都有意义,
 则 \(A\) 与 \(B\) 是同级的方阵.
-反过来, 若 \(A\) 与 \(B\) 都是 \(s\)~级阵,
-则 \(A + B\) 与 \(A B\) 都是 \(s\)~级阵.
+反过来, 若 \(A\) 与 \(B\) 都是 \(s\) 级阵,
+则 \(A + B\) 与 \(A B\) 都是 \(s\) 级阵.
 
 以下, 为方便, 我们考虑同级的方阵的运算的律.
 首先, 特别地,
 
 \begin{theorem}
-    设 \(A\), \(B\), \(C\) 是 \(s\)~级阵.
+    设 \(A\), \(B\), \(C\) 是 \(s\) 级阵.
     设 \(k\), \(\ell\) 是数.
     则:
 
@@ -132,12 +132,12 @@
     \((A + B) + C = A + (B + C)\).
 
     \textbullet\,
-    存在 \(s\)~级阵 \(0\),
+    存在 \(s\) 级阵 \(0\),
     其中, \([0]_{i,j} = 0\),
     使 \(0 + A = A = A + 0\).
 
     \textbullet\,
-    存在 \(s\)~级阵 \(-A\),
+    存在 \(s\) 级阵 \(-A\),
     其中, \([-A]_{i,j} = -[A]_{i,j}\),
     使 \((-A) + A = 0 = A + (-A)\).
 
@@ -166,7 +166,7 @@
     \((k A) B = k (A B) = A (k B)\).
 
     \textbullet\,
-    存在 \(s\)~级阵 \(I = I_s\),
+    存在 \(s\) 级阵 \(I = I_s\),
     其中, \([I]_{i,j} = \delta(i, j)\),
     使 \(I A = A = A I\).
 \end{theorem}
@@ -174,19 +174,19 @@
 这些会是有用的.
 我们会常用它们.
 
-回想, 数~I 减数~II, 就是数~I 加数~II 的相反数.
-类似地, 对 \(2\)~个同级的方阵 \(A\), \(B\),
+回想, 数 I 减数 II, 就是数 I 加数 II 的相反数.
+类似地, 对 \(2\) 个同级的方阵 \(A\), \(B\),
 我们定义 \(A - B\) 为 \(A + (-B)\).
 
 像数的运算的律那样, 同级的方阵的运算也有如下的律:
 
 \begin{theorem}
-    设 \(A\), \(B\), \(C\) 是 \(s\)~级阵.
+    设 \(A\), \(B\), \(C\) 是 \(s\) 级阵.
 
     (1)
     (加法的消去律)
     若 \(A + B = A + C\), 或 \(B + A = C + A\),
-    则 \(B= C\).
+    则 \(B = C\).
 
     (2)
     \(-(-A) = A\).
@@ -313,32 +313,32 @@
     \end{equation*}
 \end{proof}
 
-由数的加法与乘法的关系, \(m\)~个数 \(t\) 的和
-\(\underbrace{t + t + \dots + t}_{\text{\(m\)~个 \(t\)}}\)
+由数的加法与乘法的关系, \(m\) 个数 \(t\) 的和
+\(\underbrace{t + t + \dots + t}_{\text{\(m\) 个 \(t\)}}\)
 可被写为积 \(m t\).
-由此, \(m\)~个阵 \(A\) 的和
-\(\underbrace{A + A + \dots + A}_{\text{\(m\)~个 \(A\)}}\)
+由此, \(m\) 个阵 \(A\) 的和
+\(\underbrace{A + A + \dots + A}_{\text{\(m\) 个 \(A\)}}\)
 可被写为数乘 \(m A\), 因为
 \begin{align*}
     \Big[
-        \underbrace{A + A + \dots + A}_{\text{\(m\)~个 \(A\)}}
+        \underbrace{A + A + \dots + A}_{\text{\(m\) 个 \(A\)}}
     \Big]_{i,j}
-    = \underbrace{[A]_{i,j} + [A]_{i,j} + \dots + [A]_{i,j}}_{\text{\(m\)~个 \([A]_{i,j}\)}}
+    = \underbrace{[A]_{i,j} + [A]_{i,j} + \dots + [A]_{i,j}}_{\text{\(m\) 个 \([A]_{i,j}\)}}
     = m [A]_{i,j}
     = [m A]_{i,j}.
 \end{align*}
 
-我们还知道, \(m\)~个数 \(t\) 的积
-\(\underbrace{t \cdot t \cdot \dots \cdot t}_{\text{\(m\)~个 \(t\)}}\)
+我们还知道, \(m\) 个数 \(t\) 的积
+\(\underbrace{t \cdot t \cdot \dots \cdot t}_{\text{\(m\) 个 \(t\)}}\)
 可被写为次方 \(t^m\).
-不过, \(m\)~个 \(s\)~级阵 \(A\) 的积
-\(\underbrace{A A \dots A}_{\text{\(m\)~个 \(A\)}}\)
+不过, \(m\) 个 \(s\) 级阵 \(A\) 的积
+\(\underbrace{A A \dots A}_{\text{\(m\) 个 \(A\)}}\)
 可被写为何?
 
 \begin{definition}
-    设 \(A\) 是 \(s\)~级阵.
+    设 \(A\) 是 \(s\) 级阵.
     设 \(m\) 是非负整数.
-    定义 \(A\) 的 \(m\)~次方
+    定义 \(A\) 的 \(m\) 次方
     \begin{align*}
         A^m =
         \begin{cases}
@@ -351,11 +351,11 @@
 由此, \(A^1 = A^0 A = I A = A\),
 \(A^2 = A^1 A = A A\),
 且 \(A^3 = A^2 A = (A A) A = A A A\).
-一般地, \(A^m\) 是 \(m\)~个 \(A\) 的积.
+一般地, \(A^m\) 是 \(m\) 个 \(A\) 的积.
 
 \begin{example}
     设 \(m\) 是非负整数.
-    我们证明, \(s\)~级单位阵 \(I\) 的 \(m\)~次方
+    我们证明, \(s\) 级单位阵 \(I\) 的 \(m\) 次方
     \(I^m = I\).
 
     作命题 \(P(m)\):
@@ -376,7 +376,7 @@
 方阵的非负整数次方也有类似的律.
 
 \begin{theorem}
-    设 \(A\) 是 \(s\)~级阵.
+    设 \(A\) 是 \(s\) 级阵.
     设 \(\ell\), \(m\) 是非负整数.
     则:
 
@@ -436,7 +436,7 @@
 
 我们知道, 对任何数 \(x\), \(y\), 任何非负整数 \(m\),
 \((xy)^m = x^m y^m\).
-可是, 存在 \(2\)~个同级的方阵 \(A\), \(B\), 存在非负整数 \(m\),
+可是, 存在 \(2\) 个同级的方阵 \(A\), \(B\), 存在非负整数 \(m\),
 使 \((AB)^m \neq A^m B^m\).
 
 \begin{example}
@@ -488,7 +488,7 @@
 具体地,
 
 \begin{theorem}
-    设 \(A\), \(B\) 是 \(s\)~级阵, 且 \(A B = B A\).
+    设 \(A\), \(B\) 是 \(s\) 级阵, 且 \(A B = B A\).
     设 \(m\) 是非负整数.
     则 \((A B)^m = A^m B^m\).
 \end{theorem}
@@ -560,13 +560,13 @@
 
 注意,
 \begin{align}
-    (A B)^m = \underbrace{A B A B \dots A B}_{\text{\(m\)~个 \(A B\)}},
+    (A B)^m = \underbrace{A B A B \dots A B}_{\text{\(m\) 个 \(A B\)}},
     \label{eq:ff01}
 \end{align}
 而
 \begin{align}
-    A^m B^m = \underbrace{A A \dots A}_{\text{\(m\)~个 \(A\)}}
-    \, \underbrace{B B \dots B}_{\text{\(m\)~个 \(B\)}}.
+    A^m B^m = \underbrace{A A \dots A}_{\text{\(m\) 个 \(A\)}}
+    \, \underbrace{B B \dots B}_{\text{\(m\) 个 \(B\)}}.
     \label{eq:ff02}
 \end{align}
 由上个定理, 若 \(A B = B A\),
@@ -578,7 +578,7 @@
 
 \begin{theorem}
     设 \(A_1\), \(A_2\), \(\dots\), \(A_m\)
-    是 \(m\)~个 \(s\)~级阵
+    是 \(m\) 个 \(s\) 级阵
     (它们不必互不相同).
     设对任何不超过 \(m\) 的, 且互不相同的正整数 \(i\), \(j\),
     \(A_i A_j = A_j A_i\).
@@ -591,7 +591,7 @@
     通俗地, 若一组同级的方阵
     \(A_1\), \(A_2\), \(\dots\), \(A_m\)
     (它们不必互不相同)
-    的任何 \(2\)~个 \(A_i\), \(A_j\)
+    的任何 \(2\) 个 \(A_i\), \(A_j\)
     作乘法时可交换
     (即 \(A_i A_j = A_j A_i\)),
     则无论以何次序作乘法, 这一组方阵给出相同的积.
@@ -603,7 +603,7 @@
         对任何适合条件
         ``对任何不超过 \(m\) 的, 且互不相同的正整数 \(i\), \(j\),
         \(A_i A_j = A_j A_i\)''
-        的 \(m\)~个 \(s\)~级阵
+        的 \(m\) 个 \(s\) 级阵
         \(A_1\), \(A_2\), \(\dots\), \(A_m\)
         (它们不必互不相同),
         对任何不超过 \(m\) 的, 且互不相同的正整数
@@ -634,7 +634,7 @@
     则 \(Q(m)\) 是对的.
 
     设 \(A_1\), \(A_2\), \(\dots\), \(A_m\)
-    是 \(m\)~个 \(s\)~级阵.
+    是 \(m\) 个 \(s\) 级阵.
     设对任何不超过 \(m\) 的, 且互不相同的正整数 \(i\), \(j\),
     \(A_i A_j = A_j A_i\).
     设 \(i_1\), \(i_2\), \(\dots\), \(i_m\)
@@ -732,7 +732,7 @@
 
 最后, 有一件事, 其值得提.
 
-注意, 对 \(1\)~级阵 \([a]\), \([b]\), 与数 \(k\),
+注意, 对 \(1\) 级阵 \([a]\), \([b]\), 与数 \(k\),
 
 \textbullet\,
 \([a] = [b]\) 相当于 \(a = b\);
@@ -746,25 +746,25 @@
 \textbullet\,
 \([a]\, [b] = [a b]\).
 
-由此可见, 形式地, \(1\)~级阵可跟数对应,
-且 \(1\)~级阵的运算几乎就是数的运算.
-所以, 有时, 为方便, 我们不写 \(1\)~级阵的括号 \([\) 与 \(]\),
-且反过来, 有时, 我们也视数为 \(1\)~级阵.
+由此可见, 形式地, \(1\) 级阵可跟数对应,
+且 \(1\) 级阵的运算几乎就是数的运算.
+所以, 有时, 为方便, 我们不写 \(1\) 级阵的括号 \([\) 与 \(]\),
+且反过来, 有时, 我们也视数为 \(1\) 级阵.
 
-\section{\texorpdfstring{falling factorial 与 \(2\)~项式系数}%
+\section{\texorpdfstring{falling factorial 与 \(2\) 项式系数}%
 {falling factorial 与 2 项式系数}}
 
-本节, 我们讨论 falling factorial 与 \(2\)~项式系数.
+本节, 我们讨论 falling factorial 与 \(2\) 项式系数.
 它们在讨论阵的运算的新的律时是有用的.
 
 \begin{definition}
-    设 \(x\), \(h\) 是 \(s\)~级阵,
+    设 \(x\), \(h\) 是 \(s\) 级阵,
     且 \(x h = h x\).
     设 \(n\) 是整数.
 
     (1)
     若 \(n \geq 0\), 定义
-    \(x\) 的关于 \(h\) 的 \(n\)~次 \emph{falling factorial}
+    \(x\) 的关于 \(h\) 的 \(n\) 次 \emph{falling factorial}
     \begin{align*}
         \operatorname{fa} {(x, n; h)} =
         \begin{cases}
@@ -775,7 +775,7 @@
 
     (2)
     若 \(n < 0\), 定义
-    \(x\) 的关于 \(h\) 的 \(n\)~次 \emph{falling factorial}
+    \(x\) 的关于 \(h\) 的 \(n\) 次 \emph{falling factorial}
     \(\operatorname{fa} {(x, n; h)} = 0\).
 \end{definition}
 
@@ -800,11 +800,11 @@
 \end{align*}
 
 注意, 若 \(x h \neq h x\),
-我们不定义 \(x\) 的关于 \(h\) 的 \(n\)~次 falling factorial.
+我们不定义 \(x\) 的关于 \(h\) 的 \(n\) 次 falling factorial.
 
-注意, 因为 \(1\)~级阵与数的对应, \(x\) 与 \(h\) 也可以是数;
+注意, 因为 \(1\) 级阵与数的对应, \(x\) 与 \(h\) 也可以是数;
 此时, \(x h\) 当然等于 \(h x\).
-\(1\)~级单位阵 \(I\) 自然地对应数 \(1\).
+\(1\) 级单位阵 \(I\) 自然地对应数 \(1\).
 
 注意, 若 \(h = 0\), 且 \(n \geq 0\), 则
 \(\operatorname{fa} {(x, n; 0)} = x^n\).
@@ -828,7 +828,7 @@
 它会是有用的.
 
 \begin{theorem}
-    设 \(x\), \(y\), \(h\) 是 \(s\)~级阵,
+    设 \(x\), \(y\), \(h\) 是 \(s\) 级阵,
     且 \(x h = h x\), \(y h = h y\), \(x y = y x\).
     设 \(i\), \(j\) 是整数.
     则 \((x - i h) (y - j h) = (y - j h) (x - i h)\).
@@ -867,7 +867,7 @@
 falling factorial 有如下性质.
 
 \begin{theorem}
-    设 \(x\), \(h\) 是 \(s\)~级阵,
+    设 \(x\), \(h\) 是 \(s\) 级阵,
     且 \(x h = h x\).
     设 \(n\) 是整数.
 
@@ -1080,18 +1080,18 @@ falling factorial 有如下性质.
     \end{align*}
 \end{proof}
 
-接下来, 我们由 falling factorial 定义 \(2\)~项式系数.
-回想, 数可被认为是 \(1\)~级阵,
-且 \(1\)~级阵可被认为是数;
+接下来, 我们由 falling factorial 定义 \(2\) 项式系数.
+回想, 数可被认为是 \(1\) 级阵,
+且 \(1\) 级阵可被认为是数;
 回想, 对任何数 \(x\), \(1 x = x = x 1\);
 回想, \(0! = 1\),
-且 \(n! = n \cdot \dots \cdot (n - 1) \cdot \dots \cdot 1\)
+且 \(n! = n \cdot (n - 1) \cdot \dots \cdot 1\)
 (\(n \geq 1\)).
 
 \begin{definition}
     设 \(x\) 是数.
     设 \(n\) 是整数.
-    定义 \(x\) 的 \(n\)~次 \emph{\(2\)~项式系数}
+    定义 \(x\) 的 \(n\) 次 \emph{\(2\) 项式系数}
     \begin{align*}
         \dbinom{x}{n} =
         \begin{dcases}
@@ -1107,7 +1107,7 @@ falling factorial 有如下性质.
     \end{align*}
 \end{definition}
 
-\(2\)~项式系数有如下性质.
+\(2\) 项式系数有如下性质.
 
 \begin{theorem}
     设 \(x\) 是数.
@@ -1191,7 +1191,7 @@ falling factorial 有如下性质.
         = (n-1)! \dbinom{x}{n-1} (x - (n - 1)).
     \end{align*}
     注意, \((n-1)! = (1/n)\, n!\), 且 \(n! \neq 0\).
-    在等式的 \(2\)~边消去 \(n!\) 即可.
+    在等式的 \(2\) 边消去 \(n!\) 即可.
 
     (2)
     若 \(n \leq -1\), 则左边是 \(0\),
@@ -1204,11 +1204,11 @@ falling factorial 有如下性质.
     \end{align*}
     即
     \begin{align*}
-        n! \dbinom{x}{n}
+        n! \dbinom{x+1}{n}
         = (x+1)\, (n-1)! \dbinom{x}{n-1}.
     \end{align*}
     注意, \((n-1)! = (1/n)\, n!\), 且 \(n! \neq 0\).
-    在等式的 \(2\)~边消去 \(n!\) 即可.
+    在等式的 \(2\) 边消去 \(n!\) 即可.
 
     (3)
     若 \(n \leq -1\), 则左边是 \(0 - 0 = 0\),
@@ -1229,7 +1229,7 @@ falling factorial 有如下性质.
         = n \cdot (n-1)! \dbinom{x}{n-1}.
     \end{align*}
     注意, \(n! = n \cdot (n-1)!\), 且 \(n! \neq 0\).
-    在等式的 \(2\)~边消去 \(n!\) 即可.
+    在等式的 \(2\) 边消去 \(n!\) 即可.
 
     (4)
     若 \(n = 0\), 则左边是 \(1 - 1 = 0\),
@@ -1257,7 +1257,7 @@ falling factorial 有如下性质.
         = n \cdot (n-1)!  \sum_{0 \leq i < m} {\dbinom{x + i}{n-1}}.
     \end{align*}
     注意, \(n! = n \cdot (n-1)!\), 且 \(n! \neq 0\).
-    在等式的 \(2\)~边消去 \(n!\) 即可.
+    在等式的 \(2\) 边消去 \(n!\) 即可.
 
     进一步地, 注意,
     若 \(n \geq 1\), 且 \(x = 0\),
@@ -1321,7 +1321,7 @@ falling factorial 有如下性质.
         = (-1)^n n! \dbinom{x + n - 1}{n}.
     \end{align*}
     注意, \(n! \neq 0\).
-    在等式的 \(2\)~边消去 \(n!\) 即可.
+    在等式的 \(2\) 边消去 \(n!\) 即可.
 
     (7)
     若 \(n < 0\), 则 \(\dbinom{m}{n} = 0\).
@@ -1409,16 +1409,16 @@ falling factorial 有如下性质.
     \end{equation*}
 \end{proof}
 
-\section{\texorpdfstring{\(2\)~项式展开}%
+\section{\texorpdfstring{\(2\) 项式展开}%
 {2 项式展开}}
 
-本节, 我们讨论 \(2\)~项式展开.
-\(2\)~项式是形如 \((x + y)^m\) 的式,
-其中, \(x\), \(y\) 是 \(s\)~级阵 (或数),
+本节, 我们讨论 \(2\) 项式展开.
+\(2\) 项式是形如 \((x + y)^m\) 的式,
+其中, \(x\), \(y\) 是 \(s\) 级阵 (或数),
 且 \(m\) 是非负整数.
 
 \begin{theorem}
-    设 \(x\), \(y\), \(h\) 是 \(s\)~级阵,
+    设 \(x\), \(y\), \(h\) 是 \(s\) 级阵,
     且 \(x h = h x\), \(y h = h y\), \(x y = y x\).
     设 \(m\) 是非负整数.
     则
@@ -1661,10 +1661,10 @@ falling factorial 有如下性质.
     由数学归纳法, 待证的命题成立.
 \end{proof}
 
-我们看 \(2\)~个特例.
+我们看 \(2\) 个特例.
 
 一方面, 取 \(x\), \(y\) 为数, 且 \(h = 1\).
-由 falling factorial 与 \(2\)~项式系数的关系,
+由 falling factorial 与 \(2\) 项式系数的关系,
 \begin{align*}
     \operatorname{fa} {(x + y, m; 1)}
     = \sum_{0 \leq i \leq m} {
@@ -1701,7 +1701,7 @@ falling factorial 有如下性质.
         \dbinom{y}{i}
     }.
 \end{align*}
-所以, 若我们在等式的 \(2\)~边消去 \(m! \neq 0\), 则
+所以, 若我们在等式的 \(2\) 边消去 \(m! \neq 0\), 则
 
 \begin{theorem}[Zhū--Vandermonde 恒等式]
     设 \(x\), \(y\) 是数.
@@ -1715,8 +1715,8 @@ falling factorial 有如下性质.
 
 另一方面, 取 \(h = 0\):
 
-\begin{theorem}[\(2\)~项式展开]
-    设 \(x\), \(y\) 是 \(s\)~级阵,
+\begin{theorem}[\(2\) 项式展开]
+    设 \(x\), \(y\) 是 \(s\) 级阵,
     且 \(x y = y x\).
     设 \(m\) 是非负整数.
     则
@@ -1728,7 +1728,7 @@ falling factorial 有如下性质.
 注意, 若 \(x y \neq y x\), 则这不一定是对的.
 
 \begin{example}
-    设 \(A\), \(B\) 是 \(s\)~级阵.
+    设 \(A\), \(B\) 是 \(s\) 级阵.
     取 \(m = 2\).
     则由分配律,
     \begin{align*}
@@ -1759,14 +1759,14 @@ falling factorial 有如下性质.
         B A - A B.
     \end{align*}
     由此可见,
-    能以 \(2\)~项式展开计算 \((A + B)^2\),
+    能以 \(2\) 项式展开计算 \((A + B)^2\),
     相当于 \(A B = B A\).
 \end{example}
 
-\section{\texorpdfstring{\(2\)~项式系数的更多的性质}%
+\section{\texorpdfstring{\(2\) 项式系数的更多的性质}%
 {2 项式系数的更多的性质}}
 
-作为 byproduct, 本节, 我们讨论 \(2\)~项式系数的更多的性质.
+作为 byproduct, 本节, 我们讨论 \(2\) 项式系数的更多的性质.
 
 为方便, 我们考虑 (无限的) 数表 (\propername{Yáng Huī})
 \begin{equation}
@@ -1784,14 +1784,14 @@ falling factorial 有如下性质.
     \end{matrix}
     \label{eq:TriangleOfYangHui}
 \end{equation}
-其中, 在行~\(m+1\), 列~\(n+1\) 的数为 \(\dbinom{m}{n}\).
-列~\(1\) 的数都是 \(\dbinom{m}{0} = 1\).
-除了首个元, 行~\(1\) 的数都是
+其中, 在行 \(m+1\), 列 \(n+1\) 的数为 \(\dbinom{m}{n}\).
+列 \(1\) 的数都是 \(\dbinom{m}{0} = 1\).
+除了首个元, 行 \(1\) 的数都是
 \(\dbinom{0}{n} = 0\) (\(n \neq 0\)).
 并且, 当 \(m\), \(n \geq 1\) 时,
-在行~\(m+1\), 列 \(n+1\) 的数 \(\dbinom{m}{n}\)
-是在行~\(m\), 列 \(n+1\) 的数 \(\dbinom{m-1}{n}\)
-与在行~\(m\), 列 \(n\) 的数 \(\dbinom{m-1}{n-1}\)
+在行 \(m+1\), 列 \(n+1\) 的数 \(\dbinom{m}{n}\)
+是在行 \(m\), 列 \(n+1\) 的数 \(\dbinom{m-1}{n}\)
+与在行 \(m\), 列 \(n\) 的数 \(\dbinom{m-1}{n-1}\)
 的和.
 由此, 具体地, 我们可写出
 \begin{align*}
@@ -1831,7 +1831,7 @@ falling factorial 有如下性质.
 
 \begin{theorem}
     在数表~\eqref{eq:TriangleOfYangHui} 的每一行,
-    数字先大后小.
+    数字先变大, 后变小.
     具体地, 设 \(m\), \(n\) 是正整数.
     若 \(1 \leq n < (m+1)/2\), 则
     \(\dbinom{m}{n-1} < \dbinom{m}{n}\).
@@ -1867,11 +1867,11 @@ falling factorial 有如下性质.
 
 \begin{theorem}
     数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(m+1\) 的所有的非零的数的和是 \(2^m\).
+    行 \(m+1\) 的所有的非零的数的和是 \(2^m\).
 \end{theorem}
 
 \begin{proof}
-    回想, 由 \(2\)~项式展开,
+    回想, 由 \(2\) 项式展开,
     对任何数 \(x\), \(y\), 与任何非负整数 \(m\),
     \begin{align*}
         (x + y)^m = \sum_{0 \leq i \leq m} {\dbinom{m}{i} x^{m-i} y^i}.
@@ -1897,14 +1897,14 @@ falling factorial 有如下性质.
     \end{align*}
     由此 (取 \(x = m\)),
     数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(m+1\) 的前 \(k\) 个数的 ``交错和''
+    行 \(m+1\) 的前 \(k\) 个数的 ``交错和''
     \begin{align*}
         \sum_{0 \leq i < k} {(-1)^i \dbinom{m}{i}}
         = (-1)^{k-1} \dbinom{m-1}{k-1}.
     \end{align*}
     特别地, 若 \(m \geq 1\),
     则数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(m+1\) 的所有的非零的数的 ``交错和'' 是 \(0\)
+    行 \(m+1\) 的所有的非零的数的 ``交错和'' 是 \(0\)
     (取 \(k = m + 1\)).
 \end{theorem}
 
@@ -1929,17 +1929,17 @@ falling factorial 有如下性质.
         (-1)^{k-1} \dbinom{x-1}{k-1}.
     \end{align*}
     由此, 取 \(x = m\), 我们知道,
-    行~\(m+1\) 的前 \(k\) 个数的 ``交错和'' 是
+    行 \(m+1\) 的前 \(k\) 个数的 ``交错和'' 是
     \((-1)^{k-1} \allowbreak
     \cdot \dbinom{m-1}{k-1}\).
 
-    进一步地, 注意, 行~\(m+1\) 有 \(m+1\)~个非零的数,
+    进一步地, 注意, 行 \(m+1\) 有 \(m+1\) 个非零的数,
     故, 取 \(k = m + 1\),
-    则行~\(m+1\) 的所有的非零的数的 ``交错和'' 是
+    则行 \(m+1\) 的所有的非零的数的 ``交错和'' 是
     \((-1)^{m+1-1} \dbinom{m-1}{m+1-1} = 0\).
 \end{proof}
 
-值得提, 若 \(m\) 是正整数, 则由 \(2\)~项式展开,
+值得提, 若 \(m\) 是正整数, 则由 \(2\) 项式展开,
 \begin{align*}
     0 = (1 + (-1))^m
     = \sum_{0 \leq i \leq m} {\dbinom{m}{i} 1^{m-i} (-1)^i}
@@ -2008,10 +2008,10 @@ falling factorial 有如下性质.
         \sum_{0 \leq i < k} {\frac{(-1)^i}{i+1} \dbinom{x}{i}}
         = {} &
         \sum_{0 \leq i < k} {\frac{(-1)^{i+1-1}}{i+1}
-        \cdot \frac{i+1}{x+1} \dbinom{x}{i}}
+        \cdot \frac{i+1}{x+1} \dbinom{x+1}{i+1}}
         \\
         = {} &
-        \sum_{0 \leq i < k} {\frac{-1}{x+1} (-1)^{i+1} \dbinom{x}{i}}
+        \sum_{0 \leq i < k} {\frac{-1}{x+1} (-1)^{i+1} \dbinom{x+1}{i+1}}
         \\
         = {} &
         \frac{-1}{x+1} \sum_{1 \leq j < k+1} {(-1)^j \dbinom{x+1}{j}}
@@ -2120,7 +2120,7 @@ falling factorial 有如下性质.
 
 \begin{theorem}
     数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(m+1\) 的所有的非零的数的平方的和是 \(\dbinom{2m}{m}\).
+    行 \(m+1\) 的所有的非零的数的平方的和是 \(\dbinom{2m}{m}\).
 \end{theorem}
 
 \begin{proof}
@@ -2486,10 +2486,10 @@ falling factorial 有如下性质.
 
 \begin{theorem}
     数表~\eqref{eq:TriangleOfYangHui} 的%
-    列~\(n+1\) 的前 \(k\)~个数的和是
+    列 \(n+1\) 的前 \(k\) 个数的和是
     \(\dbinom{k}{n+1}\);
     数表~\eqref{eq:TriangleOfYangHui} 的%
-    列~\(n+1\) 的前 \(k\)~个非零的数的和是
+    列 \(n+1\) 的前 \(k\) 个非零的数的和是
     \(\dbinom{n+k}{n+1}\).
 \end{theorem}
 
@@ -2500,9 +2500,9 @@ falling factorial 有如下性质.
         = \dbinom{k}{n+1}.
     \end{align*}
 
-    进一步地, 注意, 列~\(n+1\) 的前 \(n\)~个数是 \(0\).
-    所以, 列~\(n+1\) 的前 \(k\)~个非零的数的和是%
-    列~\(n+1\) 的前 \(n+k\)~个数的和,
+    进一步地, 注意, 列 \(n+1\) 的前 \(n\) 个数是 \(0\).
+    所以, 列 \(n+1\) 的前 \(k\) 个非零的数的和是%
+    列 \(n+1\) 的前 \(n+k\) 个数的和,
     即 \(\dbinom{n+k}{n+1}\).
 \end{proof}
 
@@ -2511,8 +2511,8 @@ falling factorial 有如下性质.
 
 \begin{theorem}
     以数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(m+1\), 列~\(1\) 的数 \(\dbinom{m}{0}\) 开始,
-    由左上至右下取 \(k\)~个数
+    行 \(m+1\), 列 \(1\) 的数 \(\dbinom{m}{0}\) 开始,
+    由左上至右下取 \(k\) 个数
     (即所有的适合条件
     \(i - j = m\), \(0 \leq j < k\) 的 \(\dbinom{i}{j}\)).
     则它们的和
@@ -2528,8 +2528,8 @@ falling factorial 有如下性质.
 
 \begin{theorem}
     以数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(1\), 列~\(m+1\) 的数 \(\dbinom{0}{m}\) 开始,
-    由右上至左下取 \(m+1\)~个数
+    行 \(1\), 列 \(m+1\) 的数 \(\dbinom{0}{m}\) 开始,
+    由右上至左下取 \(m+1\) 个数
     (即所有的适合条件 \(i + j = m\), % tex-fmt: skip
     \(i \geq 0\), 且 \(j \geq 0\) 的
     \(\dbinom{i}{j}\)). % tex-fmt: skip
@@ -2592,7 +2592,7 @@ falling factorial 有如下性质.
         \sum_{0 \leq i \leq m+1} {\dbinom{i + 1}{m - i + 1}}
         \\
         = {} &
-        \sum_{1 \leq i+1 \leq m+1} {\dbinom{i + 1}{m + 2 - (i + 1)}}
+        \sum_{1 \leq i+1 \leq m+2} {\dbinom{i + 1}{m + 2 - (i + 1)}}
         \\
         = {} &
         \sum_{1 \leq j \leq m+2} {\dbinom{j}{m + 2 - j}}
@@ -2724,8 +2724,8 @@ falling factorial 有如下性质.
 \begin{theorem}
     设 \(m\) 是正整数.
     以数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(2\), 列~\(m\) 的数 \(\dbinom{1}{m-1}\) 开始,
-    由右上至左下取 \(m\)~个数
+    行 \(2\), 列 \(m\) 的数 \(\dbinom{1}{m-1}\) 开始,
+    由右上至左下取 \(m\) 个数
     (即所有的适合条件 \(i + j = m\), % tex-fmt: skip
     \(i \geq 1\), 且 \(j \geq 0\) 的
     \(\dbinom{i}{j}\)), % tex-fmt: skip
@@ -2897,7 +2897,7 @@ falling factorial 有如下性质.
 \begin{theorem}
     设 \(x\), \(y\), \(h\) 是数.
     设 \(s\) 是正整数.
-    作 \(s\)~级阵 \(T(x; h; s)\), 使
+    作 \(s\) 级阵 \(T(x; h; s)\), 使
     \begin{align*}
         [T(x; h; s)]_{i,j} =
         \dbinom{i-1}{j-1} \operatorname{fa} {(x, i - j; h)}.
@@ -2982,7 +2982,7 @@ falling factorial 有如下性质.
 
 \begin{theorem}
     设 \(s\) 是正整数.
-    作 \(s\)~级阵 \(P\), \(Q\), 使
+    作 \(s\) 级阵 \(P\), \(Q\), 使
     \begin{align*}
         [P]_{i,j} = \dbinom{i-1}{j-1},
         \quad
@@ -2991,7 +2991,7 @@ falling factorial 有如下性质.
     则 \(PQ = I\), \(QP = I\),
     且 \(\det {(P)} = \det {(Q)} = 1\).
 
-    进一步地, 作 \(s\)~级阵 \(D\), 使
+    进一步地, 作 \(s\) 级阵 \(D\), 使
     \([D]_{i,j} = (-1)^{j-1} [I]_{i,j}\).
     则 \(D D = I\), 且 \(Q = D P D\).
 \end{theorem}
@@ -3016,7 +3016,7 @@ falling factorial 有如下性质.
     且 \(Q P = T((-1) + 1; 0; s) = T(0; 0; s) = I\).
     当然, 也由上个定理, \(P\) 与 \(Q\) 的行列式都是 \(1\).
 
-    最后, 注意, 对任何 \(s\)~级阵 \(A\),
+    最后, 注意, 对任何 \(s\) 级阵 \(A\),
     \begin{align*}
         [A D]_{i,j}
         = {} &
@@ -3071,15 +3071,15 @@ falling factorial 有如下性质.
     \end{align*}
 
     注意, \(D D = (I D) D\).
-    则 \(I D\) 是以 \((-1)^{j-1}\) 乘 \(I\) 的列~\(j\)
+    则 \(I D\) 是以 \((-1)^{j-1}\) 乘 \(I\) 的列 \(j\)
     (\(j = 1\), \(2\), \(\dots\), \(s\), 下同) 后得到的阵.
-    则 \((I D) D\) 是以 \((-1)^{j-1}\) 乘 \(I D\) 的列~\(j\) 后得到的阵,
-    即以 \(((-1)^{j-1})^2 = 1\) 乘 \(I\) 的列~\(j\) 后得到的阵,
+    则 \((I D) D\) 是以 \((-1)^{j-1}\) 乘 \(I D\) 的列 \(j\) 后得到的阵,
+    即以 \(((-1)^{j-1})^2 = 1\) 乘 \(I\) 的列 \(j\) 后得到的阵,
     即 \(I\).
 
     类似地,
-    \(P D\) 是以 \((-1)^{j-1}\) 乘 \(I\) 的列~\(j\) 后得到的阵,
-    且 \(D (P D)\) 是以 \((-1)^{i-1}\) 乘 \(I\) 的行~\(i\)
+    \(P D\) 是以 \((-1)^{j-1}\) 乘 \(P\) 的列 \(j\) 后得到的阵,
+    且 \(D (P D)\) 是以 \((-1)^{i-1}\) 乘 \(P D\) 的行 \(i\)
     (\(i = 1\), \(2\), \(\dots\), \(s\), 下同) 后得到的阵.
     则 \(D P D\) 的 \((i, j)\)-元是 \(P\) 的 \((i, j)\)-元的
     \((-1)^{i-1} (-1)^{j-1} = (-1)^{i-j}\) 倍.
@@ -3088,14 +3088,14 @@ falling factorial 有如下性质.
 
 值得提, \(P\) 可被认为是%
 由数表~\eqref{eq:TriangleOfYangHui} 的前 \(s\) 行与前 \(s\) 列的元%
-按原来的次序作成的 \(s\)~级阵.
+按原来的次序作成的 \(s\) 级阵.
 
 \begin{example}
-    设 \(s\)~级阵 \(P\) 适合,
+    设 \(s\) 级阵 \(P\) 适合,
     \([P]_{i,j} = \dbinom{i-1}{j-1}\).
     我们计算 \(P P^{\mathrm{T}}\).
     (回想, \(P^{\mathrm{T}}\) 是 \(P\) 的转置: % tex-fmt: skip
-    \(P^{\mathrm{T}}\) 也是 \(s\)~级阵,
+    \(P^{\mathrm{T}}\) 也是 \(s\) 级阵,
     且 \([P^{\mathrm{T}}]_{i,j} = [P]_{j,i}\).) % tex-fmt: skip
     注意,
     \begin{align*}
@@ -3121,7 +3121,7 @@ falling factorial 有如下性质.
         = {} &
         \dbinom{i-1+j-1}{j-1}.
     \end{align*}
-    则 \(P P^{\mathrm{T}}\) 的元也是 \(2\)~项式系数.
+    则 \(P P^{\mathrm{T}}\) 的元也是 \(2\) 项式系数.
     通俗地, 比如, 当 \(s = 10\) 时,
     \begin{equation*}
         P P^{\mathrm{T}} =
@@ -3143,9 +3143,9 @@ falling factorial 有如下性质.
 
 \begin{example}
     设 \(t_0\) 是数.
-    作 \(s\)~级阵 \(P(s; t_0)\), 使
+    作 \(s\) 级阵 \(P(s; t_0)\), 使
     \begin{align*}
-        [P(s; t_0)] = \dbinom{i-1+t_0}{j-1};
+        [P(s; t_0)]_{i,j} = \dbinom{i-1+t_0}{j-1};
     \end{align*}
     通俗地, \(P(s; t_0)\) 形如
     \begin{align*}
@@ -3166,11 +3166,11 @@ falling factorial 有如下性质.
         \label{eq:ff-identity-of-Yang-Hui}
     \end{equation}
     所以, 若对 \(P(s; t_0)\),
-    我们加行~\(s-1\) 的 \(-1\)~倍于行~\(s\),
-    加行~\(s-2\) 的 \(-1\)~倍于行~\(s-1\),
+    我们加行 \(s-1\) 的 \(-1\) 倍于行 \(s\),
+    加行 \(s-2\) 的 \(-1\) 倍于行 \(s-1\),
     ……
-    加行~\(1\) 的 \(-1\)~倍于行~\(2\),
-    得 \(s\)~级阵
+    加行 \(1\) 的 \(-1\) 倍于行 \(2\),
+    得 \(s\) 级阵
     \begin{align*}
         M =
         \begin{bmatrix}
@@ -3212,7 +3212,7 @@ falling factorial 有如下性质.
         f_{s-1} (x) & = a_{0,s-1} + a_{1,s-1} x + \dots + a_{s-1,s-1} x^{s-1}.
     \end{align*}
     设 \(x_0\), \(x_1\), \(\dots\), \(x_{s-1}\) 是数.
-    作 \(s\)~级阵 \(W\), 使 \([W]_{i,j} = f_{j-1} (x_{i-1})\).
+    作 \(s\) 级阵 \(W\), 使 \([W]_{i,j} = f_{j-1} (x_{i-1})\).
     求 \(\det {(W)}\).
 
     为方便, 我们记 \(a_{i,j} = 0\), 若 \(i > j\).
@@ -3231,15 +3231,15 @@ falling factorial 有如下性质.
         = {} &
         \sum_{1 \leq \ell \leq s} {x_{i-1}^{\ell-1} a_{\ell-1,j-1}}.
     \end{align*}
-    于是, 若 \(s\)~级阵 \(V\) 适合, \([V]_{i,j} = x_{i-1}^{j-1}\),
-    且 \(s\)~级阵 \(A\) 适合, \([A]_{i,j} = a_{i-1,j-1}\),
+    于是, 若 \(s\) 级阵 \(V\) 适合, \([V]_{i,j} = x_{i-1}^{j-1}\),
+    且 \(s\) 级阵 \(A\) 适合, \([A]_{i,j} = a_{i-1,j-1}\),
     则 \(W = V A\).
     则 \(\det {(W)} = \det {(V)} \det {(A)}\).
     一方面, \(V\) 是 Vandermonde 阵, 且
     \begin{align*}
         \det {(V)} = \prod_{0 \leq u < v \leq s-1} {(x_v - x_u)};
     \end{align*}
-    另一方面, 若 \(i > j\), 则 \([A]_{i,j}= a_{i-1,j-1} = 0\),
+    另一方面, 若 \(i > j\), 则 \([A]_{i,j} = a_{i-1,j-1} = 0\),
     故
     \begin{align*}
         \det {(A)}
@@ -3317,10 +3317,10 @@ falling factorial 有如下性质.
 \end{theorem}
 
 \begin{proof}[证~1]
-    作 \((n + 1) \times 1\)~阵
+    作 \((n + 1) \times 1\) 阵
     \(U = [u_0, u_1, \dots, u_n]^{\mathrm{T}}\),
     \(V = [v_0, v_1, \dots, v_n]^{\mathrm{T}}\).
-    则这 \(n + 1\)~个方程相当于 \(P(n+1; t_0)\, U = V\).
+    则这 \(n + 1\) 个方程相当于 \(P(n+1; t_0)\, U = V\).
     由 Cramer 公式, 与上个例,
     \begin{align*}
         u_\ell
@@ -3331,11 +3331,11 @@ falling factorial 有如下性质.
         \ell = 0, 1, \dots, n,
     \end{align*}
     其中, \((P(n+1; t_0)) \{\ell+1, V\}\)
-    是以 \(V\) 代 \(P(n+1; t_0)\) 的列~\(\ell+1\) 后得到的阵.
+    是以 \(V\) 代 \(P(n+1; t_0)\) 的列 \(\ell+1\) 后得到的阵.
 
     (1)
     若 \(v_0\), \(v_1\), \(\dots\), \(v_n\) 都是 \(0\),
-    则 \((P(n+1; t_0)) \{\ell+1, V\}\) 的列~\(\ell+1\) 是 \(0\).
+    则 \((P(n+1; t_0)) \{\ell+1, V\}\) 的列 \(\ell+1\) 是 \(0\).
     则 \((P(n+1; t_0)) \{\ell+1, V\}\) 的行列式是 \(0\).
     则 \(u_\ell = 0\),
     \(\ell = 0\), \(1\), \(\dots\), \(n\).
@@ -3367,10 +3367,10 @@ falling factorial 有如下性质.
 
     设 \(A(n-1)\) 是对的.
     我们由此证明, \(A(n)\) 是对的.
-    我们加第~\(n\) 个等式的 \(-1\)~倍到第~\(n+1\)~个等式,
-    加第~\(n-1\) 个等式的 \(-1\)~倍到第~\(n\)~个等式,
+    我们加第 \(n\) 个等式的 \(-1\) 倍到第 \(n+1\) 个等式,
+    加第 \(n-1\) 个等式的 \(-1\) 倍到第 \(n\) 个等式,
     ……
-    加第~\(2\) 个等式的 \(-1\)~倍到第~\(1\)~个等式,
+    加第 \(1\) 个等式的 \(-1\) 倍到第 \(2\) 个等式,
     并注意式~\eqref{eq:ff-identity-of-Yang-Hui},
     得
     \begin{equation}
@@ -3384,7 +3384,7 @@ falling factorial 有如下性质.
     \end{equation}
     注意, 若 \(v_0\), \(v_1\), \(\dots\), \(v_n\) 都是 \(0\),
     则 \(v_n - v_{n-1}\), \(\dots\), \(v_1 - v_0\) 都是 \(0\).
-    对式~\eqref{eq:ff-equivalent-system} 的后 \(n\)~个等式,
+    对式~\eqref{eq:ff-equivalent-system} 的后 \(n\) 个等式,
     由假定, \(u_1\), \(\dots\), \(u_n\) 都是 \(0\).
     则
     \begin{align*}
@@ -3411,15 +3411,15 @@ falling factorial 有如下性质.
 
     设 \(B(n-1)\) 是对的.
     我们由此证明, \(B(n)\) 是对的.
-    我们加第~\(n\) 个等式的 \(-1\)~倍到第~\(n+1\)~个等式,
-    加第~\(n-1\) 个等式的 \(-1\)~倍到第~\(n\)~个等式,
+    我们加第 \(n\) 个等式的 \(-1\) 倍到第 \(n+1\) 个等式,
+    加第 \(n-1\) 个等式的 \(-1\) 倍到第 \(n\) 个等式,
     ……
-    加第~\(2\) 个等式的 \(-1\)~倍到第~\(1\)~个等式,
+    加第 \(1\) 个等式的 \(-1\) 倍到第 \(2\) 个等式,
     并注意式~\eqref{eq:ff-identity-of-Yang-Hui},
     得式~\eqref{eq:ff-equivalent-system}.
     注意, 若 \(t_0\), \(v_0\), \(v_1\), \(\dots\), \(v_n\) 都是整数,
     则 \(t_0\), \(v_n - v_{n-1}\), \(\dots\), \(v_1 - v_0\) 都是整数.
-    对式~\eqref{eq:ff-equivalent-system} 的后 \(n\)~个等式,
+    对式~\eqref{eq:ff-equivalent-system} 的后 \(n\) 个等式,
     由假定, \(u_1\), \(\dots\), \(u_n\) 都是整数.
     则
     \begin{align*}
@@ -3432,7 +3432,7 @@ falling factorial 有如下性质.
 \end{proof}
 
 回想, 对任何整数 \(m\), \(n\),
-\(2\)~项式系数 \(\dbinom{m}{n}\) 是整数.
+\(2\) 项式系数 \(\dbinom{m}{n}\) 是整数.
 于是, 对任何整数
 \(x_0\), \(b_0\), \(b_1\), \(\dots\), \(b_n\),
 对整式
@@ -3445,7 +3445,7 @@ falling factorial 有如下性质.
 若对任何整数 \(m\), \(f(m)\) 是整数,
 \(f(x)\) 会是何样的整式?
 
-为此, 我们先以 \(2\)~项式系数表示整式.
+为此, 我们先以 \(2\) 项式系数表示整式.
 
 \begin{theorem}
     设 \(x_0\) 是数.
@@ -3472,7 +3472,7 @@ falling factorial 有如下性质.
     \begin{align*}
         &
         b_0 \dbinom{t_0+i}{0} + b_1 \dbinom{t_0+i}{1}
-        + \dots + b_n \dbinom{t_0+i}{n},
+        + \dots + b_n \dbinom{t_0+i}{n}
         \\
         = {} &
         c_0 \dbinom{t_0+i}{0} + c_1 \dbinom{t_0+i}{1}
@@ -3506,7 +3506,7 @@ falling factorial 有如下性质.
     \begin{align*}
         f(x) = a_0 + a_1 x + \dots + a_n x^n.
     \end{align*}
-    注意, 整式 \(\dbinom{x - x_0}{n}\) 是 \(n\)~次整式,
+    注意, 整式 \(\dbinom{x - x_0}{n}\) 是 \(n\) 次整式,
     且它的 \(x^n\) 项的系数是 \(1/n!\).
     于是, \(f(x) - a_n n! \dbinom{x - x_0}{n}\)
     是次不高于 \(n-1\) 的整式.
@@ -3565,7 +3565,7 @@ falling factorial 有如下性质.
     \end{align*}
     那么, 我们取 \(x\) 为 \(x_0 + t_0 + i\),
     \(i = 0\), \(1\), \(\dots\), \(n\),
-    即得 (2) 的条件的 \(n + 1\)~个等式;
+    即得 (2) 的条件的 \(n + 1\) 个等式;
     由此, 每个 \(b_i - c_i = 0\),
     即 \(b_i = c_i\).
 \end{proof}
@@ -3604,7 +3604,7 @@ falling factorial 有如下性质.
     那么, 对任何整数 \(m\),
     与任何不超过 \(n\) 的非负整数 \(i\),
     整数 \(b_i\)
-    与 \(2\)~项式系数 \(\dbinom{(x_0 + m) - x_0}{i}\)
+    与 \(2\) 项式系数 \(\dbinom{(x_0 + m) - x_0}{i}\)
     的积 \(b_i \dbinom{(x_0 + m) - x_0}{i}\) 是整数.
     则它们的和, \(f(x_0 + m)\), 也是整数.
     特别地, 若 \(x_0\) 是整数, 且 \(\ell\) 是整数,
@@ -3612,7 +3612,7 @@ falling factorial 有如下性质.
     则 \(f(\ell) = f(x_0 + (\ell - x_0))\) 是整数.
 \end{proof}
 
-以 \(2\)~项式系数表示整式是有用的.
+以 \(2\) 项式系数表示整式是有用的.
 
 \begin{theorem}
     设 \(x_0\) 是数.
@@ -3693,14 +3693,14 @@ falling factorial 有如下性质.
     \end{equation*}
 \end{proof}
 
-如何以 \(2\)~项式系数表示整式?
+如何以 \(2\) 项式系数表示整式?
 设对整式 \(f(x) = a_0 + a_1 x + \dots + a_n x^n\),
 我们想找数 \(b_0\), \(b_1\), \(\dots\), \(b_n\),
 使对任何数 \(x\),
 \begin{align*}
     f(x) = b_0 \dbinom{x}{0} + b_1 \dbinom{x}{1} + \dots + b_n \dbinom{x}{n}.
 \end{align*}
-回想, 当证明 \(2\)~项式系数可以表示整式时,
+回想, 当证明 \(2\) 项式系数可以表示整式时,
 我们考虑了 \(f(x) - a_n n! \dbinom{x}{n}\)
 以消去 \(x^n\) 项,
 然后类似地消去 \(x^{n-1}\), \(\dots\), \(x\), \(1\) 项.
@@ -3717,7 +3717,7 @@ falling factorial 有如下性质.
 
     (2)
     设 \(k\) 是非负整数.
-    定义 \(f(x)\) 的 \emph{\(k\)~级差分}
+    定义 \(f(x)\) 的 \emph{\(k\) 级差分}
     \begin{align*}
         \increment^k f (x) =
         \begin{cases}
@@ -3725,17 +3725,17 @@ falling factorial 有如下性质.
             \increment (\increment^{k-1} f (x)), & k \geq 1.
         \end{cases}
     \end{align*}
-    通俗地, \(f(x)\) 的 \(0\)~级差分是 \(f(x)\),
-    且 \(f(x)\) 的 \(k\)~级差分是 \(f(x)\) 的 \(k-1\)~级差分的差分.
+    通俗地, \(f(x)\) 的 \(0\) 级差分是 \(f(x)\),
+    且 \(f(x)\) 的 \(k\) 级差分是 \(f(x)\) 的 \(k-1\) 级差分的差分.
 \end{definition}
 
-注意, \(f(x)\) 的 \(1\)~级差分是 \(f(x)\) 的差分.
+注意, \(f(x)\) 的 \(1\) 级差分是 \(f(x)\) 的差分.
 
 \begin{example}
     设 \(f(x) = x^3\).
-    则 \(f(x)\) 的 \(0\)~级差分
+    则 \(f(x)\) 的 \(0\) 级差分
     \(\increment^0 f (x) = f(x) = x^3\).
-    \(f(x)\) 的 (\(1\)~级) 差分
+    \(f(x)\) 的 (\(1\) 级) 差分
     \begin{align*}
         \increment f (x)
         = {} &
@@ -3750,7 +3750,7 @@ falling factorial 有如下性质.
         = {} &
         3x^2 + 3x + 1.
     \end{align*}
-    \(f(x)\) 的 \(2\)~级差分
+    \(f(x)\) 的 \(2\) 级差分
     \begin{align*}
         \increment^2 f (x)
         = {} &
@@ -3768,7 +3768,7 @@ falling factorial 有如下性质.
         = {} &
         6x + 6.
     \end{align*}
-    \(f(x)\) 的 \(3\)~级差分
+    \(f(x)\) 的 \(3\) 级差分
     \begin{align*}
         \increment^3 f (x)
         = {} &
@@ -3780,7 +3780,7 @@ falling factorial 有如下性质.
         = {} &
         6.
     \end{align*}
-    \(f(x)\) 的 \(4\)~级差分
+    \(f(x)\) 的 \(4\) 级差分
     \begin{align*}
         \increment^4 f (x)
         = {} &
@@ -3794,11 +3794,11 @@ falling factorial 有如下性质.
     \end{align*}
     进一步地, 不难看出 (可用数学归纳法),
     对任何大于 \(4\) 的整数 \(k\),
-    \(f(x)\) 的 \(k\)~级差分 \(\increment^k f (x) = 0\).
+    \(f(x)\) 的 \(k\) 级差分 \(\increment^k f (x) = 0\).
 \end{example}
 
 \begin{example}
-    我们考虑 \(2\)~项式系数的差分:
+    我们考虑 \(2\) 项式系数的差分:
     \begin{align*}
         \increment \dbinom{x}{n}
         = \dbinom{x+1}{n} - \dbinom{x}{n}
@@ -3943,7 +3943,7 @@ falling factorial 有如下性质.
     由数学归纳法, 待证的命题成立.
 \end{proof}
 
-现在, 我们用差分, 以 \(2\)~项式系数表示整式.
+现在, 我们用差分, 以 \(2\) 项式系数表示整式.
 设对任何数 \(x\),
 \begin{align*}
     f(x) = b_0 \dbinom{x}{0} + b_1 \dbinom{x}{1} + \dots + b_n \dbinom{x}{n}.
@@ -3960,7 +3960,7 @@ falling factorial 有如下性质.
 \end{align*}
 代 \(x\) 以 \(0\), 我们得 \(\increment^2 f (0) = b_2\).
 ……
-再求 \(\increment f^{n-1} (x)\) 的差分, 我们得
+再求 \(\increment^{n-1} f (x)\) 的差分, 我们得
 \begin{align*}
     \increment^n f (x) = b_n \dbinom{x}{0}.
 \end{align*}
@@ -4018,7 +4018,7 @@ falling factorial 有如下性质.
 与它 \(\increment^{n-1} f(0)\) 的差
 \(\increment^{n-1} f(1) - \increment^{n-1} f(0)
 = \increment^{n} f(0)\),
-得差分表
+得差分表:
 \begin{align*}
     \begin{matrix}
         f(0)                  & f(1)                  & f(2)                  & \cdots  & f(n-2)              & f(n-1)            & f(n) \\
@@ -4041,8 +4041,8 @@ falling factorial 有如下性质.
     \end{align*}
 
     记 \(f(x) = (a - x) (b - x)\).
-    这是 \(2\)~次整式.
-    我们以 \(2\)~项式系数表示 \(f(x)\).
+    这是 \(2\) 次整式.
+    我们以 \(2\) 项式系数表示 \(f(x)\).
     我们写出差分表:
     \begin{align*}
         \begin{matrix}
@@ -4077,10 +4077,10 @@ falling factorial 有如下性质.
     \end{align*}
 \end{example}
 
-我们用 \(2\)~项式系数讨论了整式的一些性质.
-反过来, 我们也能用整式讨论 \(2\)~项式系数.
+我们用 \(2\) 项式系数讨论了整式的一些性质.
+反过来, 我们也能用整式讨论 \(2\) 项式系数.
 
-回想, 对 \(2\)~个整式
+回想, 对 \(2\) 个整式
 \begin{align*}
     f(x) & = a_0 + a_1 x + \dots + a_n x^n, \\
     g(x) & = b_0 + b_1 x + \dots + b_m x^m,
@@ -4114,7 +4114,7 @@ falling factorial 有如下性质.
         & \dots, \\
         1 a_0 + x_n a_1 + \dots + x_n^n a_n & = 0.
     \end{align*}
-    作 \(n + 1\)~级阵 \(V\), 使 \([V]_{i,j} = x_{i-1}^{j-1}\);
+    作 \(n + 1\) 级阵 \(V\), 使 \([V]_{i,j} = x_{i-1}^{j-1}\);
     作 \((n + 1) \times 1\) 阵 \(A\), 使 \([A]_{i,1} = a_{i-1}\).
     则 \(V A = 0\).
     注意, \(V\) 是 Vandermonde 阵, 且
@@ -4166,14 +4166,14 @@ falling factorial 有如下性质.
     且若 \(i > m\), 则 \(a_i = b_i = 0\).
 \end{proof}
 
-所以, 对 \(2\)~个整式 \(f(x)\), \(g(x)\),
+所以, 对 \(2\) 个整式 \(f(x)\), \(g(x)\),
 若对任何非负整数 \(n\),
-存在 \(n+1\)~个互不相同的数
+存在 \(n+1\) 个互不相同的数
 \(x_0\), \(x_1\), \(\dots\), \(x_n\),
 使 \(f(x_i) = g(x_i)\), \(i = 0\), \(1\), \(\dots\), \(n\)
 (也就是, \(f(x)\) 与 \(g(x)\) 在任何多个互不相同的数的取值相等),
 则对任何非负整数 \(k\),
-\(f(x)\) 与 \(g(x)\) 的 \(x^k\)~项的系数相等.
+\(f(x)\) 与 \(g(x)\) 的 \(x^k\) 项的系数相等.
 由此, 对任何数 \(x\), \(f(x) = g(x)\).
 
 我们用这个想法, 证明下面的等式, 并结束本节.
@@ -4223,7 +4223,7 @@ falling factorial 有如下性质.
 
     我们先证明, 对任何非负整数 \(n\), \(f(n) = g(n)\).
 
-    由 \(2\)~项式展开,
+    由 \(2\) 项式展开,
     \begin{align*}
         (1 + x)^n
         = \sum_{0 \leq j \leq n} {\dbinom{n}{j} 1^{n-j} x^j}
@@ -4233,14 +4233,14 @@ falling factorial 有如下性质.
     \begin{align*}
         (1 - x)^n
         = (1 + (-x))^n
-        = \sum_{0 \leq j \leq n} {\dbinom{n}{i} 1^{n-j} (-x)^j}
+        = \sum_{0 \leq j \leq n} {\dbinom{n}{j} 1^{n-j} (-x)^j}
         = \sum_{0 \leq j \leq n} {(-1)^j \dbinom{n}{j} x^j}.
     \end{align*}
     则
     \begin{align*}
         (1 - x)^n (1 + x)^n
         = \left(\sum_{0 \leq j \leq n} {(-1)^j \dbinom{n}{j} x^j}\right)
-        \left(\sum_{0 \leq j \leq n} {\dbinom{n}{i} x^j}\right)
+        \left(\sum_{0 \leq j \leq n} {\dbinom{n}{j} x^j}\right)
         = \sum_{0 \leq k \leq 2n} {c_k x^k},
     \end{align*}
     其中, 由分配律,
@@ -4252,7 +4252,7 @@ falling factorial 有如下性质.
         (1 - x)^n (1 + x)^n = ((1 - x) (1 + x))^n
         = (1 - x^2)^n = (1 + (-x^2))^n.
     \end{align*}
-    由 \(2\)~项式展开,
+    由 \(2\) 项式展开,
     \begin{align*}
         (1 + (-x^2))^n
         = \sum_{0 \leq \ell \leq n} {\dbinom{n}{\ell} 1^{n-\ell} (-x^2)^\ell}
@@ -4285,7 +4285,7 @@ falling factorial 有如下性质.
     则对任何非负整数 \(n\), \(f(n) = g(n)\).
     (注意, 到此, 我们已能取 \(n\) 为 \(m\), % tex-fmt: skip
     得数表~\eqref{eq:TriangleOfYangHui} 的%
-    行~\(m+1\) 的所有的非零的数的平方的 ``交错和''.) % tex-fmt: skip
+    行 \(m+1\) 的所有的非零的数的平方的 ``交错和''.) % tex-fmt: skip
 
     然后, 我们证明, 对任何数 \(x\), \(f(x) = g(x)\).
     注意, \(f(x)\) 与 \(g(x)\) 已在任何多个互不相同的数
@@ -4295,7 +4295,7 @@ falling factorial 有如下性质.
     则对任何数 \(x\), \(f(x) = g(x)\).
 \end{proof}
 
-\(2\)~项式系数还有多的性质, 其我们还未提.
+\(2\) 项式系数还有多的性质, 其我们还未提.
 若您想知道更多的性质,
 您可以见一些组合学教材,
 或者找相关的文献.
@@ -4456,11 +4456,11 @@ and binomial coefficients.
     \end{equation}
     且式~\eqref{eq:ff06-bak} 相当于
     \begin{align*}
-        (-1)^\ell x_i = (-1)^\ell \sum_{0 \leq j \leq \ell} {(-1)^j \dbinom{\ell}{j} b_j},
+        (-1)^\ell x_\ell = (-1)^\ell \sum_{0 \leq j \leq \ell} {(-1)^j \dbinom{\ell}{j} b_j},
     \end{align*}
     即
     \begin{equation}
-        x_i = \sum_{0 \leq j \leq \ell} {(-1)^j \dbinom{\ell}{j} b_j}.
+        x_\ell = \sum_{0 \leq j \leq \ell} {(-1)^j \dbinom{\ell}{j} b_j}.
         \label{eq:ff08-bak}
     \end{equation}
 
@@ -4488,11 +4488,11 @@ and binomial coefficients.
 \end{proof}
 
 设 \(a_0\), \(a_1\), \(\dots\), \(a_m\) 是数.
-作 \((m + 1) \times 1\)~阵 \(A\),
+作 \((m + 1) \times 1\) 阵 \(A\),
 其中, \([A]_{i,1} = a_{i-1}\).
-(注意, 当我们讨论阵时, 首行是行~\(1\), 且首列是列~\(1\);
+(注意, 当我们讨论阵时, 首行是行 \(1\), 且首列是列 \(1\);
 也就是, 我们仍从 \(1\) 开始.)
-作 \(m + 1\)~级阵 \(R\), \(T\),
+作 \(m + 1\) 级阵 \(R\), \(T\),
 其中, \([R]_{i,j} = (-1)^{(i-1)+(j-1)} \dbinom{i-1}{j-1}\),
 且 \([T]_{i,j} = \dbinom{i-1}{j-1}\).
 对任何不超过 \(m\) 的非负整数 \(k\),
@@ -4503,7 +4503,7 @@ and binomial coefficients.
 \begin{align*}
     b_k = \sum_{0 \leq i \leq m} {\dbinom{k}{i} a_i}.
 \end{align*}
-作 \((m + 1) \times 1\)~阵 \(B\),
+作 \((m + 1) \times 1\) 阵 \(B\),
 其中, \([B]_{i,1} = b_{i-1}\).
 则 \(B = T A\).
 由上个定理, 对任何不超过 \(m\) 的非负整数 \(\ell\),
@@ -4515,9 +4515,9 @@ and binomial coefficients.
 则 \(A = R B\).
 则 \(I A = A = R (T A) = (R T) A\).
 则 \((I - R T) A = 0\),
-对任何 \((m + 1) \times 1\)~阵 \(A\).
+对任何 \((m + 1) \times 1\) 阵 \(A\).
 我们取 \(A\) 为
-\(m + 1\)~级单位阵 \(I\) 的列~\(j\), \(e_j\),
+\(m + 1\) 级单位阵 \(I\) 的列 \(j\), \(e_j\),
 \(j = 1\), \(2\), \(\dots\), \(m + 1\).
 则 \((I - R T) e_j = 0\).
 则
@@ -4552,8 +4552,8 @@ and binomial coefficients.
 完全类似地, 我们可证明, \(I = T R\).
 
 完全类似地,
-若我们作 \(m + 1\)~级阵 \(S\),
-其中, \([R]_{i,j} = (-1)^{j-1} \dbinom{i-1}{j-1}\),
+若我们作 \(m + 1\) 级阵 \(S\),
+其中, \([S]_{i,j} = (-1)^{j-1} \dbinom{i-1}{j-1}\),
 则对任何 \((m + 1) \times 1\) 阵 \(A\),
 \(A = (S S) A\).
 则对任何 \((m + 1) \times 1\) 阵 \(B\),
@@ -4564,7 +4564,7 @@ and binomial coefficients.
 
 \begin{theorem}
     设 \(k\) 是正整数.
-    作 \(k\)~级阵 \(R_k\), \(S_k\), \(T_k\),
+    作 \(k\) 级阵 \(R_k\), \(S_k\), \(T_k\),
     其中,
     \begin{align*}
         [R_k]_{i,j} & = (-1)^{(i-1)+(j-1)} \dbinom{i-1}{j-1},
@@ -4573,13 +4573,13 @@ and binomial coefficients.
         \\
         [T_k]_{i,j} & = \dbinom{i-1}{j-1}.
     \end{align*}
-    则 \(R_k T_k = T_k R_k = I_k\) (\(k\)~级单位阵),
+    则 \(R_k T_k = T_k R_k = I_k\) (\(k\) 级单位阵),
     且 \(S_k S_k = I_k\).
 \end{theorem}
 
 值得提, \(T_k\) 可被认为是%
 由数表~\eqref{eq:TriangleOfYangHui} 的前 \(k\) 行与前 \(k\) 列的元%
-按原来的次序作成的 \(k\)~级阵.
+按原来的次序作成的 \(k\) 级阵.
 
 最后, 不重要地, 因为对 \(i < j\),
 \([R_k]_{i,j}\), \([S_k]_{i,j}\), \([T_k]_{i,j}\) 都是 \(0\),

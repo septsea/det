@@ -15,17 +15,17 @@
 跟阵的转置、加、减、数乘比.
 不过, 它们有不平凡的关系.
 
-设 \(A\) 是一个 \(m \times n\)~阵,
-且 \(B\) 是一个 \(n \times m\)~阵.
+设 \(A\) 是一个 \(m \times n\) 阵,
+且 \(B\) 是一个 \(n \times m\) 阵.
 根据阵的积的定义,
-\(BA\) 是一个 \(n\)~级阵,
+\(BA\) 是一个 \(n\) 级阵,
 故它有行列式.
 
-% restatable that one has manually to repeat
+% restatable that one has to repeat manually
 % in at least one other file:
 % postrakonto - ecoj kaj permutajxoj kaj BC.tex
 \begin{restatable}[Binet--Cauchy 公式]{theorem}{TheoremBC}
-    设 \(A\), \(B\) 分别是 \(m \times n\), \(n \times m\)~阵.
+    设 \(A\), \(B\) 分别是 \(m \times n\), \(n \times m\) 阵.
 
     (1)
     若 \(n > m\), 则 \(\det {(BA)} = 0\).
@@ -66,7 +66,7 @@
     \end{align*}
 \end{restatable}
 
-我用 \(2\)~个例助您理解, 此定理在说何.
+我用 \(2\) 个例助您理解, 此定理在说何.
 
 \begin{example}
     设
@@ -125,7 +125,7 @@
     因为 \(A\), \(B\) 的尺寸分别是 \(2 \times 3\), \(3 \times 2\),
     而 \(3 > 2\),
     根据 (1), \(\det {(BA)} = 0\)
-    (注意, \(BA\) 是 \(3\)~级阵).
+    (注意, \(BA\) 是 \(3\) 级阵).
 
     因为 \(2 \leq 3\), 故, 根据 (2),
     \begin{align*}
@@ -145,7 +145,7 @@
     这里, 注意, 适合条件
     ``\(1 \leq j_1 < j_2 \leq 3\)''
     的 \((j_1, j_2)\)
-    恰有 \(3\)~个:
+    恰有 \(3\) 个:
     \((1, 2)\), \((1, 3)\), \((2, 3)\).
     不难写出
     \begin{align*}
@@ -234,8 +234,8 @@
 \end{example}
 
 为简单地论证公式,
-我们要 \(3\)~个新事实;
-为证明这 \(3\)~个新事实的前 \(2\)~个,
+我们要 \(3\) 个新事实;
+为证明这 \(3\) 个新事实的前 \(2\) 个,
 我们要一些老的公式.
 
 % subfile fix: repeat restatable
@@ -243,7 +243,7 @@
 % determinanto - determinantoj.tex
 \ifSubfilesClassLoaded{%
     \begin{restatable}{theorem}{TheoremFullExpansion}
-        设 \(A\) 是 \(n\)~级阵 (\(n \geq 1\)).
+        设 \(A\) 是 \(n\) 级阵 (\(n \geq 1\)).
         设 \(j_1\), \(j_2\), \(\dots\), \(j_n\) 是%
         不超过 \(n\) 的正整数,
         且互不相同.
@@ -282,7 +282,7 @@
 % determinanto - determinantoj.tex
 \ifSubfilesClassLoaded{%
     \begin{restatable}{theorem}{TheoremColumnSwapAndSign}
-        设 \(n\)~级阵 \(A\) 的列~\(1\), \(2\), \(\dots\), \(n\)
+        设 \(n\) 级阵 \(A\) 的列 \(1\), \(2\), \(\dots\), \(n\)
         分别为 \(a_1\), \(a_2\), \(\dots\), \(a_n\).
         设 \(\ell_1\), \(\ell_2\), \(\dots\), \(\ell_n\) 是%
         不超过 \(n\) 的正整数,
@@ -295,15 +295,15 @@
     \end{restatable}
 }{\TheoremColumnSwapAndSign*}
 
-现在, 我要开始展现 \(3\)~个新事实了.
+现在, 我要开始展现 \(3\) 个新事实了.
 
 \begin{theorem}
-    设 \(C\) 为 \(n \times m\)~阵,
+    设 \(C\) 为 \(n \times m\) 阵,
     且 \(m \geq n\).
-    设 \(C\)~的列~\(1\), \(2\), \(\dots\), \(m\)
+    设 \(C\) 的列 \(1\), \(2\), \(\dots\), \(m\)
     分别为 \(c_1\), \(c_2\), \(\dots\), \(c_m\).
     设 \(k_1\), \(k_2\), \(\dots\), \(k_n\) 是%
-    不超过 \(m\)~的正整数,
+    不超过 \(m\) 的正整数,
     且互不相同.
     设 \(j_1\), \(j_2\), \(\dots\), \(j_n\) 是
     \(k_1\), \(k_2\), \(\dots\), \(k_n\) 的自然排列.
@@ -338,8 +338,8 @@
     \(\operatorname{sgn} {(k_v - k_t)}
     = \operatorname{sgn} {(f(k_v) - f(k_t))}\).
 
-    作阵~\(G = [c_{j_1}, c_{j_2}, \dots, c_{j_n}]\).
-    设 \(G\) 的列~\(1\), \(2\), \(\dots\), \(n\)
+    作阵 \(G = [c_{j_1}, c_{j_2}, \dots, c_{j_n}]\).
+    设 \(G\) 的列 \(1\), \(2\), \(\dots\), \(n\)
     分别是
     \(g_1\), \(g_2\), \(\dots\), \(g_n\).
     则
@@ -365,7 +365,7 @@
 \end{proof}
 
 \begin{theorem}
-    设 \(D\) 为 \(m \times n\)~阵,
+    设 \(D\) 为 \(m \times n\) 阵,
     且 \(m \geq n\).
     设 \(i_1\), \(i_2\), \(\dots\), \(i_n\) 是%
     不超过 \(m\) 的正整数,
@@ -476,14 +476,14 @@
     由 \(f\) 的性质可知, 前一个等式成立.
     后一个等式也不难.
     注意,
-    要从 \(m\)~个不同的数里有前后次序地选
-    \(n\)~个不同的数
+    要从 \(m\) 个不同的数里有前后次序地选
+    \(n\) 个不同的数
     \(k_1\), \(k_2\), \(\dots\), \(k_n\),
     我们可以%
-    先从小到大地从这 \(m\)~个数里选 \(n\)~个%
+    先从小到大地从这 \(m\) 个数里选 \(n\) 个%
     不同的数
     \(j_1\), \(j_2\), \(\dots\), \(j_n\),
-    且再有前后次序地作这 \(n\)~个数的排列
+    且再有前后次序地作这 \(n\) 个数的排列
     \(k_1\), \(k_2\), \(\dots\), \(k_n\).
     所以, 后一个等式也成立.
 \end{proof}
@@ -491,10 +491,10 @@
 现在, 我们证明 Binet--Cauchy 公式.
 
 \begin{proof}
-    设 \(B\) 的列~\(1\), \(2\), \(\dots\), \(m\)
+    设 \(B\) 的列 \(1\), \(2\), \(\dots\), \(m\)
     分别是
     \(b_1\), \(b_2\), \(\dots\), \(b_m\).
-    设 \(A\) 的列~\(1\), \(2\), \(\dots\), \(n\)
+    设 \(A\) 的列 \(1\), \(2\), \(\dots\), \(n\)
     分别是
     \(a_1\), \(a_2\), \(\dots\), \(a_n\).
     那么
@@ -554,16 +554,16 @@
     \(
         f(k_1, k_2, \dots, k_n)
         = [A]_{k_1,1} [A]_{k_2,2} \dots [A]_{k_n,n}
-        \det {[b_{k_1}, b_{k_2}, \dots, b_{k_n}]}.
-    \)
+        \det {[b_{k_1}, b_{k_2}, \dots, b_{k_n}]}
+    \).
     根据行列式的交错性,
-    当 \(k_1\), \(k_2\), \(\dots\), \(k_n\) 中有 \(2\)~个数相同时,
+    当 \(k_1\), \(k_2\), \(\dots\), \(k_n\) 中有 \(2\) 个数相同时,
     \(f(k_1, k_2, \dots, k_n) = 0\).
 
     (1)
     若 \(n > m\),
     则在 \(k_1\), \(k_2\), \(\dots\), \(k_n\),
-    总有 \(2\)~个数相同.
+    总有 \(2\) 个数相同.
     % (抽屉原理; pigeonhole-principle)
     所以, 每项都是 \(0\).
     故 \(\det {(BA)} = 0\).

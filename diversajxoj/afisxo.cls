@@ -184,8 +184,8 @@
 
             \caption*{%
                 \centering%
-                Memorhelpilo de la determinanto de \(3 \times 3\)-matrico\\
-                A mnemonic device of the determinant of a \(3 \times 3\) matrix\\
+                Memorhelpilo por la determinanto de \(3 \times 3\)-matrico\\
+                A mnemonic device for the determinant of a \(3 \times 3\) matrix\\
                 \(3 \times 3\) 阵的行列式的记忆方法}
         \end{minipage}
         \hfill
@@ -240,8 +240,8 @@
 
         \caption*{%
             \centering%
-            Memorhelpilo de la determinanto de \(3 \times 3\)-matrico\\
-            A mnemonic device of the determinant of a \(3 \times 3\) matrix\\
+            Memorhelpilo por la determinanto de \(3 \times 3\)-matrico\\
+            A mnemonic device for the determinant of a \(3 \times 3\) matrix\\
             \(3 \times 3\) 阵的行列式的记忆方法}
     \end{figure*}
 
@@ -284,6 +284,6 @@
 
 This document-class is used for creating posters for "An introduction to determinants".
 
-Usages can be seen in files with names beginning with "afisxo de".
+Usage can be seen in files whose filenames begin with "afisxo de".
 
-In order to build the posters, the heart (`koro.tex`) and the two quick-respond codes (`rapidresponda kodo por GitHub.tex` and `rapidresponda kodo por Gitee.tex`) have to be built first.
+In order to build the posters, the heart (`koro.tex`) and the two quick-response codes (`rapidresponda kodo por GitHub.tex` and `rapidresponda kodo por Gitee.tex`) have to be built first.
