@@ -464,8 +464,8 @@
     \end{align*}
     不难发现, 若 \(k \neq j\), 则
     \(
-        [A]_{i,k} = [B]_{i,k} = [C]_{i,k},
-    \)
+        [A]_{i,k} = [B]_{i,k} = [C]_{i,k}
+    \),
     故
     \(
         A(i|j) = B(i|j) = C(i|j)
@@ -2064,7 +2064,8 @@
     我们可变 \(A\) 为一个 \(m \times n\) 阵 \(C\),
     使当 \(1 < j\) 时, \([C]_{1,j} = 0\).
 
-    若 \(m = 1\), 则我们取 \(B\) 为 \(C\).
+    若 \(m = 1\), 则我们取 \(B\) 为 \(C\):
+    当 \(i < j\) 时, \([C]_{i,j} = 0\).
 
     下设 \(m \geq 2\).
     考虑 \(C\) 的右下角的 \((m-1) \times (n-1)\) 子阵
@@ -2124,7 +2125,7 @@
             \vdots      & \vdots      & \ddots & \vdots        & \vdots    \\
             [A]_{n-1,1} & [A]_{n-1,2} & \cdots & [A]_{n-1,n-1} & 0         \\
             [A]_{n,1}   & [A]_{n,2}   & \cdots & [A]_{n,n-1}   & [A]_{n,n} \\
-        \end{bmatrix}
+        \end{bmatrix}.
     \end{align*}
     那么, 由多齐性,
     \begin{align*}
@@ -2334,7 +2335,7 @@
             \vdots      & \vdots      & \ddots & \vdots        & \vdots    \\
             [A]_{n-1,1} & [A]_{n-1,2} & \cdots & [A]_{n-1,n-1} & 0         \\
             [A]_{n,1}   & [A]_{n,2}   & \cdots & [A]_{n,n-1}   & [A]_{n,n} \\
-        \end{bmatrix}
+        \end{bmatrix}.
     \end{align*}
     那么, 由多齐性的变体,
     \begin{align*}
