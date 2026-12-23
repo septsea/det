@@ -1025,7 +1025,7 @@
 %     \sum_{j = 1}^{m} {
 %     (-1)^{1+j} [A]_{1,j}
 %     \sum_{\substack{1 \leq \ell \leq m \\ \ell \neq j}} {
-%     (-1)^{(i - 1) + (\ell - \rho(\ell, j))}
+%     (-1)^{(i - 1) + (\ell - \rho (\ell, j))}
 %         [A]_{i,\ell} \det {(A({1,i}|{j,\ell}))}
 %     }
 %     }
@@ -1034,7 +1034,7 @@
 %     = {} &
 %     \sum_{j = 1}^{m} {
 %     \sum_{\substack{1 \leq \ell \leq m \\ \ell \neq j}} {
-%     (-1)^{(i - 1) + (\ell - \rho(\ell, j))}
+%     (-1)^{(i - 1) + (\ell - \rho (\ell, j))}
 %     (-1)^{1+j}
 %         [A]_{1,j} [A]_{i,\ell} \det {(A({1,i}|{j,\ell}))}
 %     }
@@ -1044,7 +1044,7 @@
 %     = {} &
 %     \sum_{\ell = 1}^{m} {
 %     \sum_{\substack{1 \leq j \leq m \\ j \neq \ell}} {
-%     (-1)^{(i - 1) + (\ell - \rho(\ell, j))}
+%     (-1)^{(i - 1) + (\ell - \rho (\ell, j))}
 %     (-1)^{1+j}
 %         [A]_{1,j} [A]_{i,\ell} \det {(A({1,i}|{j,\ell}))}
 %     }
@@ -1054,7 +1054,7 @@
 %     = {} &
 %     \sum_{\ell = 1}^{m} {
 %     \sum_{\substack{1 \leq j \leq m \\ j \neq \ell}} {
-%     (-1)^{i} (-1)^{\ell} (-1)^{\rho(\ell, j)} (-1)^{j}
+%     (-1)^{i} (-1)^{\ell} (-1)^{\rho (\ell, j)} (-1)^{j}
 %         [A]_{1,j} [A]_{i,\ell} \det {(A({1,i}|{j,\ell}))}
 %     }
 %     }
@@ -1063,7 +1063,7 @@
 %     = {} &
 %     \sum_{\ell = 1}^{m} {
 %     \sum_{\substack{1 \leq j \leq m \\ j \neq \ell}} {
-%     (-1)^{i + \ell} (-1)^{1 + j - \rho(j, \ell)}
+%     (-1)^{i + \ell} (-1)^{1 + j - \rho (j, \ell)}
 %         [A]_{1,j} [A]_{i,\ell} \det {(A({1,i}|{j,\ell}))}
 %     }
 %     }
@@ -1072,7 +1072,7 @@
 %     = {} &
 %     \sum_{\ell = 1}^{m} {(-1)^{i + \ell} [A]_{i,\ell}
 %     \sum_{\substack{1 \leq j \leq m \\ j \neq \ell}} {
-%     (-1)^{1 + j - \rho(j, \ell)}
+%     (-1)^{1 + j - \rho (j, \ell)}
 %         [A]_{1,j} \det {(A({1,i}|{j,\ell}))}
 %     }
 %     }
@@ -1089,7 +1089,7 @@
 % % 所以, 换个思路.
 % 其中, 对整数 \(i\), \(j\),
 % \begin{align*}
-%     \rho(i, j)
+%     \rho (i, j)
 %     = \begin{cases}
 %           0, & i < j;    \\
 %           1, & i \geq j.

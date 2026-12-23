@@ -139,20 +139,20 @@ and go to the folder in which the file [`libro.tex`](../libro.tex) is.
 
 您可用下面的任何方法编本书:
 <!-- - 执行 [`buildthebook.cmd`](../buildthebook.cmd). (假如您无法执行它, 就换后一个方法. 下同.) -->
-- 执行 `make` .
-- 执行 `latexmk -xelatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro` .
-- 执行 `make lua` .
-- 执行 `latexmk -lualatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro` .
-- 用视觉工作室代码 (Visual Studio Code) 打开含 [`libro.tex`](../libro.tex) 的目录. 具体地, 在视工代里, 按一下 `F1` 或 `Ctrl+Shift+p` 或 `Command+Shift+p` , 输入 `File: Open Folder` , 再点一下含 "File: Open Folder..." 的项. 然后, 找到含 [`libro.tex`](../libro.tex) 的目录, 打开它. 假如您装了 James Yu 的 LaTeX Workshop, 您就可以方便地编译本书. (假如您未装它, 为何不装一个呢?)
+- 执行 `make`.
+- 执行 `latexmk -xelatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro`.
+- 执行 `make lua`.
+- 执行 `latexmk -lualatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro`.
+- 用视觉工作室代码 (Visual Studio Code) 打开含 [`libro.tex`](../libro.tex) 的目录. 具体地, 在视工代里, 按一下 `F1` 或 `Ctrl+Shift+p` 或 `Command+Shift+p`, 输入 `File: Open Folder`, 再点一下含 "File: Open Folder..." 的项. 然后, 找到含 [`libro.tex`](../libro.tex) 的目录, 打开它. 假如您装了 James Yu 的 LaTeX Workshop, 您就可以方便地编译本书. (假如您未装它, 为何不装一个呢?)
 - 假如您不喜欢我给出的方法, 您当然也可用自己喜欢的方法; 您编出来就行. 我只提一个硬要求: **用 XeLaTeX 或 LuaLaTeX**. (至少, 我能用 XeLaTeX 或 LuaLaTeX 无问题地编译本书.)
 
 Use any of the following methods to build the book.
 <!-- - Execute [`buildthebook.cmd`](../buildthebook.cmd).
 (Try another method if this does not function.) -->
-- Execute `make` .
-- Execute `latexmk -xelatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro` .
-- Execute `make lua` .
-- Execute `latexmk -lualatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro` .
+- Execute `make`.
+- Execute `latexmk -xelatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro`.
+- Execute `make lua`.
+- Execute `latexmk -lualatex -file-line-error -cd -synctex=1 -interaction=nonstopmode -halt-on-error -silent libro`.
 - In Visual Studio Code, open the folder in which the file [`libro.tex`](../libro.tex) is. (You can press `F1` or `Ctrl+Shift+p` or `Command+Shift+p`, type `File: Open Folder`, and click on the item that contains "File: Open Folder...". Find and open the folder.) If you have installed the extension "LaTeX Workshop" by James Yu, you will be able to build the book easily (if not, why not install it?).
 - If you do not like any methods that I give here, you can use any method that you like as long as you can build the book. You **have to** use either XeLaTeX or LuaLaTeX. They both function perfectly well on my computer.
 

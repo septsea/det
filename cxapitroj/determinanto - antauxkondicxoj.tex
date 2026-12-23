@@ -75,22 +75,22 @@
     设 \(i\), \(j\) 为 \(2\) 个整数.
     定义
     \begin{align*}
-        \rho(i, j) =
+        \rho (i, j) =
         \begin{cases}
             0, & i < j;    \\
             1, & i \geq j.
         \end{cases}
     \end{align*}
     注意, 对不相等的 \(2\) 个整数 \(i\), \(j\),
-    \(\rho(i, j) = 0\) 相当于 \(i < j\),
-    而 \(\rho(i, j) = 1\) 相当于 \(i > j\).
+    \(\rho (i, j) = 0\) 相当于 \(i < j\),
+    而 \(\rho (i, j) = 1\) 相当于 \(i > j\).
     利用这个 \(\rho\)-记号, 我们可方便地写出,
     文字列~II 的文字 \(x\) 在文字列~II 的位置
     \begin{align*}
-        f(x) = x - (\rho(x, 2) + \rho(x, 6) + \rho(x, 8)).
+        f(x) = x - (\rho (x, 2) + \rho (x, 6) + \rho (x, 8)).
     \end{align*}
     我们记
-    \(m(x) = \rho(x, 2) + \rho(x, 6) + \rho(x, 8)\).
+    \(m(x) = \rho (x, 2) + \rho (x, 6) + \rho (x, 8)\).
     不难看出,
     \(x < 2\) 时, \(m(x) = 0\);
     此时, \(x\) 前不缺项.
@@ -108,12 +108,12 @@
     故我们可写
     \begin{align*}
         f(x)
-        = {} & x - (\rho(x, 2) + \rho(x, 6) + \rho(x, 8))  \\
-        = {} & x - (\rho(x, 6) + \rho(x, 8) + \rho(x, 2))  \\
-        = {} & x - (\rho(x, 8) + \rho(x, 2) + \rho(x, 6))  \\
-        = {} & x - (\rho(x, 6) + \rho(x, 2) + \rho(x, 8))  \\
-        = {} & x - (\rho(x, 2) + \rho(x, 8) + \rho(x, 6))  \\
-        = {} & x - (\rho(x, 8) + \rho(x, 6) + \rho(x, 2)).
+        = {} & x - (\rho (x, 2) + \rho (x, 6) + \rho (x, 8))  \\
+        = {} & x - (\rho (x, 6) + \rho (x, 8) + \rho (x, 2))  \\
+        = {} & x - (\rho (x, 8) + \rho (x, 2) + \rho (x, 6))  \\
+        = {} & x - (\rho (x, 6) + \rho (x, 2) + \rho (x, 8))  \\
+        = {} & x - (\rho (x, 2) + \rho (x, 8) + \rho (x, 6))  \\
+        = {} & x - (\rho (x, 8) + \rho (x, 6) + \rho (x, 2)).
         \qefhere
     \end{align*}
 \end{example}
@@ -124,7 +124,7 @@
     设 \(i\), \(j\) 为 \(2\) 个整数.
     定义
     \begin{align*}
-        \rho(i, j) =
+        \rho (i, j) =
         \begin{cases}
             0, & i < j;    \\
             1, & i \geq j.
@@ -133,9 +133,9 @@
 \end{definition}
 
 不难看出, \(i \neq j\) 时,
-\(\rho(i, j) + \rho(j, i) = 1\);
+\(\rho (i, j) + \rho (j, i) = 1\);
 我们在后面会用到它.
-(当然, \(i = j\) 时, \(\rho(i, j) + \rho(j, i) = 2\).)
+(当然, \(i = j\) 时, \(\rho (i, j) + \rho (j, i) = 2\).)
 
 \begin{theorem}[缺项定位]
     设 \(n\) 为高于 \(1\) 的正整数.
@@ -152,7 +152,7 @@
     文字列~II 的文字 \(x\)
     在文字列~II 的位置
     \begin{align*}
-        f(x) = x - (\rho(x, i_1) + \dots + \rho(x, i_k)).
+        f(x) = x - (\rho (x, i_1) + \dots + \rho (x, i_k)).
     \end{align*}
 \end{theorem}
 
@@ -179,7 +179,7 @@
     \(x\) 前缺了 \(v\) 项.
     不难验证
     \begin{align*}
-        \rho(x, i_1') + \dots + \rho(x, i_k') = v.
+        \rho (x, i_1') + \dots + \rho (x, i_k') = v.
     \end{align*}
     故 \(x\) 在文字列~II 的位置
     \begin{align*}
@@ -188,10 +188,10 @@
         x - v
         \\
         = {} &
-        x - (\rho(x, i_1') + \dots + \rho(x, i_k'))
+        x - (\rho (x, i_1') + \dots + \rho (x, i_k'))
         \\
         = {} &
-        x - (\rho(x, i_1) + \dots + \rho(x, i_k)).
+        x - (\rho (x, i_1) + \dots + \rho (x, i_k)).
     \end{align*}
     我们用了加法的结合律与交换律.
 \end{proof}
@@ -245,7 +245,7 @@
 显然, \(i_n\) 的位置 \(f(i_n) = 1\).
 另一方面, 由缺项定位公式,
 \begin{align*}
-    f(i_n) = i_n - (\rho(i_n, i_1) + \dots + \rho(i_n, i_{n-1})).
+    f(i_n) = i_n - (\rho (i_n, i_1) + \dots + \rho (i_n, i_{n-1})).
 \end{align*}
 于是, 我们得
 
@@ -260,17 +260,17 @@
     是不超过 \(n\) 的正整数, 且互不相同.
     则
     \begin{align*}
-        i_n - (\rho(i_n, i_1) + \rho(i_n, i_2)
-        + \dots + \rho(i_n, i_{n-1})) = 1,
+        i_n - (\rho (i_n, i_1) + \rho (i_n, i_2)
+        + \dots + \rho (i_n, i_{n-1})) = 1,
     \end{align*}
     或
     \begin{align*}
-        \rho(i_n, i_1) + \rho(i_n, i_2)
-        + \dots + \rho(i_n, i_{n-1}) = i_n - 1.
+        \rho (i_n, i_1) + \rho (i_n, i_2)
+        + \dots + \rho (i_n, i_{n-1}) = i_n - 1.
     \end{align*}
     (注意, 若 \(n = 1\), 则 % tex-fmt: skip
-    \(\rho(i_n, i_1) + \rho(i_n, i_2)
-    + \dots + \rho(i_n, i_{n-1})\)
+    \(\rho (i_n, i_1) + \rho (i_n, i_2)
+    + \dots + \rho (i_n, i_{n-1})\)
     被理解为 \(0\).) % tex-fmt: skip
 \end{theorem}
 
@@ -371,7 +371,7 @@
 是排列
 \(c_1\), \(c_2\), \(\dots\), \(c_n\)
 的一个逆序,
-相当于说 \(\rho(c_i, c_j) = 1\).
+相当于说 \(\rho (c_i, c_j) = 1\).
 (注意, 因为 % tex-fmt: skip
 \(c_1\), \(c_2\), \(\dots\), \(c_n\)
 是互不相同的整数,
@@ -387,39 +387,39 @@
 \(c_1\), \(c_2\), \(\dots\), \(c_n\)
 的逆序数
 \begin{align*}
-    \tau(c_1, c_2, \dots, c_n)
-    = {} & \hphantom{{} + {}} \rho(c_1, c_2)
+    \tau (c_1, c_2, \dots, c_n)
+    = {} & \hphantom{{} + {}} \rho (c_1, c_2)
     \\
-    & + \rho(c_1, c_3) + \rho(c_2, c_3)
+    & + \rho (c_1, c_3) + \rho (c_2, c_3)
     \\
-    & + \rho(c_1, c_4) + \rho(c_2, c_4) + \rho(c_3, c_4)
+    & + \rho (c_1, c_4) + \rho (c_2, c_4) + \rho (c_3, c_4)
     \\
     & + \dots
     \\
-    & + \rho(c_1, c_n) + \rho(c_2, c_n) + \dots + \rho(c_{n-1}, c_n)
+    & + \rho (c_1, c_n) + \rho (c_2, c_n) + \dots + \rho (c_{n-1}, c_n)
     \\
     = {} &
-    \sum_{j = 2}^{n} {\sum_{i = 1}^{j - 1} {\rho(c_i, c_j)}}
+    \sum_{j = 2}^{n} {\sum_{i = 1}^{j - 1} {\rho (c_i, c_j)}}
     \\
-    = {} & \sum_{1 \leq i < j \leq n} {\rho(c_i, c_j)}.
+    = {} & \sum_{1 \leq i < j \leq n} {\rho (c_i, c_j)}.
 \end{align*}
 比如,
 当 \(c_1\), \(c_2\), \(c_3\), \(c_4\), \(c_5\) 为
 \(1\), \(2\), \(3\), \(4\), \(5\) 时,
-每个 \(\rho(c_i, c_j)\)
+每个 \(\rho (c_i, c_j)\)
 (\(1 \leq i < j \leq 5\))
 都是 \(0\),
 故 \(\tau (1, 2, 3, 4, 5) = 0\);
 当 \(c_1\), \(c_2\), \(c_3\), \(c_4\), \(c_5\) 为
 \(3\), \(2\), \(5\), \(1\), \(4\) 时,
-\(\rho(c_1, c_2)\), \(\rho(c_1, c_4)\),
-\(\rho(c_2, c_4)\),
-\(\rho(c_3, c_4)\), \(\rho(c_3, c_5)\)
+\(\rho (c_1, c_2)\), \(\rho (c_1, c_4)\),
+\(\rho (c_2, c_4)\),
+\(\rho (c_3, c_4)\), \(\rho (c_3, c_5)\)
 都是 \(1\),
 而
-\(\rho(c_1, c_3)\), \(\rho(c_1, c_5)\),
-\(\rho(c_2, c_3)\), \(\rho(c_2, c_5)\),
-\(\rho(c_4, c_5)\)
+\(\rho (c_1, c_3)\), \(\rho (c_1, c_5)\),
+\(\rho (c_2, c_3)\), \(\rho (c_2, c_5)\),
+\(\rho (c_4, c_5)\)
 都是 \(0\),
 故 \(\tau (3, 2, 5, 1, 4) = 5\).
 
@@ -452,7 +452,7 @@
 \angla{sign} (或 \angla{signum}) (英语).
 
 不难看出, 若 \(u\), \(v\) 是不相等的整数,
-则 \(\operatorname{sgn} {(v - u)} = (-1)^{\rho(u, v)}\).
+则 \(\operatorname{sgn} {(v - u)} = (-1)^{\rho (u, v)}\).
 并且, 说 \((c_i, c_j)\) (其中, \(i < j\))
 是排列
 \(c_1\), \(c_2\), \(\dots\), \(c_n\)
@@ -534,7 +534,7 @@
     则
     \begin{align*}
         s(c_1, c_2, \dots, c_n)
-        = (-1)^{\tau(c_1, c_2, \dots, c_n)}.
+        = (-1)^{\tau (c_1, c_2, \dots, c_n)}.
     \end{align*}
 \end{theorem}
 

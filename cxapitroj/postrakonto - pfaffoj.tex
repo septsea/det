@@ -2534,8 +2534,8 @@
     \([A({1,j}|{1,j})]_{u,v}
         = [B({1,j}|{1,j})]_{u,v}
     = [C({1,j}|{1,j})]_{u,v}\),
-    对任何不等于 \(q' = q - \rho(q, 1) - \rho(q, j)
-    = q - 1 - \rho(q, j)\),
+    对任何不等于 \(q' = q - \rho (q, 1) - \rho (q, j)
+    = q - 1 - \rho (q, j)\),
     且不超过 \(n-2\) 的正整数 \(u\), \(v\);
 
     (2\('\))
@@ -2819,7 +2819,7 @@
     \(p = 1\), 且 \(q = 2\).
     当 \(d_1 > 2\), \(d_2 > 2\), 且 \(d_2 \neq d_1\) 时,
     \([A]_{2,d_2}\) 是 \(A({1,d_1}|{1,d_1})\)
-    的 \((1, d_2 - 1 - \rho(d_2, d_1))\)-元.
+    的 \((1, d_2 - 1 - \rho (d_2, d_1))\)-元.
     则
     \begin{align*}
         &
@@ -2854,7 +2854,7 @@
             (-1)^{d_1} [A]_{1,d_1}
             \sum_{\substack{3 \leq d_2 \leq n \\ d_2 \neq d_1}}
             {
-                (-1)^{d_2 - 1 - \rho(d_2, d_1)}
+                (-1)^{d_2 - 1 - \rho (d_2, d_1)}
             }
         }
         \\
@@ -2878,7 +2878,7 @@
             {
                 (-1)^{d_1}
                 [A]_{1,d_1}
-                (-1)^{d_2 - 1 - \rho(d_2, d_1)}
+                (-1)^{d_2 - 1 - \rho (d_2, d_1)}
             }
         }
         \\
@@ -2898,7 +2898,7 @@
         +
         \sum_{\substack{3 \leq d_1, d_2 \leq n \\ d_2 \neq d_1}}
         {
-            (-1)^{d_1 + d_2 - 1 - \rho(d_2, d_1)}
+            (-1)^{d_1 + d_2 - 1 - \rho (d_2, d_1)}
             [A]_{1,d_1} [A]_{2,d_2}
             \operatorname{pf} {(A({1,2,d_1,d_2}|{1,2,d_1,d_2}))}
         }
@@ -2912,7 +2912,7 @@
         +
         \sum_{3 \leq d_1 < d_2 \leq n}
         {
-            (-1)^{d_1 + d_2 - 1 - \rho(d_2, d_1)}
+            (-1)^{d_1 + d_2 - 1 - \rho (d_2, d_1)}
             [A]_{1,d_1} [A]_{2,d_2}
             \operatorname{pf} {(A({1,2,d_1,d_2}|{1,2,d_1,d_2}))}
         }
@@ -2921,7 +2921,7 @@
         +
         \sum_{3 \leq d_2 < d_1 \leq n}
         {
-            (-1)^{d_1 + d_2 - 1 - \rho(d_2, d_1)}
+            (-1)^{d_1 + d_2 - 1 - \rho (d_2, d_1)}
             [A]_{1,d_1} [A]_{2,d_2}
             \operatorname{pf} {(A({1,2,d_1,d_2}|{1,2,d_1,d_2}))}
         }
@@ -3126,8 +3126,8 @@
     可被认为是交换
     \(A({1,j}|{1,j})\) 的列 \(p'\), \(p'+1\),
     并交换行 \(p'\), \(p'+1\) 得到的反称阵
-    (其中, \(p' = p - \rho(p, 1) - \rho(p, j)
-    = p - 1 - \rho(p, j)\)).
+    (其中, \(p' = p - \rho (p, 1) - \rho (p, j)
+    = p - 1 - \rho (p, j)\)).
     由假定,
     \(
         \operatorname{pf} {(C({1,j}|{1,j}))}
@@ -3604,14 +3604,14 @@
         =
         \sum_{\substack{1 \leq j \leq n \\ j \neq i}}
         {
-            (-1)^{i-1+j+\rho(i,j)}\, [A]_{i,j}
+            (-1)^{i-1+j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}.
     \end{align*}
 \end{theorem}
 
 \begin{proof}
     设 \(i = 1\).
-    则 \(i - 1 + j + \rho(i, j) = j\), 若 \(j > 1\).
+    则 \(i - 1 + j + \rho (i, j) = j\), 若 \(j > 1\).
     所以, 这是对的.
 
     设 \(i > 1\).
@@ -3704,18 +3704,18 @@
         = {} &
         % \hphantom{{} + {}}
         \sum_{1 \leq j < i}
-        {(-1)^{j+\rho(i,j)}\, [A]_{i,j}
+        {(-1)^{j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}
         % \\
         %      &
         +
         \sum_{i < j \leq n}
-        {(-1)^{j+\rho(i,j)}\, [A]_{i,j}
+        {(-1)^{j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}
         \\
         = {} &
         \sum_{\substack{1 \leq j \leq n \\ j \neq i}}
-        {(-1)^{j+\rho(i,j)}\, [A]_{i,j}
+        {(-1)^{j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}.
     \end{align*}
     故
@@ -3728,20 +3728,20 @@
         = {} &
         (-1)^{i-1}
         \sum_{\substack{1 \leq j \leq n \\ j \neq i}}
-        {(-1)^{j+\rho(i,j)}\, [A]_{i,j}
+        {(-1)^{j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}
         \\
         = {} &
         \sum_{\substack{1 \leq j \leq n \\ j \neq i}}
         {
             (-1)^{i-1}
-            (-1)^{j+\rho(i,j)}\, [A]_{i,j}
+            (-1)^{j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}
         \\
         = {} &
         \sum_{\substack{1 \leq j \leq n \\ j \neq i}}
         {
-            (-1)^{i-1+j+\rho(i,j)}\, [A]_{i,j}
+            (-1)^{i-1+j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}.
         \qedhere
     \end{align*}
@@ -3757,19 +3757,19 @@
         = {} &
         \sum_{\substack{1 \leq i \leq n \\ i \neq j}}
         {
-            (-1)^{j-1+i+\rho(j,i)}\, [A]_{j,i}
+            (-1)^{j-1+i+\rho (j,i)}\, [A]_{j,i}
         \operatorname{pf} {(A({j,i}|{j,i}))}}
         \\
         = {} &
         \sum_{\substack{1 \leq i \leq n \\ i \neq j}}
         {
-            (-1)^{i-1+j+1-\rho(i,j)}\, (-[A]_{i,j})
+            (-1)^{i-1+j+1-\rho (i,j)}\, (-[A]_{i,j})
         \operatorname{pf} {(A({i,j}|{i,j}))}}
         \\
         = {} &
         \sum_{\substack{1 \leq i \leq n \\ i \neq j}}
         {
-            (-1)^{i-1+j+\rho(i,j)}\, [A]_{i,j}
+            (-1)^{i-1+j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}.
     \end{align*}
     形式地, 这是按列 \(j\) 展开 pfaffian.
@@ -8103,14 +8103,14 @@ A (E_1 E_2 \dots E_w)\)
     我们得阵 \(A M(n; q; s)\).
 
     当 \(i \neq q\) 时,
-    \((A M(n; q; s))(j|i)\) 的列 \(q - \rho(q, i)\)
-    是 \(A(j|i)\) 的列 \(q - \rho(q, i)\)
+    \((A M(n; q; s))(j|i)\) 的列 \(q - \rho (q, i)\)
+    是 \(A(j|i)\) 的列 \(q - \rho (q, i)\)
     的 \(s\) 倍,
     且 \((A M(n; q; s))(j|i)\) 与 \(A(j|i)\)
     的别的列相同;
     这里, 回想, 对任何整数 \(i\), \(j\),
     \begin{align*}
-        \rho(i, j) =
+        \rho (i, j) =
         \begin{cases}
             0, & i < j;    \\
             1, & i \geq j.
@@ -8326,7 +8326,7 @@ A (E_1 E_2 \dots E_w)\)
     然后, 考虑
     \((A E(n; p, q; s))(j|p)\),
     \(A(j|p)\), \(C(j|p)\).
-    记 \(q' = q - \rho(q, p)\).
+    记 \(q' = q - \rho (q, p)\).
     则 \((A E(n; p, q; s))(j|p)\) 的列 \(q'\)
     仍是 \(A(j|p)\) 的列 \(q'\) 的 \(1\) 倍%
     加 \(C(j|p)\) 的列 \(q'\) 的 \(s\) 倍,
@@ -8340,20 +8340,20 @@ A (E_1 E_2 \dots E_w)\)
 
     考虑 \(n-1\) 级阵 \(A(j|q)\).
     注意, \(A\) 的列 \(v\) (\(v \neq q\)) 对应
-    \(A(j|q)\) 的列 \(v - \rho(v, q)\),
+    \(A(j|q)\) 的列 \(v - \rho (v, q)\),
     且 \(C\) 的列 \(w\) (\(w \neq p\)) 对应
-    \(C(j|p)\) 的列 \(w - \rho(w, p)\).
+    \(C(j|p)\) 的列 \(w - \rho (w, p)\).
     注意, \(A\), \(C\) 的列 \(u\) 相等
     (若 \(u \neq q\)).
     于是, 若 \(w \neq p\), 且 \(w \neq q\),
     则 \(A\) 的列 \(w\) 对应
-    \(A(j|q)\) 的列 \(w - \rho(w, q)\),
-    与 \(C(j|p)\) 的列 \(w - \rho(w, p)\).
+    \(A(j|q)\) 的列 \(w - \rho (w, q)\),
+    与 \(C(j|p)\) 的列 \(w - \rho (w, p)\).
     因为 \(A\) 的列 \(p\) 等于 \(C\) 的列 \(q\),
     则 \(A\) 的列 \(p\) 对应
-    \(C(j|p)\) 的列 \(q - \rho(q, p)\).
+    \(C(j|p)\) 的列 \(q - \rho (q, p)\).
     当然, \(A\) 的列 \(p\) 也对应
-    \(A(j|q)\) 的列 \(p - \rho(p, q)\).
+    \(A(j|q)\) 的列 \(p - \rho (p, q)\).
     所以, 不计次序,
     \(C(j|p)\) 与 \(A(j|q)\) 有相同的列.
     注意, \(C(j|{p,q}) = A(j|{p,q})\).
@@ -8368,8 +8368,8 @@ A (E_1 E_2 \dots E_w)\)
     于是, 若我们对 \(C(j|p)\) 作若干次相邻的列的交换,
     我们可变它为 \(A(j|q)\).
 
-    回想, \(q' = q - \rho(q, p)\).
-    我们再记 \(p' = p - \rho(p, q)\).
+    回想, \(q' = q - \rho (q, p)\).
+    我们再记 \(p' = p - \rho (p, q)\).
     则 \(L\) 在 \(A(j|q)\) 的列 \(p'\) 的位置,
     且 \(L\) 在 \(C(j|p)\) 的列 \(q'\) 的位置.
 
@@ -8403,11 +8403,11 @@ A (E_1 E_2 \dots E_w)\)
         (-1)^{q' - p'} \det {(A(j|q))}
         \\
         = {} &
-        (-1)^{q - \rho(q, p) - p + \rho(p, q)}
+        (-1)^{q - \rho (q, p) - p + \rho (p, q)}
         \det {(A(j|q))}
         \\
         = {} &
-        (-1)^{q - \rho(q, p) - p - \rho(p, q)}
+        (-1)^{q - \rho (q, p) - p - \rho (p, q)}
         \det {(A(j|q))}
         \\
         = {} &

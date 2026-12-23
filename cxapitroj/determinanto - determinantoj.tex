@@ -231,8 +231,8 @@
 %     \begin{bmatrix}
 %         a & c & e \\
 %         b & d & f \\
-%     \end{bmatrix}.
-%     \)
+%     \end{bmatrix}
+%     \).
 %     根据定义, \(A^{\mathrm{T}}\) 是一个 \(3 \times 2\) 阵, 且
 %     \begin{align*}
 %          & [A^{\mathrm{T}}]_{1,1} = [A]_{1,1} = a,
@@ -249,8 +249,8 @@
 %         a & b \\
 %         c & d \\
 %         e & f \\
-%     \end{bmatrix}.
-%     \)
+%     \end{bmatrix}
+%     \).
 % \end{example}
 
 \begin{example}
@@ -414,7 +414,7 @@
 设 \(i\), \(j\) 为 \(2\) 个整数.
 定义
 \begin{align*}
-    \rho(i, j) =
+    \rho (i, j) =
     \begin{cases}
         0, & i < j;    \\
         1, & i \geq j.
@@ -425,8 +425,8 @@
 且 \(j\) 不等于 \(j_1\), \(\dots\), \(j_t\) 的任何一个,
 则 \(A\) 的 \((i, j)\)-元是
 \(A({i_1, \dots, i_s}|{j_1, \dots, j_t})\) 的
-\((i - \rho(i, i_1) - \dots - \rho(i, i_s),
-j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
+\((i - \rho (i, i_1) - \dots - \rho (i, i_s),
+j - \rho (j, j_1) - \dots - \rho (j, j_t))\)-元.
 
 前面, 我们减地定义了子阵 (与记号),
 因为我们去除若干行若干列.
@@ -1292,7 +1292,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
     现设 \(j \neq 1\).
     为方便, 对 \(2\) 个整数 \(i\), \(j\), 我们定义
     \begin{align*}
-        \rho(i, j) =
+        \rho (i, j) =
         \begin{cases}
             0, & i < j;    \\
             1, & i \geq j.
@@ -1315,7 +1315,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         \sum_{i = 1}^{m} {
             (-1)^{i+1} [A]_{i,1}
             \sum_{\substack{1 \leq \ell \leq m \\ \ell \neq i}} {
-                (-1)^{(\ell - \rho(\ell, i)) + (j - 1)}
+                (-1)^{(\ell - \rho (\ell, i)) + (j - 1)}
                 [A]_{\ell,j} \det {(A({i,\ell}|{1,j}))}
             }
         }
@@ -1324,7 +1324,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         = {} &
         \sum_{i = 1}^{m} {
             \sum_{\substack{1 \leq \ell \leq m \\ \ell \neq i}} {
-                (-1)^{(\ell - \rho(\ell, i)) + (j - 1)}
+                (-1)^{(\ell - \rho (\ell, i)) + (j - 1)}
                 (-1)^{i+1}
                 [A]_{i,1} [A]_{\ell,j} \det {(A({i,\ell}|{1,j}))}
             }
@@ -1334,7 +1334,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         = {} &
         \sum_{\ell = 1}^{m} {
             \sum_{\substack{1 \leq i \leq m \\ i \neq \ell}} {
-                (-1)^{(\ell - \rho(\ell, i)) + (j - 1)}
+                (-1)^{(\ell - \rho (\ell, i)) + (j - 1)}
                 (-1)^{i+1}
                 [A]_{i,1} [A]_{\ell,j} \det {(A({i,\ell}|{1,j}))}
             }
@@ -1344,7 +1344,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         = {} &
         \sum_{\ell = 1}^{m} {
             \sum_{\substack{1 \leq i \leq m \\ i \neq \ell}} {
-                (-1)^{\ell} (-1)^{\rho(\ell, i)} (-1)^{i} (-1)^{j}
+                (-1)^{\ell} (-1)^{\rho (\ell, i)} (-1)^{i} (-1)^{j}
                 [A]_{i,1} [A]_{\ell,j} \det {(A({i,\ell}|{1,j}))}
             }
         }
@@ -1353,7 +1353,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         = {} &
         \sum_{\ell = 1}^{m} {
             \sum_{\substack{1 \leq i \leq m \\ i \neq \ell}} {
-                (-1)^{\ell + j} (-1)^{i - \rho(i, \ell) + 1}
+                (-1)^{\ell + j} (-1)^{i - \rho (i, \ell) + 1}
                 [A]_{i,1} [A]_{\ell,j} \det {(A({i,\ell}|{1,j}))}
             }
         }
@@ -1362,7 +1362,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         = {} &
         \sum_{\ell = 1}^{m} {(-1)^{\ell + j} [A]_{\ell,j}
             \sum_{\substack{1 \leq i \leq m \\ i \neq \ell}} {
-                (-1)^{i - \rho(i, \ell) + 1}
+                (-1)^{i - \rho (i, \ell) + 1}
                 [A]_{i,1} \det {(A({i,\ell}|{1,j}))}
             }
         }
@@ -1393,7 +1393,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
     \(A\) 的列 \(j\).
     最后, 注意, \(\ell \neq i\) 时,
     \(A\) 的 \((\ell, j)\)-元恰是
-    \(A(i|1)\) 的 \((\ell - \rho(\ell, i), j - 1)\)-元.
+    \(A(i|1)\) 的 \((\ell - \rho (\ell, i), j - 1)\)-元.
 
     (3) 利用了分配律 (还有加法的结合律与交换律).
 
@@ -1404,7 +1404,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
 
     (6) 还是利用 \(-1\) 的整数次方的性质.
     注意, \(i \neq \ell\) 时,
-    \(\rho(i, \ell) + \rho(\ell, i) = 1\).
+    \(\rho (i, \ell) + \rho (\ell, i) = 1\).
 
     (7) 再用了一次分配律 (还有加法的结合律与交换律).
     不过, 跟 (3) 对比, 这次是反过来用.
@@ -1412,7 +1412,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
     (8) 用到了行列式的定义.
     注意, \(i \neq \ell\) 时,
     \(A\) 的 \((i, 1)\)-元恰是
-    \(A(\ell|j)\) 的 \((i - \rho(i, \ell), 1)\)-元
+    \(A(\ell|j)\) 的 \((i - \rho (i, \ell), 1)\)-元
     (其中, \(j \neq 1\)).
 \end{proof}
 
@@ -1716,7 +1716,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
     \(j_3 - 1\), \(\dots\), \(j_k - 1\)
     对应,
     且 \(A\) 的行 \(i\) (\(i \neq d_1\))
-    跟 \(A(d_1|j_1)\) 的行 \(i - \rho(i, d_1)\) 对应.
+    跟 \(A(d_1|j_1)\) 的行 \(i - \rho (i, d_1)\) 对应.
     利用假定,
     我们按列 \(j_2 - 1\), \(j_3 - 1\), \(\dots\), \(j_k - 1\)
     展开每个 \(\det {(A(d_1|j_1))}\),
@@ -1734,8 +1734,8 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         \\
         &
         \qquad \qquad \qquad \qquad \qquad
-        \cdot (-1)^{d_2 - \rho(d_2, d_1) + \dots
-            + d_k - \rho(d_k, d_1)
+        \cdot (-1)^{d_2 - \rho (d_2, d_1) + \dots
+            + d_k - \rho (d_k, d_1)
         + j_2 + \dots + j_k - (k - 1)}
         \\
         &
@@ -1760,8 +1760,8 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         \\
         &
         \qquad \qquad \qquad \qquad
-        \cdot (-1)^{d_2 - \rho(d_2, d_1) + \dots
-            + d_k - \rho(d_k, d_1)
+        \cdot (-1)^{d_2 - \rho (d_2, d_1) + \dots
+            + d_k - \rho (d_k, d_1)
         + j_2 + \dots + j_k - (k - 1)}
         \\
         &
@@ -1771,8 +1771,8 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
     注意,
     \begin{align*}
         &
-        d_1 + j_1 + d_2 - \rho(d_2, d_1) + \dots
-        + d_k - \rho(d_k, d_1)
+        d_1 + j_1 + d_2 - \rho (d_2, d_1) + \dots
+        + d_k - \rho (d_k, d_1)
         + j_2 + \dots + j_k - (k - 1)
         \\
         = {} &
@@ -1780,12 +1780,12 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         (d_1 + \dots + d_k) + (j_1 + \dots + j_k)
         \\
         &
-        + (\rho(d_1, d_2) - 1) + \dots + (\rho(d_1, d_k) - 1)
+        + (\rho (d_1, d_2) - 1) + \dots + (\rho (d_1, d_k) - 1)
         - (k - 1)
         \\
         = {} &
         (d_1 + \dots + d_k) + (j_1 + \dots + j_k)
-        + (\rho(d_1, d_2) + \dots + \rho(d_1, d_k))
+        + (\rho (d_1, d_2) + \dots + \rho (d_1, d_k))
         - 2(k-1).
     \end{align*}
     故
@@ -1797,7 +1797,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
                 1 \leq d_2 < \dots < d_k \leq n \\
                 d_1 \neq d_2,\dots,d_k
         }}
-        {(-1)^{\rho(d_1, d_2) + \dots + \rho(d_1, d_k)}
+        {(-1)^{\rho (d_1, d_2) + \dots + \rho (d_1, d_k)}
             [A]_{d_1,j_1}
             \det {\left(
                     A\submat{d_2, \dots, d_k}{j_2, \dots, j_k}
@@ -1840,7 +1840,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         { \sum_{\substack{
                     1 \leq s \leq k \\
                     d_1 = i_s       \\
-                    d_r = i_{r - \rho(s, r)}\,(2 \leq r \leq k)
+                    d_r = i_{r - \rho (s, r)}\,(2 \leq r \leq k)
             }}
         {f(d_1, \dots, d_k)}}.
     \end{align*}
@@ -1867,19 +1867,19 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
     其中, \(2 \leq r \leq s\) 时 \(\ell (r) = r-1\),
     而 \(r > s\) 时 \(\ell (r) = r\).
     利用 \(\rho\)-记号, 就是 \(d_1 = i_s\),
-    且 \(d_r = i_{r - \rho(s, r)}\) (\(2 \leq r \leq k\)).
+    且 \(d_r = i_{r - \rho (s, r)}\) (\(2 \leq r \leq k\)).
 
     % \endgroup
 
     当 \(d_1 = i_s\),
-    且 \(d_r = i_{r - \rho(s, r)}\)
+    且 \(d_r = i_{r - \rho (s, r)}\)
     (\(2 \leq r \leq k\)) 时,
     \begin{align*}
         &
         d_1 = i_s,
         \\
         &
-        \rho(d_1, d_2) + \dots + \rho(d_1, d_k)
+        \rho (d_1, d_2) + \dots + \rho (d_1, d_k)
         = s - 1 = (s + 1) - 2,
         \\
         &
@@ -2431,13 +2431,13 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
     \end{align*}
 
     注意, \(A\) 的列 \(j_2\) 对应
-    \(A(i_1|j_1)\) 的列 \(j_2 - \rho(j_2, j_1)\),
+    \(A(i_1|j_1)\) 的列 \(j_2 - \rho (j_2, j_1)\),
     且 \(A\) 的行 \(i_2\) (\(i_2 \neq i_1\)) 对应
-    \(A(i_1|j_1)\) 的行 \(i_2 - \rho(i_2, i_1)\).
+    \(A(i_1|j_1)\) 的行 \(i_2 - \rho (i_2, i_1)\).
     再注意,
     \begin{align*}
-        i_2 - \rho(i_2, i_1) + j_2 - \rho(j_2, j_1)
-        = i_2 + j_2 + \rho(i_1, i_2) + \rho(j_1, j_2) - 2,
+        i_2 - \rho (i_2, i_1) + j_2 - \rho (j_2, j_1)
+        = i_2 + j_2 + \rho (i_1, i_2) + \rho (j_1, j_2) - 2,
     \end{align*}
     故
     \begin{align*}
@@ -2449,7 +2449,7 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
                 1 \leq i_2 \leq n \\
                 i_2 \neq i_1
         }}
-        {(-1)^{i_2 + j_2 + \rho(i_1, i_2) + \rho(j_1, j_2)}
+        {(-1)^{i_2 + j_2 + \rho (i_1, i_2) + \rho (j_1, j_2)}
         [A]_{i_2,j_2} \det {(A({i_1,i_2}|{j_1,j_2}))}}.
     \end{align*}
 
@@ -2457,21 +2457,21 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
 
     注意, \(A\) 的列 \(j_k\) 对应
     \(A({i_1,\dots,i_{k-1}}|{j_1,\dots,j_{k-1}})\) 的%
-    列 \(j_k - \rho(j_k, j_1) - \dots - \rho(j_k, j_{k-1})\),
+    列 \(j_k - \rho (j_k, j_1) - \dots - \rho (j_k, j_{k-1})\),
     且 \(A\) 的行 \(i_k\)
     (\(i_k \neq i_1\), \(\dots\), \(i_{k-1}\)) 对应
     \(A({i_1,\dots,i_{k-1}}|{j_1,\dots,j_{k-1}})\) 的%
-    行 \(i_k - \rho(i_k, i_1) - \dots - \rho(i_k, i_{k-1})\).
+    行 \(i_k - \rho (i_k, i_1) - \dots - \rho (i_k, i_{k-1})\).
     再注意,
     \begin{align*}
         &
-        i_k - \rho(i_k, i_1) - \dots - \rho(i_k, i_{k-1})
-        + j_k - \rho(j_k, j_1) - \dots - \rho(j_k, j_{k-1})
+        i_k - \rho (i_k, i_1) - \dots - \rho (i_k, i_{k-1})
+        + j_k - \rho (j_k, j_1) - \dots - \rho (j_k, j_{k-1})
         \\
         = {} &
         i_k + j_k
-        + \rho(i_1, i_k) + \dots + \rho(i_{k-1}, i_k)
-        + \rho(j_1, j_k) + \dots + \rho(j_{k-1}, j_k)
+        + \rho (i_1, i_k) + \dots + \rho (i_{k-1}, i_k)
+        + \rho (j_1, j_k) + \dots + \rho (j_{k-1}, j_k)
         - 2(k-1),
     \end{align*}
     故
@@ -2485,9 +2485,9 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
                 i_k \neq i_1, \dots, i_{k-1}
         }}
         {(-1)^{i_k + j_k
-                + \rho(i_1, i_k) + \dots + \rho(i_{k-1}, i_k)
-                + \rho(j_1, j_k) + \dots
-        + \rho(j_{k-1}, j_k)}}
+                + \rho (i_1, i_k) + \dots + \rho (i_{k-1}, i_k)
+                + \rho (j_1, j_k) + \dots
+        + \rho (j_{k-1}, j_k)}}
         \\
         &
         \qquad \qquad
@@ -2509,8 +2509,8 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
                 i_n \neq i_1, \dots, i_{n-1}
         }}
         {(-1)^{i_n + j_n
-                + \rho(i_1, i_n) + \dots + \rho(i_{n-1}, i_n)
-            + \rho(j_1, j_n) + \dots + \rho(j_{n-1}, j_n)}
+                + \rho (i_1, i_n) + \dots + \rho (i_{n-1}, i_n)
+            + \rho (j_1, j_n) + \dots + \rho (j_{n-1}, j_n)}
         [A]_{i_n,j_n}}.
     \end{align*}
     (其实, 这就是 \([A]_{i_n,j_n}\); % tex-fmt: skip
@@ -2519,21 +2519,21 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
         & 1 + 1
         \\
         = {} &
-        i_n - \rho(i_n, i_1) - \dots - \rho(i_n, i_{n-1})
-        + j_n - \rho(j_n, j_1) - \dots - \rho(j_n, j_{n-1})
+        i_n - \rho (i_n, i_1) - \dots - \rho (i_n, i_{n-1})
+        + j_n - \rho (j_n, j_1) - \dots - \rho (j_n, j_{n-1})
         \\
         = {} &
         i_n + j_n
-        + \rho(i_1, i_n) + \dots + \rho(i_{n-1}, i_n)
-        + \rho(j_1, j_n) + \dots + \rho(j_{n-1}, j_n)
+        + \rho (i_1, i_n) + \dots + \rho (i_{n-1}, i_n)
+        + \rho (j_1, j_n) + \dots + \rho (j_{n-1}, j_n)
         - 2(n-1),
     \end{align*}
     故
     \begin{align*}
         1 = (-1)^{1+1}
         = (-1)^{i_n + j_n
-            + \rho(i_1, i_n) + \dots + \rho(i_{n-1}, i_n)
-        + \rho(j_1, j_n) + \dots + \rho(j_{n-1}, j_n)}.
+            + \rho (i_1, i_n) + \dots + \rho (i_{n-1}, i_n)
+        + \rho (j_1, j_n) + \dots + \rho (j_{n-1}, j_n)}.
     \end{align*}
     可见本章, 节~\sekcio{1},
     \malneprasekcio{2},
@@ -2549,8 +2549,8 @@ j - \rho(j, j_1) - \dots - \rho(j, j_t))\)-元.
                 i_1, i_2, \dots, i_n\,\text{互不相同}
         }}
         {(-1)^{i_1 + j_1 + i_2 + j_2 + \dots + i_n + j_n
-                + \tau(i_1, i_2, \dots, i_n)
-        + \tau(j_1, j_2, \dots, j_n)}}
+                + \tau (i_1, i_2, \dots, i_n)
+        + \tau (j_1, j_2, \dots, j_n)}}
         \\
         &
         \qquad \qquad \qquad

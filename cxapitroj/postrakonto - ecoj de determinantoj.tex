@@ -53,7 +53,7 @@
     (第 3 个等号利用了假定, % tex-fmt: skip
     并注意,
     \(A\) 的行 \(i\) (其中, \(k \neq i\)) 对应
-    \(A(k|1)\) 的行 \(i - \rho(i,k)\),
+    \(A(k|1)\) 的行 \(i - \rho (i,k)\),
     且 \(A\) 的列 \(j\) (其中, \(j \neq 1\)) 对应
     \(A(k|1)\) 的列 \(j - 1\)) % tex-fmt: skip
     \begin{align*}
@@ -71,42 +71,42 @@
         f + \sum_{\substack{1 \leq k \leq m \\ k \neq i}}
         {(-1)^{k+1} [A]_{k,1}
             \sum_{j = 2}^{m}
-            {(-1)^{i - \rho(i,k) + j - 1}
+            {(-1)^{i - \rho (i,k) + j - 1}
         [A]_{i,j} \det {(A(k,i|1,j))}}}
         \\
         = {} &
         f + \sum_{\substack{1 \leq k \leq m \\ k \neq i}}
         {\sum_{j = 2}^{m}
             {(-1)^{k+1} [A]_{k,1}
-                (-1)^{i - \rho(i,k) + j - 1}
+                (-1)^{i - \rho (i,k) + j - 1}
         [A]_{i,j} \det {(A(k,i|1,j))}}}
         \\
         = {} &
         f + \sum_{j = 2}^{m}
         {\sum_{\substack{1 \leq k \leq m \\ k \neq i}}
             {(-1)^{k+1} [A]_{k,1}
-                (-1)^{i - \rho(i,k) + j - 1}
+                (-1)^{i - \rho (i,k) + j - 1}
         [A]_{i,j} \det {(A(k,i|1,j))}}}
         \\
         = {} &
         f + \sum_{j = 2}^{m}
         {\sum_{\substack{1 \leq k \leq m \\ k \neq i}}
             {(-1)^{i+j} [A]_{i,j}
-                (-1)^{k + \rho(k,i) - 1}
+                (-1)^{k + \rho (k,i) - 1}
         [A]_{k,1} \det {(A(k,i|1,j))}}}
         \\
         = {} &
         f + \sum_{j = 2}^{m}
         {\sum_{\substack{1 \leq k \leq m \\ k \neq i}}
             {(-1)^{i+j} [A]_{i,j}
-                (-1)^{k - \rho(k,i) + 1}
+                (-1)^{k - \rho (k,i) + 1}
         [A]_{k,1} \det {(A(k,i|1,j))}}}
         \\
         = {} &
         f + \sum_{j = 2}^{m}
         {(-1)^{i+j} [A]_{i,j}
             \sum_{\substack{1 \leq k \leq m \\ k \neq i}}
-            {(-1)^{k - \rho(k,i) + 1}
+            {(-1)^{k - \rho (k,i) + 1}
         [A]_{k,1} \det {(A(k,i|1,j))}}}
         \\
         = {} &
@@ -589,7 +589,7 @@
     则
     \([A]_{i,k} = [B]_{i,k} = [C]_{i,k}\).
     设 \(A(1|k)\), \(B(1|k)\), \(C(1|k)\)
-    的列 \(j - \rho(j, k)\)
+    的列 \(j - \rho (j, k)\)
     分别是
     \(p\), \(q\), \(r\).
     则
@@ -696,7 +696,7 @@
     注意, 当 \(d_2 \neq d_1\) 时,
     \([A]_{d_2,2}\) 是
     \(A(d_1|1)\) 的
-    \((d_2 - \rho(d_2, d_1), 1)\)-元.
+    \((d_2 - \rho (d_2, d_1), 1)\)-元.
     从而
     \begin{align*}
         & \det {(A)}
@@ -708,25 +708,25 @@
         = {} &
         \sum_{d_1 = 1}^{n} {(-1)^{d_1+1} [A]_{d_1,1}
             \sum_{\substack{1 \leq d_2 \leq n \\ d_2 \neq d_1}}
-            {(-1)^{d_2 - \rho(d_2,d_1) + 1} [A]_{d_2,2}
+            {(-1)^{d_2 - \rho (d_2,d_1) + 1} [A]_{d_2,2}
         \det {(A(d_1,d_2|1,2))}}}
         \\
         = {} &
         \sum_{d_1 = 1}^{n}
         {\sum_{\substack{1 \leq d_2 \leq n \\ d_2 \neq d_1}}
             {(-1)^{d_1+1} [A]_{d_1,1}
-                (-1)^{d_2 - \rho(d_2,d_1) + 1} [A]_{d_2,2}
+                (-1)^{d_2 - \rho (d_2,d_1) + 1} [A]_{d_2,2}
         \det {(A(d_1,d_2|1,2))}}}
         \\
         = {} &
         \sum_{\substack{1 \leq d_1,d_2 \leq n \\ d_1 \neq d_2}}
         {(-1)^{d_1+1} [A]_{d_1,1}
-            (-1)^{d_2 - \rho(d_2,d_1) + 1} [A]_{d_2,2}
+            (-1)^{d_2 - \rho (d_2,d_1) + 1} [A]_{d_2,2}
         \det {(A(d_1,d_2|1,2))}}
         \\
         = {} &
         \sum_{\substack{1 \leq d_1,d_2 \leq n \\ d_1 \neq d_2}}
-        {(-1)^{\rho(d_1,d_2)}
+        {(-1)^{\rho (d_1,d_2)}
             [A]_{d_1,1} [A]_{d_2,2}
             (-1)^{d_1+d_2+1+2}
         \det {(A(d_1,d_2|1,2))}}
@@ -734,7 +734,7 @@
         = {} &
         \hphantom{{} + {}}
         \sum_{\substack{1 \leq d_1,d_2 \leq n \\ d_1 < d_2}}
-        {(-1)^{\rho(d_1,d_2)}
+        {(-1)^{\rho (d_1,d_2)}
             [A]_{d_1,1} [A]_{d_2,2}
             (-1)^{d_1+d_2+1+2}
         \det {(A(d_1,d_2|1,2))}}
@@ -742,7 +742,7 @@
         &
         +
         \sum_{\substack{1 \leq d_1,d_2 \leq n \\ d_1 > d_2}}
-        {(-1)^{\rho(d_1,d_2)}
+        {(-1)^{\rho (d_1,d_2)}
             [A]_{d_1,1} [A]_{d_2,2}
             (-1)^{d_1+d_2+1+2}
         \det {(A(d_1,d_2|1,2))}}
@@ -750,7 +750,7 @@
         = {} &
         \hphantom{{} + {}}
         \sum_{\substack{1 \leq i,k \leq n \\ i < k}}
-        {(-1)^{\rho(i,k)}
+        {(-1)^{\rho (i,k)}
             [A]_{i,1} [A]_{k,2}
             (-1)^{i+k+1+2}
         \det {(A(i,k|1,2))}}
@@ -758,7 +758,7 @@
         &
         +
         \sum_{\substack{1 \leq k,i \leq n \\ k > i}}
-        {(-1)^{\rho(k,i)}
+        {(-1)^{\rho (k,i)}
             [A]_{k,1} [A]_{i,2}
             (-1)^{k+i+1+2}
         \det {(A(k,i|1,2))}}

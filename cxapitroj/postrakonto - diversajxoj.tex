@@ -1602,12 +1602,12 @@
         {(-1)^{i+\ell}\, [A]_{i,\ell} \det {(A(i|\ell))}}.
     \end{align*}
     注意, \(A\) 的列 \(i\) 对应
-    \(A(i|\ell)\) 的列 \(i - \rho(i, \ell)\).
+    \(A(i|\ell)\) 的列 \(i - \rho (i, \ell)\).
     则
     \begin{align*}
         \det {(A(i|\ell))}
         = \sum_{\substack{1 \leq k \leq n \\ k \neq i}}
-        {(-1)^{k - \rho(k, i) + i - \rho(i, \ell)}\,
+        {(-1)^{k - \rho (k, i) + i - \rho (i, \ell)}\,
         [A]_{k,i} \det {(A({i,k}|{\ell,i}))}}.
     \end{align*}
     所以 (注意, 对整数 \(p\), \(q\),
@@ -1621,14 +1621,14 @@
         + \sum_{\substack{
                 1 \leq k, \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell-\rho(k,i)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell-\rho (k,i)+\rho (i,\ell)}\,
         [A]_{k,i} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}.
     \end{align*}
 
     设 \(A\) 是反称阵.
     则 \([A]_{i,i} = 0\),
     且 \([A]_{k,i} = -[A]_{i,k}\).
-    注意, \(1 - \rho(k, i) = \rho(i, k)\).
+    注意, \(1 - \rho (k, i) = \rho (i, k)\).
     则
     \begin{align*}
         \det {(A)}
@@ -1636,7 +1636,7 @@
         \sum_{\substack{
                 1 \leq k, \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}.
     \end{align*}
     则
@@ -1650,7 +1650,7 @@
                 1 \leq k, \ell \leq n \\
                 k, \ell \neq i        \\
         k = \ell}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         &
@@ -1659,7 +1659,7 @@
                 1 \leq k, \ell \leq n \\
                 k, \ell \neq i        \\
         k < \ell}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         &
@@ -1668,7 +1668,7 @@
                 1 \leq k, \ell \leq n \\
                 k, \ell \neq i        \\
         k > \ell}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         = {} &
@@ -1684,7 +1684,7 @@
                 1 \leq k, \ell \leq n \\
                 k, \ell \neq i        \\
         k < \ell}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         &
@@ -1693,7 +1693,7 @@
                 1 \leq k, \ell \leq n \\
                 k, \ell \neq i        \\
         k < \ell}}
-        {(-1)^{\ell+k+\rho(i,\ell)+\rho(i,k)}\,
+        {(-1)^{\ell+k+\rho (i,\ell)+\rho (i,k)}\,
         [A]_{i,\ell} [A]_{i,k} \det {(A({i,\ell}|{i,k}))}}
         \\
         = {} &
@@ -1708,7 +1708,7 @@
         \sum_{\substack{
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         &
@@ -1716,7 +1716,7 @@
         \sum_{\substack{
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
             [A]_{i,k} [A]_{i,\ell}
         \det {(A({i,\ell}|{i,k}))}}.
     \end{align*}
@@ -1754,7 +1754,7 @@
         \sum_{\substack{
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}.
     \end{align*}
     回想, 对反称阵 \(A\),
@@ -1765,7 +1765,7 @@
         =
         \sum_{\substack{1 \leq j \leq n \\ j \neq i}}
         {
-            (-1)^{i-1+j+\rho(i,j)}\, [A]_{i,j}
+            (-1)^{i-1+j+\rho (i,j)}\, [A]_{i,j}
         \operatorname{pf} {(A({i,j}|{i,j}))}}.
     \end{align*}
     回想,
@@ -1794,7 +1794,7 @@
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
         {
-            (-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+            (-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
             [A]_{i,k} [A]_{i,\ell}
             \operatorname{pf} {(A({i,k}|{i,k}))}
             \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
@@ -1809,7 +1809,7 @@
         \sum_{\substack{
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         = {} &
@@ -1818,7 +1818,7 @@
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
         {
-            (-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+            (-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
             [A]_{i,k} [A]_{i,\ell}
             \operatorname{pf} {(A({i,k}|{i,k}))}
             \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
@@ -1832,7 +1832,7 @@
         \sum_{\substack{
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [A]_{i,k} [A]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         = {} &
@@ -1840,7 +1840,7 @@
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
         {
-            (-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+            (-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
             [A]_{i,k} [A]_{i,\ell}
             \operatorname{pf} {(A({i,k}|{i,k}))}
             \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
@@ -1879,7 +1879,7 @@
         \sum_{\substack{
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [B]_{i,k} [B]_{i,\ell} \det {(B({i,k}|{i,\ell}))}}
         \\
         = {} &
@@ -1887,7 +1887,7 @@
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
         {
-            (-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+            (-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
             [B]_{i,k} [B]_{i,\ell}
             \operatorname{pf} {(B({i,k}|{i,k}))}
             \operatorname{pf} {(B({i,\ell}|{i,\ell}))}
@@ -1899,7 +1899,7 @@
         \sum_{\substack{
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
-        {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+        {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
         [B]_{i,k} [B]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
         \\
         = {} &
@@ -1907,7 +1907,7 @@
                 1 \leq k < \ell \leq n \\
         k, \ell \neq i}}
         {
-            (-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+            (-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
             [B]_{i,k} [B]_{i,\ell}
             \operatorname{pf} {(A({i,k}|{i,k}))}
             \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
@@ -1918,12 +1918,12 @@
     所以
     \begin{align*}
         &
-        (-1)^{u+v+\rho(i,u)+\rho(i,v)}\,
+        (-1)^{u+v+\rho (i,u)+\rho (i,v)}\,
         1 \cdot 1 \cdot
         \det {(A({i,u}|{i,v}))}
         \\
         = {} &
-        (-1)^{u+v+\rho(i,u)+\rho(i,v)}\,
+        (-1)^{u+v+\rho (i,u)+\rho (i,v)}\,
         1 \cdot 1 \cdot
         \operatorname{pf} {(A({i,u}|{i,u}))}
         \operatorname{pf} {(A({i,v}|{i,v}))},
@@ -1961,7 +1961,7 @@
     %     \sum_{\substack{
     %     1 \leq k < \ell \leq n \\
     %         k, \ell \neq i}}
-    %     {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+    %     {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
     %         [B]_{i,k} [B]_{i,\ell} \det {(B({i,k}|{i,\ell}))}}
     %     \\
     %     = {} &
@@ -1969,7 +1969,7 @@
     %     1 \leq k < \ell \leq n \\
     %         k, \ell \neq i}}
     %     {
-    %     (-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+    %     (-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
     %         [B]_{i,k} [B]_{i,\ell}
     %     \operatorname{pf} {(B({i,k}|{i,k}))}
     %     \operatorname{pf} {(B({i,\ell}|{i,\ell}))}
@@ -1981,7 +1981,7 @@
     %     \sum_{\substack{
     %     1 \leq k < \ell \leq n \\
     %         k, \ell \neq i}}
-    %     {(-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+    %     {(-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
     %         [B]_{i,k} [B]_{i,\ell} \det {(A({i,k}|{i,\ell}))}}
     %     \\
     %     = {} &
@@ -1989,7 +1989,7 @@
     %     1 \leq k < \ell \leq n \\
     %         k, \ell \neq i}}
     %     {
-    %     (-1)^{k+\ell+\rho(i,k)+\rho(i,\ell)}\,
+    %     (-1)^{k+\ell+\rho (i,k)+\rho (i,\ell)}\,
     %         [B]_{i,k} [B]_{i,\ell}
     %     \operatorname{pf} {(A({i,k}|{i,k}))}
     %     \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
@@ -1999,10 +1999,10 @@
     % 因为可能含 \(x\) 的 \([B]_{i,k} [B]_{i,\ell}\)
     % 的次不超过 \(2\).
     % 左边的 \({\leq} 2\) 次式的 \(x^2\) 项的系数是
-    % \((-1)^{u+v+\rho(i,u)+\rho(i,v)}\,
+    % \((-1)^{u+v+\rho (i,u)+\rho (i,v)}\,
     % \det {(A({i,u}|{i,v}))}\);
     % 右边的 \({\leq} 2\) 次式的 \(x^2\) 项的系数是
-    % \((-1)^{u+v+\rho(i,u)+\rho(i,v)}\,
+    % \((-1)^{u+v+\rho (i,u)+\rho (i,v)}\,
     % \operatorname{pf} {(A({i,u}|{i,u}))}
     % \operatorname{pf} {(A({i,v}|{i,v}))}\).
     % 则它们应相等.
@@ -2051,33 +2051,33 @@
         \\
         = {} &
         \sum_{\substack{1 \leq k \leq n \\ k \neq i}}
-        {(-1)^{k - \rho(k, i) + i - \rho(i, j)}\,
+        {(-1)^{k - \rho (k, i) + i - \rho (i, j)}\,
         [A]_{k,i} \det {(A({i,k}|{i,j}))}}
         \\
         = {} &
         \sum_{\substack{1 \leq k \leq n \\ k \neq i}}
-        {(-1)^{k - \rho(k, i) + i - \rho(i, j)}\,
+        {(-1)^{k - \rho (k, i) + i - \rho (i, j)}\,
             [A]_{k,i}
             \operatorname{pf} {(A({i,k}|{i,k}))}
         \operatorname{pf} {(A({i,j}|{i,j}))}}
         \\
         = {} &
         \sum_{\substack{1 \leq k \leq n \\ k \neq i}}
-        {(-1)^{i + k + 1 - \rho(i, k)} (-1)^{1 - \rho(i, j)}\,
+        {(-1)^{i + k + 1 - \rho (i, k)} (-1)^{1 - \rho (i, j)}\,
             [A]_{i,k}
             \operatorname{pf} {(A({i,k}|{i,k}))}
         \operatorname{pf} {(A({i,j}|{i,j}))}}
         \\
         = {} &
-        (-1)^{\rho(j, i)}
+        (-1)^{\rho (j, i)}
         \operatorname{pf} {(A({i,j}|{i,j}))}
         \sum_{\substack{1 \leq k \leq n \\ k \neq i}}
-        {(-1)^{i - 1 + k + \rho(i, k)}\,
+        {(-1)^{i - 1 + k + \rho (i, k)}\,
             [A]_{i,k}
         \operatorname{pf} {(A({i,k}|{i,k}))}}
         \\
         = {} &
-        (-1)^{\rho(j, i)}
+        (-1)^{\rho (j, i)}
         \operatorname{pf} {(A({i,j}|{i,j}))}
         \operatorname{pf} {(A)}.
         \qefhere
@@ -2099,7 +2099,7 @@
     且
     \begin{align*}
         \det {(A(i|\ell))}
-        = (-1)^{\rho(\ell, i)}
+        = (-1)^{\rho (\ell, i)}
         \operatorname{pf} {(A({i,\ell}|{i,\ell}))}
         \operatorname{pf} {(A)}.
     \end{align*}
@@ -2111,7 +2111,7 @@
         \\
         = {} &
         \begin{cases}
-            (-1)^{\rho(i, j)}
+            (-1)^{\rho (i, j)}
             (-1)^{i+j}
             \operatorname{pf} {(A({i,j}|{i,j}))}
             \operatorname{pf} {(A)},
@@ -2780,11 +2780,11 @@
         }.
     \end{align*}
     注意, \([A]_{i,j}\) 在 \(A({1,\ell}|{1,\ell})\)
-    的位置是行 \(i - \rho(i, 1) - \rho(i, \ell)\),
-    列 \(j - \rho(j, 1) - \rho(j, \ell)\).
+    的位置是行 \(i - \rho (i, 1) - \rho (i, \ell)\),
+    列 \(j - \rho (j, 1) - \rho (j, \ell)\).
     (回想, % tex-fmt: skip
-    若 \(i \geq j\), 则 \(\rho(i, j) = 1\),
-    且若 \(i < j\), 则 \(\rho(i, j) = 0\).) % tex-fmt: skip
+    若 \(i \geq j\), 则 \(\rho (i, j) = 1\),
+    且若 \(i < j\), 则 \(\rho (i, j) = 0\).) % tex-fmt: skip
     由假定,
     \begin{align*}
         &
@@ -2792,25 +2792,25 @@
         \\
         = {} &
         \sum_{\substack{2 \leq i < j \leq n \\ i, j \neq \ell}}
-        {(-1)^{i-1-\rho(i, \ell)+j-1-\rho(j, \ell)-1}
+        {(-1)^{i-1-\rho (i, \ell)+j-1-\rho (j, \ell)-1}
             \mathrm{D} ([A]_{i,j})
         \operatorname{pf} {(A({1,\ell,i,j}|{1,\ell,i,j}))}}
         \\
         = {} &
         \sum_{\substack{2 \leq i < j \leq n \\ i, j \neq \ell}}
-        {(-1)^{i-1+(\rho(\ell, i)-1)+j-1+(\rho(\ell, j)-1)-1}
+        {(-1)^{i-1+(\rho (\ell, i)-1)+j-1+(\rho (\ell, j)-1)-1}
             \mathrm{D} ([A]_{i,j})
         \operatorname{pf} {(A({1,\ell,i,j}|{1,\ell,i,j}))}}
         \\
         = {} &
         \sum_{\substack{2 \leq i < j \leq n \\ i, j \neq \ell}}
-        {(-1)^{(i+j-1)-1-\rho(\ell, i)+1-1-\rho(\ell, j)+1}
+        {(-1)^{(i+j-1)-1-\rho (\ell, i)+1-1-\rho (\ell, j)+1}
             \mathrm{D} ([A]_{i,j})
         \operatorname{pf} {(A({1,\ell,i,j}|{1,\ell,i,j}))}}
         \\
         = {} &
         \sum_{\substack{2 \leq i < j \leq n \\ i, j \neq \ell}}
-        {(-1)^{(i+j-1)-\rho(\ell, i)-\rho(\ell, j)}
+        {(-1)^{(i+j-1)-\rho (\ell, i)-\rho (\ell, j)}
             \mathrm{D} ([A]_{i,j})
         \operatorname{pf} {(A({1,\ell,i,j}|{1,\ell,i,j}))}}.
     \end{align*}
@@ -2827,7 +2827,7 @@
         \sum_{2 \leq \ell \leq n}
         (-1)^{\ell} [A]_{1,\ell}
         \sum_{\substack{2 \leq i < j \leq n \\ i, j \neq \ell}}
-        (-1)^{(i+j-1)-\rho(\ell, i)-\rho(\ell, j)}
+        (-1)^{(i+j-1)-\rho (\ell, i)-\rho (\ell, j)}
         \mathrm{D} ([A]_{i,j})
         \operatorname{pf} {(A_{1,\ell,i,j})}
         \\
@@ -2835,7 +2835,7 @@
         \sum_{2 \leq \ell \leq n}
         \sum_{\substack{2 \leq i < j \leq n \\ i, j \neq \ell}}
         (-1)^{\ell} [A]_{1,\ell}
-        (-1)^{(i+j-1)-\rho(\ell, i)-\rho(\ell, j)}
+        (-1)^{(i+j-1)-\rho (\ell, i)-\rho (\ell, j)}
         \mathrm{D} ([A]_{i,j})
         \operatorname{pf} {(A_{1,\ell,i,j})}
         \\
@@ -2843,21 +2843,21 @@
         \sum_{2 \leq \ell \leq n}
         \sum_{\substack{2 \leq i < j \leq n \\ i, j \neq \ell}}
         (-1)^{i+j-1} \mathrm{D} ([A]_{i,j})
-        (-1)^{\ell-\rho(\ell, i)-\rho(\ell, j)} [A]_{1,\ell}
+        (-1)^{\ell-\rho (\ell, i)-\rho (\ell, j)} [A]_{1,\ell}
         \operatorname{pf} {(A_{1,\ell,i,j})}
         \\
         = {} &
         \sum_{2 \leq i < j \leq n}
         \sum_{\substack{2 \leq \ell \leq n \\ \ell \neq i, j}}
         (-1)^{i+j-1} \mathrm{D} ([A]_{i,j})
-        (-1)^{\ell-\rho(\ell, i)-\rho(\ell, j)} [A]_{1,\ell}
+        (-1)^{\ell-\rho (\ell, i)-\rho (\ell, j)} [A]_{1,\ell}
         \operatorname{pf} {(A_{1,\ell,i,j})}
         \\
         = {} &
         \sum_{2 \leq i < j \leq n}
         (-1)^{i+j-1} \mathrm{D} ([A]_{i,j})
         \sum_{\substack{2 \leq \ell \leq n \\ \ell \neq i, j}}
-        (-1)^{\ell-\rho(\ell, i)-\rho(\ell, j)} [A]_{1,\ell}
+        (-1)^{\ell-\rho (\ell, i)-\rho (\ell, j)} [A]_{1,\ell}
         \operatorname{pf} {(A_{1,\ell,i,j})}
         \\
         = {} &
