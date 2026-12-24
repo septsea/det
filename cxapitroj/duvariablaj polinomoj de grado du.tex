@@ -194,8 +194,11 @@
     (``有序的'' 指, % tex-fmt: skip
     \(a + \mathrm{i} b\) 与 \(b + \mathrm{i} a\)
     是不同的, 除非 \(a = b\).) % tex-fmt: skip
+    我们也可写 \(a + \mathrm{i} b\)
+    为 \(a + b \mathrm{i}\).
 
     设 \(a\), \(b\), \(c\), \(d\) 是实数.
+
     若 \(a = c\) 且 \(b = d\),
     我们说, \(2\) 个复数
     \(a + \mathrm{i} b\) 与 \(c + \mathrm{i} d\)
@@ -207,24 +210,6 @@
     不相等:
     \(a + \mathrm{i} b \neq c + \mathrm{i} d\).
 
-    设 \(a\), \(b\) 是实数.
-    我们可简单地写 \(a + \mathrm{i} 0\) 为 \(a\);
-    我们可简单地写 \(a + \mathrm{i} (-b)\) 为 \(a - \mathrm{i} b\);
-    我们可简单地写 \(a + \mathrm{i} 1\) 为 \(a + \mathrm{i}\);
-    我们可简单地写 \(a + \mathrm{i} (-1)\) 为 \(a - \mathrm{i}\);
-    我们可简单地写 \(0 + \mathrm{i} b\) 为 \(\mathrm{i} b\);
-    我们可简单地写 \(0 + \mathrm{i} 1\) 为 \(\mathrm{i}\);
-    我们可简单地写 \(0 + \mathrm{i} (-b)\) 为 \(-\mathrm{i} b\);
-    我们可简单地写 \(0 + \mathrm{i} 0\) 为 \(0\).
-
-    实数都是复数,
-    且 \(a + \mathrm{i} b\) 不是实数,
-    除非 \(b = 0\).
-
-    我们也可写 \(a + \mathrm{i} b\)
-    为 \(a + b \mathrm{i}\).
-
-    设 \(a\), \(b\), \(c\), \(d\) 是实数.
     定义%
     复数 \(a + \mathrm{i} b\) 与 \(c + \mathrm{i} d\) 的和
     \begin{align*}
@@ -258,6 +243,44 @@
         \qefhere
     \end{equation*}
 \end{example}
+
+\begin{example}
+    设 \(a\), \(c\) 是实数.
+    考虑复数 \(a + \mathrm{i} 0\) 与 \(c + \mathrm{i} 0\).
+    注意,
+    \(a + \mathrm{i} 0 = c + \mathrm{i} 0\)
+    相当于 \(a = c\)
+    (\(0\) 自动地等于 \(0\)).
+    不难算出,
+    \begin{align*}
+        (a + \mathrm{i} 0) + (c + \mathrm{i} 0)
+        = (a + c) + \mathrm{i} (0 + 0)
+        = (a + c) + \mathrm{i} 0,
+    \end{align*}
+    且
+    \begin{align*}
+        (a + \mathrm{i} 0) (c + \mathrm{i} 0)
+        = (a c - 0 \cdot 0) + \mathrm{i} (a \cdot 0 + 0 \cdot c)
+        = a c + \mathrm{i} 0.
+    \end{align*}
+    由此, 形如 \(a + \mathrm{i} 0\) 的%
+    复数的相等、加法、乘法%
+    跟相应的实数的相等、加法、乘法是一样的.
+    并且, 我们可以认为,
+    实数 (\(a\)) 都是复数 (\(a + \mathrm{i} 0\)),
+    且 \(a + \mathrm{i} b\) 不是实数,
+    除非 \(b = 0\).
+\end{example}
+
+设 \(a\), \(b\) 是实数.
+我们可简单地写 \(a + \mathrm{i} 0\) 为 \(a\);
+我们可简单地写 \(a + \mathrm{i} (-b)\) 为 \(a - \mathrm{i} b\);
+我们可简单地写 \(a + \mathrm{i} 1\) 为 \(a + \mathrm{i}\);
+我们可简单地写 \(a + \mathrm{i} (-1)\) 为 \(a - \mathrm{i}\);
+我们可简单地写 \(0 + \mathrm{i} b\) 为 \(\mathrm{i} b\);
+我们可简单地写 \(0 + \mathrm{i} 1\) 为 \(\mathrm{i}\);
+我们可简单地写 \(0 + \mathrm{i} (-b)\) 为 \(-\mathrm{i} b\);
+我们可简单地写 \(0 + \mathrm{i} 0\) 为 \(0\).
 
 \begin{example}
     我们计算 \(\mathrm{i}\) 与 \(\mathrm{i}\)
@@ -2123,7 +2146,7 @@
     设 \(f(x, y) = Ax^2 + 2Bxy + Cy^2 + 2Dx + 2Ey + F\)
     的判别式是 \(0\).
     则存在复数
-    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\)
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
     使
     \begin{align*}
         f(x, y) = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6).
@@ -2284,7 +2307,7 @@
     \end{align*}
     从而, 由 (3),
     存在复数
-    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\)
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
     使
     \begin{align*}
         g(x, y) = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6).
@@ -2351,7 +2374,8 @@
     不过, 这 \(2\) 个 \({\leq} 1\) 次式的系数不能全为实数.
 
     反设存在实数
-    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\) 使
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使
     \begin{align*}
         x^2 + y^2 = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6).
     \end{align*}
