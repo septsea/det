@@ -194,7 +194,7 @@
     注意, 当 \(\ell > k\),
     且 \(i \neq j_\ell\) 时,
     \([B_{c_1,\dots,c_n}]_{i,j_\ell} = 0\),
-    且 \([B_{c_1,\dots,c_n}]_{j_\ell,j_\ell} = d_{j_\ell}\),
+    且 \([B_{c_1,\dots,c_n}]_{j_\ell,j_\ell} = d_{j_\ell}\).
     按列 \(j_{k+1}\) 展开 \(\det {(B_{c_1,\dots,c_n})}\),
     得
     \begin{align*}
@@ -2555,8 +2555,16 @@
         \\
         = {} &
         \sum_{i = 1}^{n} {(-1)^{i+1}
-            [\mathrm{D}_\ell (A)]_{i,1}
+            [A]_{i,1}
             \sum_{\ell = 2}^{n} {\det {((\mathrm{D}_\ell (A)) (i|1))}}
+        }
+        \\
+        = {} &
+        \sum_{i = 1}^{n} {
+            \sum_{\ell = 2}^{n} {
+                (-1)^{i+1} [A]_{i,1}
+                \det {((\mathrm{D}_\ell (A)) (i|1))}
+            }
         }
         \\
         = {} &
@@ -3004,7 +3012,7 @@
         \operatorname{tr} {(D C)}.
     \end{align*}
     (其实, 此事是例~\ref{emp:sum-of-principal-minors-of-AB-and-that-of-BA}
-    的一个特别的情形.)
+    的一个特别的情形: 取那儿的 \(k\) 为 \(1\).)
 
     值得提, 当 \(n \geq 2\) 时,
     \(\operatorname{tr} {(A B)}
@@ -3031,7 +3039,7 @@
 
 \begin{example}
     设 \(A\) 是 \(n\) 级阵.
-    则存在 \(n\) 级阵 \(B\),
+    则存在非零的 \(n\) 级阵 \(B\),
     使 \(AB = \det {(A)}\, I_n = BA\).
 
     我们知道, \(A \operatorname{adj} {(A)}
@@ -4697,6 +4705,370 @@
     则 \(c_\ell = \det {(P_\ell)}\, /\, \ell!\),
     且 \(s_\ell = \det {(Q_\ell)}\).
 \end{theorem}
+
+\begin{example}
+    设 \(A\), \(B\), \(C\), \(D\), \(E\), \(F\) 是复数.
+    作 \(2\) 元 \({\leq} 2\) 次式
+    \(f(x, y) = A x^2 + 2 B x y + C y^2 + 2 D x + 2 E y + F\).
+    回想, 在附录~A, 节~3, 我们证明了:
+    若存在复数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使
+    \begin{equation}
+        f(x, y) = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6),
+        \label{eq:productoflinearfactors}
+    \end{equation}
+    则 \(f(x, y)\) 的判别式
+    \begin{align*}
+        \Delta = \tridet \det
+        \begin{bmatrix}
+            A & B & D \\
+            B & C & E \\
+            D & E & F \\
+        \end{bmatrix} \tridet
+        = ACF + 2BED - (AE^2 + CD^2 + FB^2)
+        = 0;
+    \end{align*}
+    反过来, 若 \(f(x, y)\) 的判别式是 \(0\),
+    则存在复数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使式~\eqref{eq:productoflinearfactors} 成立.
+
+    再回想, 虽然 \(x^2 + y^2\) 的判别式是 \(0\),
+    但不存在实数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使 \(x^2 + y^2 = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6)\).
+
+    现在, 我们考虑, 若代 ``复'' 以 ``可比'' (\angla{rational})
+    或 ``实'', 会如何.
+
+    设 \(K\) 是 ``可比'', 或 ``实'', 或 ``复'' 中的一个.
+    我们约定,
+    当 \(K\) 是 ``可比'' 时, \(K\)-数是可比数;
+    当 \(K\) 是 ``实'' 时, \(K\)-数是实数;
+    当 \(K\) 是 ``复'' 时, \(K\)-数是复数.
+    于是, \(2\) 个 \(K\)-数的和、差、积还是 \(K\)-数,
+    且若除数不是 \(0\),
+    则 \(2\) 个 \(K\)-数的比也还是 \(K\)-数.
+
+    设 \(A\), \(B\), \(C\), \(D\), \(E\), \(F\) 是 \(K\)-数.
+    若存在 \(K\)-数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使式~\eqref{eq:productoflinearfactors} 成立,
+    则 (回想在附录~A, 节~3 的计算)
+    \begin{align*}
+        & A = a_1 a_4, \quad C = a_2 a_5, \quad F = a_3 a_6, \\
+        & 2B = a_1 a_5 + a_2 a_4,                            \\
+        & 2D = a_1 a_6 + a_3 a_4,                            \\
+        & 2E = a_2 a_6 + a_3 a_5.
+    \end{align*}
+    则
+    \begin{align*}
+        B^2 - A C
+        = {} &
+        \frac{1}{4} (4 B^2 - 4 A C)
+        \\
+        = {} &
+        \frac{1}{4} ((2 B)^2 - 4 A C)
+        \\
+        = {} &
+        \frac{1}{4} ((a_1 a_5 + a_2 a_4)^2 - 4 a_1 a_4 a_2 a_5)
+        \\
+        = {} &
+        \frac{1}{4} ((a_1 a_5 + a_2 a_4)^2 - 4 a_1 a_5 \cdot a_2 a_4)
+        \\
+        = {} &
+        \frac{1}{4} (a_1 a_5 - a_2 a_4)^2
+        \\
+        = {} &
+        \left( \frac{a_1 a_5 - a_2 a_4}{2} \right)^2.
+    \end{align*}
+    类似地,
+    \begin{align*}
+        D^2 - A F
+        = \left( \frac{a_1 a_6 - a_3 a_4}{2} \right)^2,
+        \quad
+        E^2 - C F
+        = \left( \frac{a_2 a_6 - a_3 a_5}{2} \right)^2.
+    \end{align*}
+    所以, \(B^2 - A C\), \(D^2 - A F\), \(E^2 - C F\)
+    都是 \(K\)-数的平方.
+    当然, \(\Delta = 0\).
+
+    重看 \(x^2 + y^2\).
+    它的 \(A\), \(B\), \(C\), \(D\), \(E\), \(F\)
+    是 \(1\), \(0\), \(1\), \(0\), \(0\), \(0\).
+    则 \(B^2 - A C = -1\),
+    且 \(D^2 - A F = 0 = E^2 - C F\).
+    (当然, 它的判别式是 \(0\).)
+    若 \(K\) 是 ``复'',
+    则 \(-1\) 是 \(K\)-数 \(\mathrm{i}\) 的平方;
+    不过, 若 \(K\) 是 ``可比'' 或 ``实'',
+    则 \(-1\) 不是 \(K\)-数的平方.
+    这也重证明了,
+    不存在实数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使 \(x^2 + y^2 = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6)\).
+
+    反过来, 若 \(B^2 - A C\), \(D^2 - A F\), \(E^2 - C F\)
+    都是 \(K\)-数的平方,
+    且 \(\Delta = 0\),
+    我们说明,
+    存在 \(K\)-数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使式~\eqref{eq:productoflinearfactors} 成立.
+
+    回想在附录~A, 节~3 的计算:
+
+    (1)
+    若 \(A = B = C = 0\), 则
+    \begin{align*}
+        f(x, y) = (0x + 0y + 1) (2Dx + 2Ey + F).
+    \end{align*}
+    \(0\), \(0\), \(1\), \(2 D\), \(2 E\), \(F\)
+    都是 \(K\)-数.
+
+    (2)
+    若 \(A = C = 0\), 但 \(B \neq 0\), 则
+    \begin{align*}
+        f(x, y) = \left(1x + 0y + \frac{E}{B}\right)(0x + 2By + 2D) - \frac{2BED - FB^2}{B^2}.
+    \end{align*}
+    因为 \(\Delta = 0\), 且 \(A = C = 0\), 则
+    \begin{align*}
+        \Delta = 0 + 2BED - (0 + 0 + FB^2) = 2BED - FB^2 = 0.
+    \end{align*}
+    从而
+    \begin{align*}
+        f(x, y) = \left(1x + 0y + \frac{E}{B}\right)(0x + 2By + 2D).
+    \end{align*}
+    \(1\), \(0\), \(E/B\), \(0\), \(2B\), \(2D\)
+    都是 \(K\)-数.
+
+    (3)
+    若 \(A \neq 0\), 则
+    \begin{align*}
+        f(x, y)
+        = \frac{(Ax + By + D)^2}{A} + \frac{(AC - B^2)y^2 + 2(AE - BD)y}{A} + \frac{AF - D^2}{A}.
+    \end{align*}
+    我们要进一步地分类讨论.
+
+    (3.1)
+    \(B^2 - AC = 0\).
+    此时, \(C = B^2 / A\).
+    故 \(\Delta = -(AE - BD)^2 / A = 0\).
+    则 \(AE - BD = 0\).
+    则
+    \begin{align*}
+        f(x, y) = \frac{(Ax + By + D)^2 - (D^2 - AF)}{A}.
+    \end{align*}
+    设 \(D^2 - A F\) 是 \(K\)-数 \(d\) 的平方.
+    则
+    \begin{align*}
+        f(x, y)
+        = {} &
+        \frac{1}{A} (Ax + By + D + d)(Ax + By + D - d)
+        \\
+        = {} &
+        \left( 1x + \frac{B}{A} y + \frac{D+d}{A} \right) (Ax + By + (D - d)).
+    \end{align*}
+    \(1\), \(B/A\), \((D+d)/A\), \(A\), \(B\), \(D-d\)
+    都是 \(K\)-数.
+
+    (3.2)
+    \(B^2 - AC \neq 0\).
+    则
+    \begin{align*}
+        f(x, y) = \frac{(Ax + By + D)^2}{A} - \frac{((B^2 - AC)y + (BD - AE))^2}{A(B^2 - AC)} + \frac{\Delta}{AC - B^2}.
+    \end{align*}
+    因为 \(\Delta = 0\),
+    \begin{align*}
+        f(x, y) = \frac{(Ax + By + D)^2}{A} - \frac{((B^2 - AC)y + (BD - AE))^2}{A(B^2 - AC)}.
+    \end{align*}
+    设 \(B^2 - AC\) 是 \(K\)-数 \(e\) 的平方.
+    记 \(K\)-数 \(\ell = (BD-AE)/e\).
+    则
+    \begin{align*}
+        f(x, y)
+        = \left( 1x + \frac{B+e}{A}y + \frac{D+\ell}{A} \right) (Ax + (B-e)y + (D-\ell)).
+    \end{align*}
+    \(1\), \((B+e)/A\), \((D+\ell)/A\), \(A\), \(B-e\), \(D-\ell\)
+    都是 \(K\)-数.
+
+    (4)
+    \(C \neq 0\).
+    这时, 考虑 \(2\) 元 \({\leq} 2\) 次式
+    \begin{align*}
+        g(x, y)
+        = {} & Cx^2 + 2Bxy + Ay^2 + 2Ex + 2Dy + F \\
+        = {} & A' x^2 + 2 B' x y + C' y^2
+        + 2 D' x + 2 E' y + F'.
+    \end{align*}
+    则 \(f(x, y) = g(y, x)\),
+    且 \(g(x, y)\) 的 \(x^2\) 项系数 \(A' = C \neq 0\).
+    则 \(g(x, y)\) 的判别式
+    \begin{align*}
+        \Delta'
+        = {} &
+        \tridet \det
+        \begin{bmatrix}
+            A' & B' & D' \\
+            B' & C' & E' \\
+            D' & E' & F' \\
+        \end{bmatrix} \tridet
+        \\
+        = {} &
+        \tridet \det
+        \begin{bmatrix}
+            C & B & E \\
+            B & A & D \\
+            E & D & F \\
+        \end{bmatrix} \tridet                    \\
+        = {} & CAF + 2BDE - (CD^2 + AE^2 + FB^2) \\
+        = {} & \Delta,
+    \end{align*}
+    且 \(B'^2 - A' C' = B^2 - A C\),
+    \(D'^2 - A' F' = E^2 - C F\),
+    与 \(E'^2 - C' F' = D^2 - A F\) 都是 \(K\)-数的平方.
+    由 (3),
+    存在 \(K\)-数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\)
+    使
+    \begin{align*}
+        g(x, y) = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6).
+    \end{align*}
+    则
+    \begin{align*}
+        f(x, y) = g(y, x) = (a_2 x + a_1 y + a_3) (a_5 x + a_4 y + a_6).
+    \end{align*}
+    \(a_2\), \(a_1\), \(a_3\), \(a_5\), \(a_4\), \(a_6\)
+    都是 \(K\)-数.
+
+    回想, 对任何复数 \(z\), 存在复数 \(w\), 使 \(w^2 = z\).
+    则若 \(K\) 是 ``复'', 则条件
+    ``\(B^2 - A C\), \(D^2 - A F\), \(E^2 - C F\)
+    都是 \(K\)-数的平方''
+    平凡地成立.
+\end{example}
+
+\begin{theorem}
+    设 \(K\) 是 ``可比'', 或 ``实'', 或 ``复'' 中的一个.
+    我们约定,
+    当 \(K\) 是 ``可比'' 时, \(K\)-数是可比数;
+    当 \(K\) 是 ``实'' 时, \(K\)-数是实数;
+    当 \(K\) 是 ``复'' 时, \(K\)-数是复数.
+    设 \(A\), \(B\), \(C\), \(D\), \(E\), \(F\) 是 \(K\)-数.
+    作 \(2\) 元 \({\leq} 2\) 次式
+    \(f(x, y) = A x^2 + 2 B x y + C y^2 + 2 D x + 2 E y + F\).
+
+    (1)
+    若存在 \(K\)-数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使
+    \begin{equation}
+        f(x, y) = (a_1 x + a_2 y + a_3) (a_4 x + a_5 y + a_6),
+        \label{eq:productoflinearfactorsoverK}
+    \end{equation}
+    则 \(f(x, y)\) 的判别式
+    \begin{align*}
+        \Delta = \tridet \det
+        \begin{bmatrix}
+            A & B & D \\
+            B & C & E \\
+            D & E & F \\
+        \end{bmatrix} \tridet
+        = ACF + 2BED - (AE^2 + CD^2 + FB^2)
+        = 0,
+    \end{align*}
+    且 \(B^2 - A C\), \(D^2 - A F\), \(E^2 - C F\)
+    都是 \(K\)-数的平方.
+
+    (2)
+    若 \(f(x, y)\) 的判别式是 \(0\),
+    且 \(B^2 - A C\), \(D^2 - A F\), \(E^2 - C F\)
+    都是 \(K\)-数的平方,
+    则存在 \(K\)-数
+    \(a_1\), \(a_2\), \(a_3\), \(a_4\), \(a_5\), \(a_6\),
+    使式~\eqref{eq:productoflinearfactorsoverK} 成立.
+\end{theorem}
+
+\begin{example}
+    设 \(p\), \(q\), \(r\) 是实数,
+    且 \(q r \geq 0\), \(r p \geq 0\), \(p q \geq 0\),
+    且 \(p + q + r \geq 0\).
+    我们说明, \(p\), \(q\), \(r \geq 0\).
+
+    反设, 如, \(p < 0\).
+    则由 \(r p \geq 0\), 我们知道, \(r \leq 0\),
+    且由 \(p q \geq 0\), 我们知道, \(q \leq 0\).
+    则 \(p + q + r \leq p < 0\).
+    这是矛盾.
+    故 \(p \geq 0\).
+    类似地, 我们可证, \(q \geq 0\), 且 \(r \geq 0\).
+\end{example}
+
+\begin{example}
+    设 \(A\), \(B\), \(C\), \(D\), \(E\), \(F\) 是实数.
+    记
+    \(M =
+        \begin{bmatrix}
+            A & B & D \\
+            B & C & E \\
+            D & E & F \\
+        \end{bmatrix}
+    \).
+    记 \(\Delta = \det {(M)}\).
+    可以验证 (见 ``古伴的性质 (3)''),
+    \(
+        \operatorname{adj} {(
+                \operatorname{adj} {(M)}
+        )} = \det {(M)}\, M
+    \),
+    即
+    \begin{align*}
+        \operatorname{adj} {
+            \begin{bmatrix}
+                C F - E^2 & D E - B F & B E - C D \\
+                D E - B F & A F - D^2 & B D - A E \\
+                B E - C D & B D - A E & A C - B^2 \\
+            \end{bmatrix}
+        }
+        =
+        \begin{bmatrix}
+            A \Delta & B \Delta & D \Delta \\
+            B \Delta & C \Delta & E \Delta \\
+            D \Delta & E \Delta & F \Delta \\
+        \end{bmatrix}.
+    \end{align*}
+    则
+    \begin{align*}
+        (D^2 - A F) (B^2 - A C) - (B D - A E)^2 & = A \Delta, \\
+        (E^2 - C F) (B^2 - A C) - (B E - C D)^2 & = C \Delta, \\
+        (E^2 - C F) (D^2 - A F) - (D E - B F)^2 & = F \Delta.
+    \end{align*}
+
+    设 \(\Delta = 0\).
+    则
+    \begin{align*}
+        (D^2 - A F) (B^2 - A C) & = (B D - A E)^2 \geq 0, \\
+        (E^2 - C F) (B^2 - A C) & = (B E - C D)^2 \geq 0, \\
+        (E^2 - C F) (D^2 - A F) & = (D E - B F)^2 \geq 0.
+    \end{align*}
+    由上个例, 若
+    \((D^2 - A F) + (B^2 - A C) + (E^2 - C F) \geq 0\),
+    则
+    \(D^2 - A F\), \(B^2 - A C\), \(E^2 - C F \geq 0\).
+
+    回想, 实数的平方是非负实数, 且对任何非负实数 \(n\),
+    存在 (非负) 实数 \(m\), 使 \(m^2 = n\).
+    回想, 非负数的和是非负数.
+    所以, 在上个定理,
+    若 \(K\) 是 ``实'',
+    则
+    ``\(B^2 - A C\), \(D^2 - A F\), \(E^2 - C F\)
+    都是 \(K\)-数的平方''
+    可被代以
+    ``\((D^2 - A F) + (B^2 - A C) + (E^2 - C F) \geq 0\)''.
+\end{example}
 
 \end{document}
 

@@ -84,7 +84,7 @@
     存在 \(a \times a\) 阵 (\(a\) 级阵) \(I_a\),
     其中,
     \begin{align*}
-        [I_a]_{i,j} = \delta(i, j) =
+        [I_a]_{i,j} = \delta (i, j) =
         \begin{cases}
             1, & i = j; \\
             0, & i \neq j,
@@ -94,7 +94,7 @@
 
     \textbullet\,
     存在 \(b\) 级阵 \(I_b\),
-    其中, \([I_b]_{i,j} = \delta(i, j)\),
+    其中, \([I_b]_{i,j} = \delta (i, j)\),
     使 \(A I_b = A\).
 \end{theorem}
 
@@ -167,7 +167,7 @@
 
     \textbullet\,
     存在 \(s\) 级阵 \(I = I_s\),
-    其中, \([I]_{i,j} = \delta(i, j)\),
+    其中, \([I]_{i,j} = \delta (i, j)\),
     使 \(I A = A = A I\).
 \end{theorem}
 
@@ -2976,7 +2976,7 @@ falling factorial 有如下性质.
     若 \(i > j\), 则 \(\operatorname{fa} {(0, i-j; h)} = 0\);
     若 \(i = j\), 则 \(\dbinom{i-1}{j-1} = 1\),
     且 \(\operatorname{fa} {(0, i-j; h)} = 1\).
-    故 \([T(0; h; s)]_{i,j} = \delta(i, j) = [I_s]_{i,j}\).
+    故 \([T(0; h; s)]_{i,j} = \delta (i, j) = [I_s]_{i,j}\).
     则 \(T(0; h; s) = I_s\).
 \end{proof}
 
@@ -4311,7 +4311,7 @@ and binomial coefficients.
     则
     \begin{align*}
         \sum_{0 \leq u \leq m} {(-1)^{m-u} \dbinom{m}{u} \dbinom{u}{n}}
-        = \delta(m, n).
+        = \delta (m, n).
     \end{align*}
 \end{theorem}
 
@@ -4333,13 +4333,13 @@ and binomial coefficients.
         & = \dbinom{u}{n},
     \end{align*}
     且 \(\dbinom{m}{m} = 1\),
-    且 \(\operatorname{fa} {(0, m - n; 0)} = \delta(m - n, 0)
-    = \delta(m, n)\).
+    且 \(\operatorname{fa} {(0, m - n; 0)} = \delta (m - n, 0)
+    = \delta (m, n)\).
     则
     \begin{equation*}
         \sum_{0 \leq u \leq m}
         {(-1)^{m-u} \dbinom{m}{u} \dbinom{u}{n}}
-        = \delta(m, n).
+        = \delta (m, n).
         \qedhere
     \end{equation*}
 \end{proof}
@@ -4389,25 +4389,25 @@ and binomial coefficients.
         \\
         = {} &
         \sum_{0 \leq i \leq \ell} \sum_{0 \leq j \leq \ell}
-        (-1)^{\ell-i}  a_i\, (-1)^{\ell-j} \dbinom{\ell}{j} \dbinom{j}{i}
+        (-1)^{\ell-i} a_i\, (-1)^{\ell-j} \dbinom{\ell}{j} \dbinom{j}{i}
         \\
         = {} &
         \sum_{0 \leq i \leq \ell}
-        (-1)^{\ell-i}  a_i \sum_{0 \leq j \leq \ell}
+        (-1)^{\ell-i} a_i \sum_{0 \leq j \leq \ell}
         (-1)^{\ell-j} \dbinom{\ell}{j} \dbinom{j}{i}
         \\
         = {} &
         \sum_{0 \leq i \leq \ell}
-        (-1)^{\ell-i}  a_i\, \delta(\ell, i)
+        (-1)^{\ell-i} a_i\, \delta (\ell, i)
         \\
         = {} &
         \sum_{0 \leq i < \ell}
-        (-1)^{\ell-i}  a_i\, \delta(\ell, i)
-        + (-1)^{\ell-\ell}  a_\ell\, \delta(\ell, \ell)
+        (-1)^{\ell-i} a_i\, \delta (\ell, i)
+        + (-1)^{\ell-\ell}  a_\ell\, \delta (\ell, \ell)
         \\
         = {} &
         \sum_{0 \leq i < \ell}
-        (-1)^{\ell-i}  a_i\, 0
+        (-1)^{\ell-i} a_i\, 0
         + 1\, a_\ell\, 1
         \\
         = {} &

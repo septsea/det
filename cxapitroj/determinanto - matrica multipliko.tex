@@ -250,7 +250,7 @@
     您还是要先说明, 等式的 \(2\) 边的阵的尺寸都是 \(m \times s\)
     (我留它为您的习题).
     回想, 单位阵 \(I\) 的 \((i, j)\)-元是
-    \(\delta(i, j)\);
+    \(\delta (i, j)\);
     具体地, \(i = j\) 时, 它是 \(1\),
     而 \(i \neq j\) 时, 它是 \(0\).
     根据阵的积的定义,
@@ -260,12 +260,12 @@
         \sum_{u = 1}^{m} {[I_m]_{i,u} [A]_{u,j}}
         \\
         = {} &
-        \sum_{u = 1}^{m} {\delta(i, u)\, [A]_{u,j}}
+        \sum_{u = 1}^{m} {\delta (i, u)\, [A]_{u,j}}
         \\
         = {} &
-        \delta(i, i)\, [A]_{i,j}
+        \delta (i, i)\, [A]_{i,j}
         + \sum_{\substack{1 \leq u \leq m \\ u \neq i}}
-        {\delta(i, u)\, [A]_{u,j}}
+        {\delta (i, u)\, [A]_{u,j}}
         \\
         = {} &
         1\,[A]_{i,j}
@@ -651,14 +651,14 @@
     \begin{align*}
         \sum_{\ell = 1}^{n}
         {(-1)^{\ell+k} \det {(A(\ell|k))}\, [A]_{\ell,j}}
-        = \det {(A)}\, \delta(k, j).
+        = \det {(A)}\, \delta (k, j).
     \end{align*}
     类似地, 若 \(i\), \(k\) 都是不超过 \(n\) 的正整数,
     则
     \begin{align*}
         \sum_{s = 1}^{n}
         {[A]_{i,s} (-1)^{k+s} \det {(A(k|s))}}
-        = \det{(A)}\, \delta(i, k).
+        = \det {(A)}\, \delta (i, k).
     \end{align*}
 \end{theorem}
 
@@ -781,7 +781,7 @@
         \sum_{\ell = 1}^{n}
         {(-1)^{\ell+i} \det {(A(\ell|i))}\, [A]_{\ell,j}}
         \\
-        = {} & \det {(A)}\, \delta(i, j)
+        = {} & \det {(A)}\, \delta (i, j)
         \\
         = {} & \det {(A)}\, [I]_{i,j}
         \\
@@ -798,7 +798,7 @@
         \sum_{s = 1}^{n}
         {[A]_{i,s} (-1)^{j+s} \det {(A(j|s))}}
         \\
-        = {} & \det {(A)}\, \delta(i, j)
+        = {} & \det {(A)}\, \delta (i, j)
         \\
         = {} & \det {(A)}\, [I]_{i,j}
         \\

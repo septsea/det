@@ -13,7 +13,7 @@
     设 \(i\), \(j\) 是 \(2\) 个文字.
     定义
     \begin{align*}
-        \delta(i, j) =
+        \delta (i, j) =
         \begin{cases}
             0, & i \neq j; \\
             1, & i = j.
@@ -22,13 +22,13 @@
 \end{definition}
 
 显然, \(\delta\)-记号是表示 \(2\) 个文字是否相等的一个量.
-\(\delta(i, j) = 1\), 说明 \(i\), \(j\) 是同一个文字;
-\(\delta(i, j) = 0\), 说明 \(i\), \(j\) 是不同的 \(2\) 个文字.
+\(\delta (i, j) = 1\), 说明 \(i\), \(j\) 是同一个文字;
+\(\delta (i, j) = 0\), 说明 \(i\), \(j\) 是不同的 \(2\) 个文字.
 
 \begin{definition}[单位阵]
     设 \(n\) 为正整数.
     作 \(n\) 级阵 \(I_n\),
-    使 \([I_n]_{i,j} = \delta(i, j)\)
+    使 \([I_n]_{i,j} = \delta (i, j)\)
     (\(1 \leq i, j \leq n\)).
     我们说, \(I_n\) 是 \(n\) 级\emph{单位阵}.
 
@@ -96,12 +96,12 @@
     \sum_{\ell = 1}^{n} {k_\ell [I_n]_{i,\ell}}
     \\
     = {} &
-    \sum_{\ell = 1}^{n} {k_\ell \delta(i, \ell)}
+    \sum_{\ell = 1}^{n} {k_\ell \delta (i, \ell)}
     \\
     = {} &
-    k_i \delta(i, i)
+    k_i \delta (i, i)
     + \sum_{\substack{1 \leq \ell \leq n \\ \ell \neq i}}
-    {k_\ell \delta(i, \ell)}
+    {k_\ell \delta (i, \ell)}
     \\
     = {} &
     k_i
@@ -269,11 +269,11 @@
         {(-1)^{i+1} [I_m]_{i,1} \det {(I_m (i|1))}}
         \\
         % = {} & \sum_{i = 1}^{m}
-        % {(-1)^{i+1} \delta(i, 1) \det {(I_m (i|1))}}
+        % {(-1)^{i+1} \delta (i, 1) \det {(I_m (i|1))}}
         % \\
-        = {} & (-1)^{1+1} \delta(1, 1) \det {(I_m (1|1))}
+        = {} & (-1)^{1+1} \delta (1, 1) \det {(I_m (1|1))}
         + \sum_{i = 2}^{m}
-        {(-1)^{i+1} \delta(i, 1) \det {(I_m (i|1))}}
+        {(-1)^{i+1} \delta (i, 1) \det {(I_m (i|1))}}
         \\
         = {} & \det {(I_{m-1})}
         + \sum_{i = 2}^{m} {(-1)^{i+1} 0 \det {(I_m (i|1))}}
@@ -392,7 +392,7 @@
         }
         \\
         = {} &
-        s \det{(A)} + t \det{(B)}.
+        s \det {(A)} + t \det {(B)}.
         \qedhere
     \end{align*}
 \end{proof}
