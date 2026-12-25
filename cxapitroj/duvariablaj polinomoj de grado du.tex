@@ -1780,7 +1780,7 @@
         -(u^3 + v^3) & = k_3.
     \end{aligned}
     \right. % tex-fmt: skip
-    \label{eq:A0101}
+    \label{eq:A0201}
 \end{equation}
 若我们能找到一个解 \(u = b\), \(v = c\),
 则
@@ -1814,18 +1814,18 @@
 
 此事的证明超出了我们的范围, 故我们在此不证明它.
 
-现在, 我们解方程组~\eqref{eq:A0101}.
+现在, 我们解方程组~\eqref{eq:A0201}.
 
 设 \(k_2 = 0\).
 存在复数 \(p\), 使 \(p^3 = -k_3\).
 分别取 \(b\), \(c\) 为 \(0\), \(p\).
 不难验证,
-\(u = b\), \(v = c\) 是方程组~\eqref{eq:A0101} 的一个解.
+\(u = b\), \(v = c\) 是方程组~\eqref{eq:A0201} 的一个解.
 
 设 \(k_2 \neq 0\).
-为解方程组~\eqref{eq:A0101},
+为解方程组~\eqref{eq:A0201},
 我们先考虑, 若 \(u = b\), \(v = c\)
-是方程组~\eqref{eq:A0101} 的一个解,
+是方程组~\eqref{eq:A0201} 的一个解,
 则它应适合何性质.
 因为 \(-3 b c = k_2 \neq 0\),
 故 \(b \neq 0\).
@@ -1838,17 +1838,17 @@
 故 \(z = b^3\) 是 \(1\) 元 \(2\) 次方程
 \begin{equation}
     z^2 + k_3 z - \frac{k_2^3}{27} = 0
-    \label{eq:A0102}
+    \label{eq:A0202}
 \end{equation}
 的解.
 我们知道, \(1\) 元 \(2\) 次方程总有复数解.
 我们设 \(z = z_0\)
-是方程~\eqref{eq:A0102} 的一个解.
+是方程~\eqref{eq:A0202} 的一个解.
 存在复数 \(q\), 使 \(q^3 = z_0\).
 (注意, \(q \neq 0\).)
 分别取 \(b\), \(c\) 为 \(q\), \(-k_2/(3q)\).
 不难验证,
-\(u = b\), \(v = c\) 是方程组~\eqref{eq:A0101} 的一个解.
+\(u = b\), \(v = c\) 是方程组~\eqref{eq:A0201} 的一个解.
 
 我们说, 若我们作适当的换元,
 则每个 \(1\) 元 \(3\) 次方程都可被变为%
@@ -2456,7 +2456,7 @@
         f_2 (x, y) & = 0,
     \end{aligned}
     \right. % tex-fmt: skip
-    \label{eq:A0301}
+    \label{eq:A0401}
 \end{equation}
 其中, \(f_i (x, y) = A_i x^2 + 2B_i xy + C_i y^2
 + 2D_i x + 2E_i y + F_i\)
@@ -2537,14 +2537,14 @@
     写为 \(2\) 个 \(2\) 元 \({\leq} 1\) 次式的积.
 \end{example}
 
-由此可见, 若我们能写方程组~\eqref{eq:A0301}
+由此可见, 若我们能写方程组~\eqref{eq:A0401}
 的一个方程的左边为 \(2\) 个 \(2\) 元 \({\leq} 1\) 次式的积,
 则我们可解 \(2\) 个 \(1\) 元 \({\leq} 2\) 次方程,
 以解此方程组.
 
 不过, 不是所有的方程组都这么简单.
 
-\begin{example}\label{emp:A0301}
+\begin{example}\label{emp:A0401}
     解方程组
     \begin{equation*}
         \left\{ % tex-fmt: skip
@@ -2587,7 +2587,7 @@
 
 \begin{theorem}
     设 \(k\) 是复数.
-    则方程组~\eqref{eq:A0301}
+    则方程组~\eqref{eq:A0401}
     与方程组
     \begin{equation}
         \left\{ % tex-fmt: skip
@@ -2596,30 +2596,30 @@
             f_2 (x, y)               & = 0
         \end{aligned}
         \right. % tex-fmt: skip
-        \label{eq:A0302}
+        \label{eq:A0402}
     \end{equation}
     同解.
 \end{theorem}
 
 \begin{proof}
-    任取方程组~\eqref{eq:A0301} 的一个解 \((s, t)\).
+    任取方程组~\eqref{eq:A0401} 的一个解 \((s, t)\).
     于是, \(f_1 (s, t) = f_2 (s, t) = 0\).
     从而 \(f_1 (s, t) + kf_2 (s, t) = 0 + k0 = 0\).
-    故方程组~\eqref{eq:A0301} 的每个解%
-    都是方程组~\eqref{eq:A0302} 的解.
+    故方程组~\eqref{eq:A0401} 的每个解%
+    都是方程组~\eqref{eq:A0402} 的解.
 
-    反过来, 任取方程组~\eqref{eq:A0302} 的一个解 \((u, v)\).
+    反过来, 任取方程组~\eqref{eq:A0402} 的一个解 \((u, v)\).
     于是,
     \(f_1 (u, v) + k f_2 (u, v) = f_2 (u, v) = 0\).
     从而 \(f_1 (u, v)
         = (f_1 (u, v) + k f_2 (u, v)) - kf_2 (u, v)
     = 0 - k0 = 0\).
-    故方程组~\eqref{eq:A0302} 的每个解%
-    都是方程组~\eqref{eq:A0301} 的解.
+    故方程组~\eqref{eq:A0402} 的每个解%
+    都是方程组~\eqref{eq:A0401} 的解.
 \end{proof}
 
 根据上个定理,
-方程组~\eqref{eq:A0301} 与方程组~\eqref{eq:A0302}
+方程组~\eqref{eq:A0401} 与方程组~\eqref{eq:A0402}
 同解.
 那么, 能否取适当的 \(k\),
 使 \(f_3 (x, y) = f_1 (x, y) + kf_2 (x, y)\)
@@ -2699,9 +2699,9 @@
 从而, 我们可写 \(f_3 (x, y)\) 为
 \(2\) 个 \(2\) 元 \({\leq} 1\) 次式的积,
 进而可用老方法%
-解跟方程组~\eqref{eq:A0301} 同解的%
-方程组~\eqref{eq:A0302},
-且得到方程组~\eqref{eq:A0301} 的解
+解跟方程组~\eqref{eq:A0401} 同解的%
+方程组~\eqref{eq:A0402},
+且得到方程组~\eqref{eq:A0401} 的解
 (若存在).
 (若 \(\Delta_2 = 0\), % tex-fmt: skip
 则我们已能写 \(f_2 (x, y)\) 为
@@ -2709,7 +2709,7 @@
 
 \begingroup
 \renewcommand\thmcontinues[1]{续}
-\begin{example}[continues=emp:A0301]
+\begin{example}[continues=emp:A0401]
     我们解当时未能求解的方程组
     \begin{equation*}
         \left\{ % tex-fmt: skip
@@ -2791,11 +2791,11 @@
 任取一个 \(1\) 元 \(4\) 次方程
 \begin{equation}
     a_0 x^4 + a_1 x^3 + a_2 x^2 + a_3 x + a_4 = 0,
-    \label{eq:A0401}
+    \label{eq:A0501}
 \end{equation}
 其中, \(a_0 \neq 0\).
 
-设 \(s\) 是方程~\eqref{eq:A0401} 的一个解.
+设 \(s\) 是方程~\eqref{eq:A0501} 的一个解.
 则
 \begin{align*}
     a_0 (s^2)^2 + a_1 s\, s^2 + a_2 s^2 + a_3 s + a_4 = 0.
@@ -2808,11 +2808,11 @@
         f_2 (x, y) & = x^2 - y = 0
     \end{aligned}
     \right. % tex-fmt: skip
-    \label{eq:A0402}
+    \label{eq:A0502}
 \end{equation}
 的一个解.
 
-反过来, 设 \((u, v)\) 是方程组~\eqref{eq:A0402} 的一个解.
+反过来, 设 \((u, v)\) 是方程组~\eqref{eq:A0502} 的一个解.
 那么, \(v = u^2\).
 从而
 \begin{align*}
@@ -2822,7 +2822,7 @@
 \begin{align*}
     a_0 u^4 + a_1 u^3 + a_2 u^2 + a_3 u + a_4 = 0.
 \end{align*}
-故 \(u\) 是方程~\eqref{eq:A0401} 的一个解.
+故 \(u\) 是方程~\eqref{eq:A0501} 的一个解.
 
 这么看来, 我们可变%
 解 \(1\) 元 \(4\) 次方程的问题%
@@ -2830,7 +2830,7 @@
 解 \(2\) 元 \(2\) 次方程组的问题.
 
 待定复数 \(k\).
-作一个跟方程组~\eqref{eq:A0402} 同解的方程组
+作一个跟方程组~\eqref{eq:A0502} 同解的方程组
 \begin{equation}
     \left\{ % tex-fmt: skip
     \begin{aligned}
@@ -2838,7 +2838,7 @@
         f_2 (x, y) & = 0,
     \end{aligned}
     \right. % tex-fmt: skip
-    \label{eq:A0403}
+    \label{eq:A0503}
 \end{equation}
 其中,
 \begin{align*}
@@ -2873,8 +2873,8 @@
 故 \(\Delta_3 = 0\) 是一个 \(1\) 元 \(3\) 次方程.
 理论地, 这是可解的.
 解出一个 \(k\).
-从而, 我们可用老方法解方程组~\eqref{eq:A0403},
-进而得到方程~\eqref{eq:A0401} 的解.
+从而, 我们可用老方法解方程组~\eqref{eq:A0503},
+进而得到方程~\eqref{eq:A0501} 的解.
 
 \begin{example}
     解方程
@@ -3092,7 +3092,7 @@ It is now obsolete.
 任取一个 \(1\) 元 \(4\) 次方程
 \begin{equation}
     a_0 x^4 + a_1 x^3 + a_2 x^2 + a_3 x + a_4 = 0,
-    % \label{eq:A0401}
+    % \label{eq:A0501}
 \end{equation}
 其中, \(a_0 \neq 0\).
 若 \(a_4 = 0\), 则我们可写
@@ -3104,7 +3104,7 @@ It is now obsolete.
 这, 理论地, 是可解的.
 所以, 接下来, 我们假定 \(a_4 \neq 0\).
 
-假定 \(s\) 是方程~\eqref{eq:A0401} 的一个解.
+假定 \(s\) 是方程~\eqref{eq:A0501} 的一个解.
 因为 \(a_4 \neq 0\), 故 \(s \neq 0\).
 从而
 \begin{align*}
@@ -3119,22 +3119,22 @@ It is now obsolete.
         f_2 (x, y) & = xy - 1 = 0
     \end{aligned}
     \right. % tex-fmt: skip
-    % \label{eq:A0402}
+    % \label{eq:A0502}
 \end{equation}
 的一个解.
 
-反过来, 设 \((u, v)\) 是方程组~\eqref{eq:A0402} 的一个解.
+反过来, 设 \((u, v)\) 是方程组~\eqref{eq:A0502} 的一个解.
 那么, \(v = 1/u\).
 从而
 \begin{align*}
     a_0 u^2 + a_4 \frac{1}{u^2} + a_1 u
-    + a_3 \frac{1}{u} + a_2 = 0.
+    + a_3 \frac{1}{u} + a_2 = 0,
 \end{align*}
 即
 \begin{align*}
     a_0 u^4 + a_4 + a_1 u^3 + a_3 u + a_2 u^2 = 0.
 \end{align*}
-故 \(u\) 是方程~\eqref{eq:A0401} 的一个解.
+故 \(u\) 是方程~\eqref{eq:A0501} 的一个解.
 
 这么看来, 我们可变%
 解 \(1\) 元 \(4\) 次方程的问题%
@@ -3142,7 +3142,7 @@ It is now obsolete.
 解 \(2\) 元 \(2\) 次方程组的问题.
 
 待定复数 \(k\).
-作一个跟方程组~\eqref{eq:A0402} 同解的方程组
+作一个跟方程组~\eqref{eq:A0502} 同解的方程组
 \begin{equation}
     \left\{ % tex-fmt: skip
     \begin{aligned}
@@ -3150,7 +3150,7 @@ It is now obsolete.
         f_2 (x, y) & = 0,
     \end{aligned}
     \right. % tex-fmt: skip
-    % \label{eq:A0403}
+    % \label{eq:A0503}
 \end{equation}
 其中,
 \begin{align*}
@@ -3187,8 +3187,8 @@ It is now obsolete.
 故 \(\Delta_3 = 0\) 是一个 \(1\) 元 \(3\) 次方程.
 理论地, 这是可解的.
 解出一个 \(k\).
-从而, 我们可用老方法解方程组~\eqref{eq:A0403},
-进而得到方程~\eqref{eq:A0401} 的解.
+从而, 我们可用老方法解方程组~\eqref{eq:A0503},
+进而得到方程~\eqref{eq:A0501} 的解.
 
 \begin{example}
     解方程
