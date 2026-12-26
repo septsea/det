@@ -73,8 +73,17 @@ Okay. If you just want to read the book, you do not have to read the other secti
 
 ## 衍生品 (Derivatives)
 
-[这儿](https://github.com/383494/det-lean)是本书的一个 Lean 形式化. 我不是它的作者, 但我认为引用它无妨, 尤其考虑到现在是 "新数学时代".  
-[Here](https://github.com/383494/det-lean) is a Lean formalisation of this book. I am not its author, but I think that citing it does no harm, especially given that it is now "the era of neomathematics".
+以下是本书的一些衍生品. 我不是它们的作者, 不过, 我想, 引用它们无妨, 尤其考虑到现在是 "新数学时代". 或许我们能以大语言模型 (或 "古法") 创作有意思的东西.  
+Below are some derivatives based on this book. I am not their author, but I think that citing them does no harm, especially given that it is now "the era of neomathematics". Perhaps one can create something interesting with large language models (or in "the good old way").
+
+- [这儿](https://github.com/383494/det-lean)是本书的一个 Lean 形式化.  
+[Here](https://github.com/383494/det-lean) is a Lean formalisation of this book.
+
+- [这儿](https://github.com/sennomulo/det-rewrite)是本书的一个重写本.  
+[Here](https://github.com/sennomulo/det-rewrite) is a rewrite of this book.
+
+我感谢这些衍生品的作者的时间与精力.  
+I thank the authors of these derivatives for their time and effort.
 
 ## 关于编书 (About building the book)
 
